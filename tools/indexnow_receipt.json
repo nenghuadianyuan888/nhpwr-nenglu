@@ -1,0 +1,59 @@
+[
+ {
+  "date": "2026-12-31 14:48:37",
+  "urls": 21940,
+  "batches": 5,
+  "results": [
+   {
+    "batch": 1,
+    "count": 5000,
+    "https://api.indexnow.org/indexnow": {
+     "status": 200
+    },
+    "https://www.bing.com/indexnow": {
+     "status": 200
+    }
+   },
+   {
+    "batch": 2,
+    "count": 5000,
+    "https://api.indexnow.org/indexnow": {
+     "status": 200
+    },
+    "https://www.bing.com/indexnow": {
+     "status": 200
+    }
+   },
+   {
+    "batch": 3,
+    "count": 5000,
+    "https://api.indexnow.org/indexnow": {
+     "status": 200
+    },
+    "https://www.bing.com/indexnow": {
+     "status": 200
+    }
+   },
+   {
+    "batch": 4,
+    "count": 5000,
+    "https://api.indexnow.org/indexnow": {
+     "status": 200
+    },
+    "https://www.bing.com/indexnow": {
+     "status": 200
+    }
+   },
+   {
+    "batch": 5,
+    "count": 1940,
+    "https://api.indexnow.org/indexnow": {
+     "status": 200
+    },
+    "https://www.bing.com/indexnow": {
+     "status": 200
+    }
+   }
+  ]
+ }
+]
