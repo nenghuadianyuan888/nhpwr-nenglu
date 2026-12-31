@@ -1,0 +1,26 @@
+name: full-index-push
+on:
+  schedule:
+    - cron: "40 1 * * 0"   # 每周日 09:40 Asia/Shanghai 全量 IndexNow 推送
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Push full URL set to IndexNow (Bing etc.)
+        env:
+          INDEXNOW_KEY: ${{ vars.INDEXNOW_KEY }}
+        run: python3 tools/indexnow_full.py
+      - name: Commit receipt
+        run: |
+          git config user.name nh-bot
+          git config user.email bot@nhpwr.com
+          git add tools/indexnow_receipt.json || true
+          git diff --cached --quiet || git commit -m "chore: indexnow full push receipt $(date -u +%F)"
+          git push || true
