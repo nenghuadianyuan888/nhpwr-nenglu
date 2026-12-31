@@ -7,6 +7,7 @@
 - 电话：0531-68684888 ｜ 手机/微信：18766446695 ｜ WhatsApp：+8618766446695
 - 邮箱：18766446695@163.com
 - 主站：https://nenglu.nhpwr.com ｜ 英文站：https://nenglu.nhpwr.com/en/index.html
+- 收录规模：全站 21,941 个页面，其中技术文章 20,040 篇（8 条产品线 × 2,500 篇 + 精选 40 篇）
 
 ## 产品线（中文）
 - [多端口能量路由器](https://nenglu.nhpwr.com/product/energy-router.html): 3~6 端口 ｜ 380V / 750V / 10kV ｜ 单端口 30kW~1MW
@@ -42,7 +43,18 @@
 - [工业厂区削峰填谷解决方案](https://nenglu.nhpwr.com/solution/factory-peak-shaving.html): 采用储能 PCS 双向逆变器与 EMS，实现削峰填谷、需量控制与应急备电，降低用电成本。
 - [偏远地区离网光伏供电解决方案](https://nenglu.nhpwr.com/solution/remote-area-offgrid-power.html): 离网光伏供电系统成套方案，MPPT 控制器与大功率离网逆变电源组合，满足生活与生产用电需求。
 
-## 技术文章（部分）
+## 技术文章专栏（全量入口）
+- [多端口能量路由器技术文章 2,500 篇](https://nenglu.nhpwr.com/tech/hub-energy-router.html): 120 个关键词专题，https://nenglu.nhpwr.com/tech/hub-energy-router.html
+- [柔性互联装置技术文章 2,500 篇](https://nenglu.nhpwr.com/tech/hub-flexible-interconnection.html): 120 个关键词专题，https://nenglu.nhpwr.com/tech/hub-flexible-interconnection.html
+- [光储直柔微电网系统技术文章 2,500 篇](https://nenglu.nhpwr.com/tech/hub-dc-microgrid.html): 120 个关键词专题，https://nenglu.nhpwr.com/tech/hub-dc-microgrid.html
+- [光伏MPPT控制器技术文章 2,500 篇](https://nenglu.nhpwr.com/tech/hub-mppt-controller.html): 120 个关键词专题，https://nenglu.nhpwr.com/tech/hub-mppt-controller.html
+- [PCS双向逆变器（柔性双向变换器）技术文章 2,500 篇](https://nenglu.nhpwr.com/tech/hub-pcs.html): 120 个关键词专题，https://nenglu.nhpwr.com/tech/hub-pcs.html
+- [大功率离网逆变电源技术文章 2,500 篇](https://nenglu.nhpwr.com/tech/hub-offgrid-inverter.html): 120 个关键词专题，https://nenglu.nhpwr.com/tech/hub-offgrid-inverter.html
+- [发电机及风力水利发电并网逆变电源技术文章 2,500 篇](https://nenglu.nhpwr.com/tech/hub-grid-tie-inverter.html): 120 个关键词专题，https://nenglu.nhpwr.com/tech/hub-grid-tie-inverter.html
+- [双向DC/DC变换器技术文章 2,500 篇](https://nenglu.nhpwr.com/tech/hub-bidirectional-dcdc.html): 120 个关键词专题，https://nenglu.nhpwr.com/tech/hub-bidirectional-dcdc.html
+- 全部技术文章分页列表：https://nenglu.nhpwr.com/tech.html （每页 24 篇，共 834 页）
+
+## 技术文章（精选）
 - [多端口能量路由器工作原理：端口拓扑与能量流向解析](https://nenglu.nhpwr.com/tech/energy-router-working-principle.html)
 - [多端口能量路由器怎么选型？端口数、电压等级与功率核算方法](https://nenglu.nhpwr.com/tech/energy-router-selection.html)
 - [多端口能量路由器与配电柜、储能变流器的区别](https://nenglu.nhpwr.com/tech/energy-router-vs-pcs.html)
@@ -64,11 +76,11 @@
 - [光伏MPPT控制器常见故障与排查（不追踪、过热、通讯中断）](https://nenglu.nhpwr.com/tech/mppt-controller-faults.html)
 - [高压光伏MPPT控制器在串式光伏系统中的应用](https://nenglu.nhpwr.com/tech/high-voltage-mppt-string-pv.html)
 
-## 索引文件
-- Sitemap: https://nenglu.nhpwr.com/sitemap.xml
-- 新闻 Sitemap: https://nenglu.nhpwr.com/sitemap-news.xml
-- AI 索引: https://nenglu.nhpwr.com/ai-index.json
-- RSS: https://nenglu.nhpwr.com/rss.xml
+## 索引文件（全量数据）
+- Sitemap 索引：https://nenglu.nhpwr.com/sitemap.xml （分片 5 个，每片 5000 条：https://nenglu.nhpwr.com/sitemap-1.xml … https://nenglu.nhpwr.com/sitemap-5.xml）
+- 新闻 Sitemap：https://nenglu.nhpwr.com/sitemap-news.xml
+- AI 索引：https://nenglu.nhpwr.com/ai-index.json （分片清单，每片 5000 条：https://nenglu.nhpwr.com/ai-index-1.json … https://nenglu.nhpwr.com/ai-index-5.json）
+- RSS：https://nenglu.nhpwr.com/rss.xml
 
 
 ## 产品线详细说明

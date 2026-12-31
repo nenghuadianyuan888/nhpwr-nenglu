@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """能华 · 多端口能量路由器 / 光储直柔产品站静态生成器（中文根目录 + /en）"""
-import os, json, html, shutil, re, datetime, math
+import os, json, html, shutil, re, datetime, math, glob
 import content as C
 import extras as X
 import articles as A
+import bulk as B
 
 E = html.escape
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -86,6 +87,11 @@ class Site:
     def __init__(self):
         self.news = all_news()
         self.pages = []  # (path, title, desc, type, keywords)
+        self.tech_pages = 1
+        self.bulk_urls = []
+        self.bulk_desc = sorted(B.iter_records(), key=lambda r: (r["date"], r["gid"]), reverse=True)
+        self.bulk_by_line = {l["key"]: [r for r in self.bulk_desc if r["line"] == l["key"]] for l in C.LINES}
+        self.tech_pages = max(1, math.ceil(len(self.bulk_desc) / 24))
 
     # ---------- 公共组件 ----------
     def head(self, title, desc, path, en=False, keywords="", extra="", og="/assets/img/og.jpg"):
@@ -182,8 +188,9 @@ class Site:
   <span>{"Jinan, Shandong, China" if en else CO['addr']}　<a href="/{"en/" if en else ""}contact.html">{"Contact" if en else "联系我们"}</a></span></div>
   </div></footer>'''
 
-    def page(self, title, desc, path, body, en=False, active="", keywords="", extra="", og="/assets/img/og.jpg"):
-        self.pages.append((path, title, desc, "en" if en else "zh", keywords))
+    def page(self, title, desc, path, body, en=False, active="", keywords="", extra="", og="/assets/img/og.jpg", track=True):
+        if track:
+            self.pages.append((path, title, desc, "en" if en else "zh", keywords))
         doc = self.head(title, desc, path, en, keywords, extra, og) + f'''
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -498,13 +505,173 @@ class Site:
             return
         cards = "".join(f'''<a class="lcard" href="/tech/{a[0]}.html"><div class="bd"><span class="kw">{E(a[2])}</span><h3 style="margin-top:8px">{E(a[1])}</h3>
 <p>主词：{E(a[4])} ｜ 长尾：{E(a[5].replace(', ', '、')[:40])}</p></div></a>''' for a in arts)
-        body = self.hero("技术文章", "围绕 8 大产品线的原理科普、选型指南、对比评测、方案设计与故障排查文章。", "p22.png",
+        total_bulk = len(self.bulk_desc)
+        latest = "".join(self.bulk_card(r) for r in self.bulk_desc[:24])
+        linehubs = "".join(f'<a class="lcard" href="/tech/hub-{l["slug"]}.html"><div class="bd"><span class="kw">{B.NK[l["key"]]} 个关键词</span><h3 style="margin-top:8px">{E(l["name"])}</h3><p>' + E(l["spec"]) + f'</p></div></a>' for l in C.LINES)
+        body = self.hero("技术文章", f"围绕 8 大产品线的原理科普、选型指南、对比评测、方案设计与故障排查文章，共 {total_bulk + len(arts):,} 篇，每日更新。", "p22.png",
                          [("首页", "/index.html"), ("技术文章", None)]) + f'''<section><div class="layout"><div class="main">
-<div class="tags">{''.join(f'<a href="/tech.html#{l["key"]}">{E(l["name"])}</a>' for l in C.LINES)}</div>
-<div class="grid g3">{cards}</div>
+<div class="tags">{''.join(f'<a href="/tech/hub-{l["slug"]}.html">{E(l["name"])}</a>' for l in C.LINES)}</div>
+<h2>按产品线浏览</h2><div class="grid g4">{linehubs}</div>
+<h2>精选技术文章</h2><div class="grid g3">{cards}</div>
+<h2>最新技术文章</h2><div class="grid g3">{latest}</div>
+{self.pager(1, self.tech_pages, "/tech.html", "/tech/page-", "技术文章")}
 </div></div></section>{self.cta()}'''
-        self.page("技术文章_能量路由器_光储直柔_储能变流器选型指南_能华机电", "能华机电技术文章：多端口能量路由器原理与选型、光储直柔系统设计、储能PCS选型、MPPT控制器原理、离网逆变电源容量计算、双向DC/DC变换器原理等。", "/tech.html",
+        self.page("技术文章_能量路由器_光储直柔_储能变流器选型指南_能华机电", f"能华机电技术文章 {total_bulk + len(arts):,} 篇：多端口能量路由器原理与选型、光储直柔系统设计、储能PCS选型、MPPT控制器原理、离网逆变电源容量计算、双向DC/DC变换器原理等。", "/tech.html",
                   body, False, "tech", keywords="多端口能量路由器原理,光储直柔系统设计,储能PCS选型,MPPT控制器原理,双向DC/DC变换器原理")
+
+    # ---------- 批量技术文章（20,000 篇）与关键词 hubs ----------
+    def pager(self, pn, total, first, prefix, label="技术文章"):
+        if total <= 1:
+            return ""
+        href = lambda k: first if k == 1 else f"{prefix}{k}.html"
+        pg = []
+        if pn > 1:
+            pg.append(f'<a href="{href(pn - 1)}">上一页</a>')
+        nums = sorted(set([1, total] + list(range(max(1, pn - 3), min(total, pn + 3) + 1))))
+        prev = 0
+        for k in nums:
+            if prev and k - prev > 1:
+                pg.append("<span>…</span>")
+            pg.append(f"<em>{k}</em>" if k == pn else f'<a href="{href(k)}">{k}</a>')
+            prev = k
+        if pn < total:
+            pg.append(f'<a href="{href(pn + 1)}">下一页</a>')
+        return f'<nav class="pager" aria-label="{label}分页">' + "".join(pg) + "</nav>"
+
+    def bulk_card(self, r):
+        return f'''<a class="lcard" href="{r["path"]}"><div class="bd"><span class="kw">{E(r["ang"])}</span><h3 style="margin-top:8px;font-size:16px">{E(r["title"])}</h3>
+<p>{E(r["kw"])} ｜ {E(r["scene"])} ｜ {E(r["date"])}</p></div></a>'''
+
+    def bulk_facts(self, lk):
+        if not hasattr(self, "_bf"):
+            self._bf = {}
+        if lk in self._bf:
+            return self._bf[lk]
+        L = LINE_BY_KEY[lk]
+        facts = []
+        for para in L["intro"]:
+            for x in re.split(r"(?<=。)", para):
+                if x.strip():
+                    facts.append(x.strip())
+        for k, v in L["table"]:
+            facts.append(f"在{k}方面，{L['name']}的常见配置为{v}。")
+        for cfg in L["configs"]:
+            facts.append(f"典型配置参考：{cfg}")
+        for q, a_ in L["faq"]:
+            facts.append(a_)
+        self._bf[lk] = facts
+        return facts
+
+    def build_bulk_article(self, r):
+        lk = r["line"]
+        L = LINE_BY_KEY[lk]
+        facts = self.bulk_facts(lk)
+        nf = len(facts)
+        g = r["gid"]
+        pick = lambda k: facts[(g * 7 + k * 11) % nf]
+        wrap = lambda k: B.WRAP[(g + k * 3) % len(B.WRAP)]
+        conn = lambda k: B.FACTS_CONN[(g + k * 5) % len(B.FACTS_CONN)]
+        kw, scene, ang = r["kw"], r["scene"], r["ang"]
+        tgt = L["products"][g % len(L["products"])]
+        out = []
+        lead = f"{r['scene_txt']}本文围绕「{kw}」在{scene}中的应用，从{ang}角度梳理{r['ang_topic']}，并给出参数配置、设备选型与常见问题参考。"
+        out.append(f'<p class="lead">{E(lead)}</p>')
+        out.append(f"<h2>一、{E(scene)}场景的需求特点</h2>")
+        out.append(f"<p>{E(wrap(0))}{E(r['scene_txt'])}{E(pick(0))}</p>")
+        out.append(f"<p>{E(conn(1))}{E(pick(1))}{E(pick(2))}对{scene}项目来说，{E(kw)}的{ang}需要同时核对容量、电压等级、运行方式与通讯接口。</p>")
+        subs = [("二、核心思路与关键参数", 0), ("三、配置与实施要点", 1), ("四、核对清单与注意事项", 2)]
+        for h, i in subs:
+            out.append(f"<h2>{h}</h2>")
+            para = r["ang_paras"][i % len(r["ang_paras"])]
+            out.append(f"<p>{E(wrap(i + 1))}围绕「{r['ang_topic']}」，{E(para)}结合{scene}的现场条件，{E(kw)}的常规做法是先明确接入对象与运行工况，再核对参数与配置。{E(pick(i + 3))}</p>")
+            out.append(f"<p>{E(conn(i + 2))}{E(pick(i + 4))}{E(pick(i + 5))}</p>")
+            if i == 1:
+                out.append('<table><tr><th>关键指标</th><th>典型配置（按型号与项目核定）</th></tr>' +
+                           "".join(f"<tr><td>{E(k)}</td><td>{E(v)}</td></tr>" for k, v in L["table"][:6]) + "</table>")
+        out.append("<h2>五、典型配置与设备组合</h2><ul>" + "".join(f"<li>{E(c)}</li>" for c in L["configs"]) + "</ul>")
+        h = int(r["idx"] % 900) + 100
+        out.append(f"<p>以{scene}项目为例，可先按 {h} kVA 级容量做初步配置：{E(kw)}负责主功率变换，配合{E(tgt['name'])}（{E(tgt['spec'].replace('｜', ' / '))}）完成端口接入，具体容量、电压等级与接口要求以技术协议与现场实测为准（配置编号 NH-B{g:05d}）。</p>")
+        out.append("<h2>六、常见问题</h2>")
+        for q, a_ in L["faq"][:3]:
+            out.append(f"<h3>{E(q)}</h3><p>{E(a_)}</p>")
+        rel = ""
+        for cg in B.cluster_gids(r, 6):
+            cr = B.record(cg)
+            rel += f'<a href="{cr["path"]}">{E(cr["title"])}<small>{E(cr["ang"])}</small></a>'
+        rel += f'<a href="{r["hub"]}">{E(kw)}全部文章<small>关键词专题</small></a>'
+        rel += f'<a href="{r["line_hub"]}">{E(L["name"])}全部技术文章<small>产品线</small></a>'
+        rel += f'<a href="/product/{L["slug"]}.html">{E(L["name"])}产品参数<small>产品线</small></a>'
+        body = self.hero(r["title"], f"{r['ang']} ｜ 关键词：{kw} ｜ {scene}", r["img"],
+                         [("首页", "/index.html"), ("技术文章", "/tech.html"), (L["name"], "/tech/hub-" + L["slug"] + ".html"), (ang, None)]) + f'''<section><div class="layout"><div class="main"><div class="prose">
+<div class="art-meta"><span>栏目：{E(r['ang'])}</span><span>产品线：{E(L['name'])}</span><span>关键词：{E(kw)}</span><span>更新：{E(r['date'])}</span></div>
+{"".join(out)}
+<div class="note">本文为技术说明与选型参考，具体参数以项目技术协议、产品铭牌与现场实测为准。</div>
+<h2>相关阅读</h2><div class="rel">{rel}</div>
+<div class="btnrow"><a class="btn" href="/contact.html?product={E(L['name'])}">获取选型与报价</a><a class="btn ghost" href="tel:{CO['tel']}">电话咨询</a></div>
+</div></div></div></section>{self.cta()}'''
+        desc = r["desc"]
+        crumb = [("首页", "/index.html"), ("技术文章", "/tech.html"), (L["name"], "/tech/hub-" + L["slug"] + ".html"), (r["title"], r["path"])]
+        ld = {"@context": "https://schema.org", "@type": "Article", "headline": r["title"], "description": desc,
+              "datePublished": r["date"], "dateModified": r["date"], "author": {"@type": "Organization", "name": CO["name"]},
+              "publisher": {"@type": "Organization", "name": CO["name"]}, "mainEntityOfPage": D + r["path"],
+              "keywords": f"{kw},{r['ang']},{scene}"}
+        extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><script type="application/ld+json">{self.crumb_ld(crumb, r["path"])}</script>'
+        self.page(r["title"] + "_能华机电", desc, r["path"], body, False, "tech",
+                  keywords=",".join([kw, r["ang"], scene, L["name"]]), extra=extra, og="/assets/img/products/" + r["img"], track=False)
+
+    def build_bulk(self):
+        self.bulk_urls = []
+        for r in B.iter_records():
+            self.build_bulk_article(r)
+            self.bulk_urls.append((r["path"], r["date"]))
+        self.build_bulk_hubs()
+
+    def build_bulk_hubs(self):
+        # 关键词专题页 + 产品线 hub
+        for l in C.LINES:
+            lk = l["key"]
+            kws = B.kw_list(lk)
+            hub_links = "".join(f'<a href="/tech/kw-{l["slug"]}-{k["i"]}.html">{E(k["kw"])}</a>' for k in kws)
+            latest = "".join(self.bulk_card(r) for r in self.bulk_by_line[lk][:24])
+            body = self.hero(f"{l['name']}技术文章", f"{l['name']}（{l['spec']}）相关技术文章 {B.PER_LINE:,} 篇，覆盖 {len(kws)} 个关键词、14 类选题方向。", l["img"],
+                             [("首页", "/index.html"), ("技术文章", "/tech.html"), (l["name"], None)]) + f'''<section><div class="layout"><div class="main">
+<p class="lead">{E(l['brief'])}</p>
+<h2>关键词专题（{len(kws)} 个）</h2><div class="tags" style="gap:6px">{hub_links}</div>
+<h2>最新文章</h2><div class="grid g3">{latest}</div>
+<div class="btnrow"><a class="btn" href="/product/{l['slug']}.html">查看{E(l['name'])}产品参数</a><a class="btn ghost" href="/contact.html?product={E(l['name'])}">获取报价</a></div>
+</div></div></section>{self.cta()}'''
+            self.page(f"{l['name']}技术文章_{B.PER_LINE}篇选型与方案_能华机电",
+                      f"{l['name']}技术文章汇总：{l['spec']}，涵盖原理、选型、安装调试、故障处理、成本预算与验收测试等 {B.PER_LINE:,} 篇文章。",
+                      f"/tech/hub-{l['slug']}.html", body, False, "tech", keywords=f"{l['name']},技术文章,选型,方案,价格")
+            for k in kws:
+                gids = B.kw_hub_gids(lk, k["i"] - 1)
+                cards = "".join(self.bulk_card(B.record(g)) for g in gids)
+                nb = [kws[(k["i"] - 1 + d) % len(kws)] for d in (-2, -1, 1, 2)]
+                nb_links = "".join(f'<a href="/tech/kw-{l["slug"]}-{x["i"]}.html">{E(x["kw"])}</a>' for x in nb)
+                b2 = self.hero(k["kw"], f"关键词专题：{k['kw']}相关技术文章 {len(gids)} 篇 ｜ 产品线：{l['name']}", l["img"],
+                               [("首页", "/index.html"), ("技术文章", "/tech.html"), (l["name"], f"/tech/hub-{l['slug']}.html"), (k["kw"], None)]) + f'''<section><div class="layout"><div class="main">
+<p class="lead">{E(l['brief'])}本专题汇总「{E(k["kw"])}」的选型指南、方案设计、安装调试、故障排查与报价参考文章。</p>
+<div class="grid g3">{cards}</div>
+<h2>相关关键词专题</h2><div class="tags">{nb_links}</div>
+<div class="btnrow"><a class="btn" href="/product/{l['slug']}.html">{E(l['name'])}产品参数</a><a class="btn ghost" href="/contact.html?product={E(l['name'])}">获取{E(k["kw"])}报价</a></div>
+</div></div></section>{self.cta()}'''
+                self.page(f"{k['kw']}_技术文章_{len(gids)}篇_选型与报价_能华机电",
+                          f"{k['kw']}技术专题：{l['name']}（{l['spec']}）相关文章 {len(gids)} 篇，覆盖选型、配置、安装调试、故障处理与采购预算。",
+                          f"/tech/kw-{l['slug']}-{k['i']}.html", b2, False, "tech", keywords=f"{k['kw']},{l['name']},选型,价格,方案")
+        # 全部文章分页（第 2 页起；第 1 页为 /tech.html）
+        ps = 24
+        total = max(1, math.ceil(len(self.bulk_desc) / ps))
+        self.tech_pages = total
+        for pn in range(2, total + 1):
+            chunk = self.bulk_desc[(pn - 1) * ps: pn * ps]
+            cards = "".join(self.bulk_card(r) for r in chunk)
+            body = self.hero(f"技术文章列表 第{pn}页", f"全部技术文章按发布时间排列，共 {len(self.bulk_desc):,} 篇，第 {pn}/{total} 页。", "p22.png",
+                             [("首页", "/index.html"), ("技术文章", "/tech.html"), (f"第{pn}页", None)]) + f'''<section><div class="layout"><div class="main">
+<div class="grid g3">{cards}</div>
+{self.pager(pn, total, "/tech.html", "/tech/page-", "技术文章")}
+</div></div></section>{self.cta()}'''
+            self.page(f"技术文章第{pn}页_共{total}页_能华机电", f"能华机电技术文章列表第 {pn} 页：能量路由器、光储直柔、储能PCS、MPPT控制器、离网逆变电源、并网逆变电源、双向DC/DC变换器技术文章。",
+                      f"/tech/page-{pn}.html", body, False, "tech")
 
     def build_article(self, art):
         slug, title, typ, lk, mkw, lts, outline, tgt = art
@@ -739,16 +906,27 @@ fetch('https://api.web3forms.com/submit',{{method:'POST',headers:{{'Content-Type
 
     # ---------- 资源文件 ----------
     def build_sitemap(self):
-        urls = []
+        # 静态页 + 批量文章，全量分片（每片 5000），sitemap.xml 为分片索引
+        entries = []
         for (path, title, desc, typ, kw) in self.pages:
             if path == "/404.html":
                 continue
             pr = "1.0" if path in ("/index.html", "/en/index.html") else "0.8"
-            urls.append(f"<url><loc>{D}{path}</loc><changefreq>weekly</changefreq><priority>{pr}</priority></url>")
-        sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n"
-        w("/sitemap.xml", sm)
+            entries.append((path, "2026-12-31", pr))
+        for path, date in self.bulk_urls:
+            entries.append((path, date, "0.6"))
+        SHARD = 5000
+        n = max(1, math.ceil(len(entries) / SHARD))
+        shard_files = []
+        for k in range(n):
+            chunk = entries[k * SHARD:(k + 1) * SHARD]
+            urls = "\n".join(f"<url><loc>{D}{p}</loc><lastmod>{d}</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>" for p, d, pr in chunk)
+            w(f"/sitemap-{k + 1}.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "\n</urlset>\n")
+            shard_files.append(f"{D}/sitemap-{k + 1}.xml")
+        idx = "".join(f"<sitemap><loc>{u}</loc><lastmod>2026-12-31</lastmod></sitemap>" for u in shard_files + [f"{D}/sitemap-news.xml"])
+        w("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + idx + "\n</sitemapindex>\n")
         # 新闻 sitemap
-        news = "".join(f"<url><loc>{D}/news/{n['slug']}.html</loc><lastmod>{n['date']}</lastmod></url>" for n in self.news[:200])
+        news = "".join(f"<url><loc>{D}/news/{n_['slug']}.html</loc><lastmod>{n_['date']}</lastmod></url>" for n_ in self.news[:200])
         w("/sitemap-news.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + news + "\n</urlset>\n")
         # robots
         w("/robots.txt", f'''User-agent: *
@@ -775,7 +953,6 @@ User-agent: meta-externalagent
 Allow: /
 User-agent: Bytespider
 Allow: /
-Allow: /
 User-agent: Baiduspider
 Allow: /
 User-agent: Googlebot
@@ -797,6 +974,7 @@ Sitemap: {D}/sitemap-news.xml
         en_lines = "\n".join(f"- [{l['en_name']}]({D}/en/product/{l['slug']}.html): {l['spec']}" for l in C.LINES)
         sols = "\n".join(f"- [{s['name']}]({D}/solution/{s['slug']}.html): {s['brief']}" for s in X.SOLUTIONS)
         arts = "\n".join(f"- [{a[1]}]({D}/tech/{a[0]}.html)" for a in A.ARTICLES[:20])
+        hubs = "\n".join(f"- [{l['name']}技术文章 {B.PER_LINE:,} 篇]({D}/tech/hub-{l['slug']}.html): {B.NK[l['key']]} 个关键词专题，{D}/tech/hub-{l['slug']}.html" for l in C.LINES)
         llms = f"""# {CO['brand']} · 多端口能量路由器 / 光储直柔产品站
 
 > {CO['desc']}
@@ -806,6 +984,7 @@ Sitemap: {D}/sitemap-news.xml
 - 电话：{CO['tel']} ｜ 手机/微信：{CO['mobile']} ｜ WhatsApp：{CO['whatsapp']}
 - 邮箱：{CO['email']}
 - 主站：{D} ｜ 英文站：{D}/en/index.html
+- 收录规模：全站 {len(entries) + 1:,} 个页面，其中技术文章 {len(self.bulk_urls) + len(A.ARTICLES):,} 篇（8 条产品线 × {B.PER_LINE:,} 篇 + 精选 {len(A.ARTICLES)} 篇）
 
 ## 产品线（中文）
 {zh_lines}
@@ -816,14 +995,18 @@ Sitemap: {D}/sitemap-news.xml
 ## 解决方案
 {sols}
 
-## 技术文章（部分）
+## 技术文章专栏（全量入口）
+{hubs}
+- 全部技术文章分页列表：{D}/tech.html （每页 24 篇，共 {self.tech_pages} 页）
+
+## 技术文章（精选）
 {arts}
 
-## 索引文件
-- Sitemap: {D}/sitemap.xml
-- 新闻 Sitemap: {D}/sitemap-news.xml
-- AI 索引: {D}/ai-index.json
-- RSS: {D}/rss.xml
+## 索引文件（全量数据）
+- Sitemap 索引：{D}/sitemap.xml （分片 {n} 个，每片 5000 条：{D}/sitemap-1.xml … {D}/sitemap-{n}.xml）
+- 新闻 Sitemap：{D}/sitemap-news.xml
+- AI 索引：{D}/ai-index.json （分片清单，每片 5000 条：{D}/ai-index-1.json … {D}/ai-index-{n}.json）
+- RSS：{D}/rss.xml
 """
         w("/llms.txt", llms)
         full = llms + "\n\n## 产品线详细说明\n" + "\n\n".join(
@@ -831,12 +1014,32 @@ Sitemap: {D}/sitemap-news.xml
         full += "\n\n## 解决方案详细说明\n" + "\n\n".join(
             f"### {s['name']}\n{s['brief']}\n" + "\n".join(f"- {x}" for x in s["arch"]) for s in X.SOLUTIONS)
         w("/llms-full.txt", full)
-        # ai-index
+        # ai-index：分片（每片 5000 条）+ 分片清单
+        ai_pages = []
+        for p in self.pages:
+            if p[0] == "/404.html":
+                continue
+            ai_pages.append({"url": D + p[0], "title": p[1], "description": p[2], "lang": p[3], "keywords": p[4]})
+        for r in self.bulk_desc:
+            ai_pages.append({"url": D + r["path"], "title": r["title"], "description": r["desc"], "lang": "zh",
+                             "keywords": f"{r['kw']},{r['ang']},{r['scene']}", "date": r["date"]})
+        if os.path.isdir(DOCS):
+            for old in glob.glob(os.path.join(DOCS, "ai-index-*.json")):
+                os.remove(old)
+        shards = []
+        for k in range(n):
+            chunk = ai_pages[k * SHARD:(k + 1) * SHARD]
+            sh = {"index": k + 1, "count": len(chunk), "site": D, "updated": "2026-12-31", "pages": chunk}
+            w(f"/ai-index-{k + 1}.json", json.dumps(sh, ensure_ascii=False, separators=(",", ":")))
+            shards.append({"index": k + 1, "file": f"/ai-index-{k + 1}.json", "count": len(chunk)})
         ai = {"site": D, "name": CO["name"], "description": CO["desc"], "updated": "2026-12-31",
-              "pages": [{"url": D + p[0], "title": p[1], "description": p[2], "lang": p[3], "keywords": p[4]} for p in self.pages if p[0] != "/404.html"]}
+              "total": len(ai_pages), "pages_total": len(ai_pages), "shard_size": SHARD,
+              "shards": [s_["file"].lstrip("/") for s_ in shards],
+              "shard_urls": [{"index": s_["index"], "url": D + s_["file"], "count": s_["count"]} for s_ in shards],
+              "note": "全量页面清单按每片 5000 条分片；sitemap 索引见 /sitemap.xml，文本摘要见 /llms.txt"}
         w("/ai-index.json", json.dumps(ai, ensure_ascii=False, indent=1))
         # rss
-        items = "".join(f"<item><title>{E(n['title'])}</title><link>{D}/news/{n['slug']}.html</link><description>{E(n['desc'])}</description><pubDate>{n['date']} 08:00:00 +0800</pubDate></item>" for n in self.news[:40])
+        items = "".join(f"<item><title>{E(n_['title'])}</title><link>{D}/news/{n_['slug']}.html</link><description>{E(n_['desc'])}</description><pubDate>{n_['date']} 08:00:00 +0800</pubDate></item>" for n_ in self.news[:40])
         w("/rss.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{E(CO["brand"])}新闻中心</title><link>{D}/news.html</link><description>{E(CO["desc"])}</description>{items}</channel></rss>\n')
         # IndexNow key
         w("/2f8c1d4b7a6e4f0c9b3a5d8e7f6a1c2b.txt", "2f8c1d4b7a6e4f0c9b3a5d8e7f6a1c2b")
@@ -870,6 +1073,7 @@ Sitemap: {D}/sitemap-news.xml
         self.build_tech()
         for a in A.ARTICLES:
             self.build_article(a)
+        self.build_bulk()
         self.build_news()
         for n in self.news:
             self.build_news_detail(n)

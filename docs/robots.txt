@@ -22,7 +22,6 @@ User-agent: meta-externalagent
 Allow: /
 User-agent: Bytespider
 Allow: /
-Allow: /
 User-agent: Baiduspider
 Allow: /
 User-agent: Googlebot
