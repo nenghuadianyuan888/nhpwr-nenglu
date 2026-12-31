@@ -189,4 +189,7 @@ for x in errors[:60]:
     print("  ERROR", x)
 for x in warns[:40]:
     print("  WARN ", x)
+out = os.environ.get("SEO_AUDIT_OUT")
+if out:
+    open(out, "w", encoding="utf-8").write("\n".join(errors) + "\n---\n" + "\n".join(warns))
 sys.exit(1 if errors else 0)

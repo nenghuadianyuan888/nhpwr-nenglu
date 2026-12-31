@@ -116,6 +116,7 @@ class Site:
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="keywords" content="{E(kw)}">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <link rel="canonical" href="{canon}">
 <link rel="alternate" hreflang="zh-CN" href="{D}{alt_zh}">
 <link rel="alternate" hreflang="en" href="{D}{alt_en}">
@@ -189,6 +190,11 @@ class Site:
   </div></footer>'''
 
     def page(self, title, desc, path, body, en=False, active="", keywords="", extra="", og="/assets/img/og.jpg", track=True):
+        desc = (desc or "").strip()
+        if len(desc) > 158:
+            desc = desc[:156].rstrip("，,、；; ") + ("." if en else "。")
+        if len(desc) < 60:
+            desc = desc + (" Nenghua provides selection support, configuration notes and quotation reference for projects." if en else "能华机电提供选型、参数配置与报价参考，支持按项目定制，欢迎来电或在线咨询。")
         if track:
             self.pages.append((path, title, desc, "en" if en else "zh", keywords))
         doc = self.head(title, desc, path, en, keywords, extra, og) + f'''
@@ -367,7 +373,7 @@ class Site:
 <h2>Typical applications</h2><p>{E(l["brief"])} Typical configurations include grid-tied/off-grid microgrids, industrial parks, charging stations and distribution area interconnection.</p>
 <div class="btnrow"><a class="btn" href="/en/contact.html">Get a quote</a><a class="btn ghost" href="/en/solution.html">Solutions</a></div>
 </div></div></section>{self.cta(True)}'''
-            self.page(f"{l['en_name']} Manufacturer - {l['spec']} | Nenghua", l["en_summary"][:150], path, body, True, "product", keywords=l["en_name"])
+            self.page(f"{l['en_name']} Manufacturer | Nenghua", l["en_summary"][:150], path, body, True, "product", keywords=l["en_name"])
             return
         # 中文
         intro = "".join(f"<p>{E(p)}</p>" for p in l["intro"])
@@ -396,7 +402,9 @@ class Site:
 </div></div></section>{self.cta()}'''
         title = f"{l['name']}_{l['spec'].split('｜')[0].strip()}_厂家报价-能华机电"
         desc = f"{l['brief']}涵盖{ '、'.join(k for k in l['keywords'][:4]) }等选型要点，提供参数表、配置清单与报价。"[:150]
-        extra = f'<script type="application/ld+json">{faq_ld}</script><script type="application/ld+json">{self.crumb_ld(crumb, path)}</script>'
+        faq_page = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in l["faq"]]}, ensure_ascii=False)
+        extra = f'<script type="application/ld+json">{faq_ld}</script><script type="application/ld+json">{faq_page}</script><script type="application/ld+json">{self.crumb_ld(crumb, path)}</script>'
         self.page(title, desc, path, body, False, "product", keywords=",".join(l["keywords"]), extra=extra)
 
     def build_product_detail(self, p, en=False):
@@ -413,7 +421,7 @@ class Site:
 <div class="pmeta"><h2>{E(name)}</h2><p>{E(p['en_brief'])}</p><ul class="check">{''.join(f"<li>{E(x)}</li>" for x in p['features'])}</ul></div></div>
 <p>{E(p['en_brief'])} For detailed specifications and selection support, contact our engineers.</p>
 <div class="btnrow"><a class="btn" href="/en/contact.html">Get a quote</a></div></div></div></section>{self.cta(True)}'''
-            self.page(f"{p['en_name']} - {p['spec']} | Nenghua", p["en_brief"][:150], path, body, True, "product", keywords=p["en_name"])
+            self.page(f"{p['en_name']} | Nenghua", p["en_brief"][:150], path, body, True, "product", keywords=p["en_name"])
             return
         intro = "".join(f"<p>{E(x)}</p>" for x in p["intro"])
         feats = "".join(f"<li>{E(x)}</li>" for x in p["features"])
@@ -445,7 +453,7 @@ class Site:
         if en:
             cards = "".join(f'<a class="lcard" href="/en/solution/{s["slug"]}.html"><div class="ph"><img src="/assets/img/products/{s["img"]}" alt="{E(s["en_name"])}" loading="lazy"></div><div class="bd"><h3>{E(s["en_name"])}</h3><p>{E(s["en_brief"])}</p></div></a>' for s in X.SOLUTIONS)
             body = self.hero("Solutions", "Application solutions for buildings, parks, distribution areas, islands, charging stations and industrial sites.", crumb=[("Home", "/en/index.html"), ("Solutions", None)]) + f'''<section><div class="layout"><div class="main"><div class="grid g3">{cards}</div></div></div></section>{self.cta(True)}'''
-            self.page("Solutions - PV-Storage-DC Microgrid, Flexible Interconnection, Charging Station | Nenghua", "Application solutions for PV-storage-DC buildings, distribution area flexible interconnection, PV-storage-charging stations, islands and zero-carbon parks.", "/en/solution.html", body, True, "solution")
+            self.page("Solutions - DC Microgrid & Flexible Interconnection | Nenghua", "Application solutions for PV-storage-DC buildings, distribution area flexible interconnection, PV-storage-charging stations, islands and zero-carbon parks.", "/en/solution.html", body, True, "solution")
             return
         cards = "".join(f'''<a class="lcard" href="/solution/{s['slug']}.html"><div class="ph"><img src="/assets/img/products/{s['img']}" alt="{E(s['name'])}" loading="lazy"></div>
 <div class="bd"><h3>{E(s['name'])}</h3><p>{E(s['brief'])}</p><span class="kw">{E(s['scene'])}</span></div></a>''' for s in X.SOLUTIONS)
@@ -640,9 +648,13 @@ class Site:
 <h2>最新文章</h2><div class="grid g3">{latest}</div>
 <div class="btnrow"><a class="btn" href="/product/{l['slug']}.html">查看{E(l['name'])}产品参数</a><a class="btn ghost" href="/contact.html?product={E(l['name'])}">获取报价</a></div>
 </div></div></section>{self.cta()}'''
+            il = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": f"{l['name']}技术文章",
+                             "numberOfItems": B.PER_LINE,
+                             "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": D + r["path"], "name": r["title"]} for i, r in enumerate(self.bulk_by_line[lk][:24])]}, ensure_ascii=False)
             self.page(f"{l['name']}技术文章_{B.PER_LINE}篇选型与方案_能华机电",
                       f"{l['name']}技术文章汇总：{l['spec']}，涵盖原理、选型、安装调试、故障处理、成本预算与验收测试等 {B.PER_LINE:,} 篇文章。",
-                      f"/tech/hub-{l['slug']}.html", body, False, "tech", keywords=f"{l['name']},技术文章,选型,方案,价格")
+                      f"/tech/hub-{l['slug']}.html", body, False, "tech", keywords=f"{l['name']},技术文章,选型,方案,价格",
+                      extra=f'<script type="application/ld+json">{il}</script><script type="application/ld+json">{self.crumb_ld([("首页", "/index.html"), ("技术文章", "/tech.html"), (l["name"], f"/tech/hub-{l['slug']}.html")], f"/tech/hub-{l['slug']}.html")}</script>')
             for k in kws:
                 gids = B.kw_hub_gids(lk, k["i"] - 1)
                 cards = "".join(self.bulk_card(B.record(g)) for g in gids)
@@ -686,7 +698,7 @@ class Site:
         rel_prod = ""
         if target:
             rel_prod = f'<a href="/product/{l["slug"]}/{target["slug"]}.html">{E(target["name"])}<small>{E(target["spec"])}</small></a>'
-        rel = rel_prod + f'<a href="/product/{l["slug"]}.html">{E(l["name"])}<small>产品线</small></a>'
+        rel = rel_prod + f'<a href="/tech/hub-{l["slug"]}.html">更多{E(l["name"])}技术文章<small>{B.PER_LINE:,}篇</small></a><a href="/product/{l["slug"]}.html">{E(l["name"])}<small>产品线</small></a>'
         sol = next((s for s in X.SOLUTIONS if s["line"] == lk), None)
         if sol:
             rel += f'<a href="/solution/{sol["slug"]}.html">{E(sol["name"])}<small>解决方案</small></a>'
