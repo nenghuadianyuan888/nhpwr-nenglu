@@ -102,8 +102,19 @@ def submit(t):
 
 def main():
     dry = "--dry-run" in sys.argv
+    BA = None
+    if not dry:
+        try:
+            import backlink_auto as BA
+            new, _rep = BA.discover(verbose=False)
+            print("discover: new=%d" % len(new), [t["name"] for t in new], flush=True)
+        except Exception as e:
+            BA = None
+            print("discover fail:", repr(e)[:160], flush=True)
     targets = load("backlinks.json", [])
     state = load("backlinks_state.json", {})
+    if not isinstance(state, dict):
+        state = {}
     today = datetime.date.today().strftime("%Y-%m-%d")
     done = 0
     for t in targets:
@@ -119,7 +130,7 @@ def main():
         if dry:
             print("dry", name, t["post"])
             continue
-        res = submit(t)
+        res = BA.submit_auto(t) if (BA is not None and t.get("type") == "auto") else submit(t)
         st.update({"last_date": today, "last_result": res})
         st["ok_count"] = st.get("ok_count", 0) + (1 if res.get("ok") else 0)
         st["try_count"] = st.get("try_count", 0) + 1

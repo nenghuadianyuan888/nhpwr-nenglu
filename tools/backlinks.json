@@ -55,5 +55,137 @@
    "LOGO": "https://",
    "GMAP": "https://"
   }
+ },
+ {
+  "name": "viesearch.com",
+  "type": "auto",
+  "page": "https://viesearch.com/submit",
+  "post": "https://viesearch.com/submit",
+  "mapping": [
+   {
+    "name": "url",
+    "kind": "role",
+    "role": "url"
+   },
+   {
+    "name": "title",
+    "kind": "role",
+    "role": "title"
+   },
+   {
+    "name": "description",
+    "kind": "role",
+    "role": "desc"
+   },
+   {
+    "name": "category_slug",
+    "kind": "hidden",
+    "value": "0"
+   },
+   {
+    "name": "email",
+    "kind": "role",
+    "role": "email"
+   }
+  ],
+  "discovered_at": "2027-01-01"
+ },
+ {
+  "name": "activesearchresults.com",
+  "type": "auto",
+  "page": "https://www.activesearchresults.com/addwebsite.php",
+  "post": "https://www.activesearchresults.com/addwebsite.php",
+  "mapping": [
+   {
+    "name": "url",
+    "kind": "role",
+    "role": "url"
+   },
+   {
+    "name": "email",
+    "kind": "role",
+    "role": "email"
+   },
+   {
+    "name": "submiturl",
+    "kind": "submit",
+    "value": "Submit"
+   }
+  ],
+  "discovered_at": "2027-01-01"
+ },
+ {
+  "name": "247webdirectory.com",
+  "type": "auto",
+  "page": "https://www.247webdirectory.com/submit",
+  "post": "https://www.247webdirectory.com/submit/save",
+  "mapping": [
+   {
+    "name": "__RequestVerificationToken",
+    "kind": "hidden",
+    "value": "CfDJ8L_eK8sacS1MkZGc6qB1AIqAiRwHfxh1thnZlmF1_BqkLnDs1U3mkhYeIIpSlg4-dcPopW5PiHhSEOTzCTfF1MiQDpHdnWdwzByAjsppBrAs0QQyChb8d6G2M4DGhjJhvbh9JhRtgXNUq7ijP7kMVp4"
+   },
+   {
+    "name": "site_title",
+    "kind": "role",
+    "role": "title"
+   },
+   {
+    "name": "site_url",
+    "kind": "role",
+    "role": "url"
+   },
+   {
+    "name": "site_desc",
+    "kind": "role",
+    "role": "desc"
+   },
+   {
+    "name": "email_add",
+    "kind": "role",
+    "role": "email"
+   },
+   {
+    "name": "categ_cd",
+    "kind": "static",
+    "value": "56"
+   },
+   {
+    "name": "paid",
+    "kind": "static",
+    "value": "Basic"
+   },
+   {
+    "name": "captcha_answer",
+    "kind": "static",
+    "role": "captcha",
+    "value": "6"
+   }
+  ],
+  "discovered_at": "2027-01-01"
+ },
+ {
+  "name": "whatuseek.com",
+  "type": "auto",
+  "page": "https://www.whatuseek.com/addurl.shtml",
+  "post": "https://add.whatuseek.com/cgi-bin/addc_trans.cgi",
+  "mapping": [
+   {
+    "name": "submit_website__url",
+    "kind": "role",
+    "role": "url"
+   },
+   {
+    "name": "submit_contact__email",
+    "kind": "role",
+    "role": "email"
+   },
+   {
+    "name": "sub_col",
+    "kind": "submit",
+    "value": "Submit URL"
+   }
+  ],
+  "discovered_at": "2027-01-01"
  }
 ]

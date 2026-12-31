@@ -1,1 +1,79 @@
-[]
+{
+ "whatuseek.com": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://add.whatuseek.com/cgi-bin/addc_trans.cgi",
+   "good": true,
+   "bad": false
+  },
+  "ok_count": 1
+ },
+ "rjcwild (TerraLink)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://rjcwild.xyz/add.php",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1
+ },
+ "Zearches": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "code": 200,
+   "final": "https://zearches.com/?status=error&code=turnstile_failed#submission-feedback",
+   "status": "error"
+  },
+  "ok_count": 0,
+  "try_count": 1
+ },
+ "Jayde (Free listing)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.jayde.com/landing.html",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1
+ },
+ "viesearch.com": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "error": "HTTP 429 {\"success\":false,\"message\":\"An unconfirmed submission already exists for this email address. Please check your inbox for the verification link before submitting more.\"}"
+  },
+  "ok_count": 0,
+  "try_count": 1
+ },
+ "activesearchresults.com": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.activesearchresults.com/urladdedconfirm.php",
+   "good": true,
+   "bad": false
+  },
+  "ok_count": 1,
+  "try_count": 1
+ },
+ "247webdirectory.com": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "code": 200,
+   "final": "https://www.247webdirectory.com/submit/save",
+   "good": false,
+   "bad": true
+  },
+  "ok_count": 0,
+  "try_count": 1
+ }
+}

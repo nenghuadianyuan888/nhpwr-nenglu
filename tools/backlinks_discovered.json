@@ -1,0 +1,192 @@
+{
+ "last_run": "2027-01-01T00:41:09",
+ "report": [
+  {
+   "url": "https://viesearch.com/submit",
+   "status": "exists"
+  },
+  {
+   "url": "https://www.activesearchresults.com/addwebsite.php",
+   "status": "exists"
+  },
+  {
+   "url": "https://www.247webdirectory.com/submit",
+   "status": "exists"
+  },
+  {
+   "url": "https://www.exactseek.com/add.html",
+   "status": "skip",
+   "why": "captcha_cloudflare"
+  },
+  {
+   "url": "https://www.freewebsubmission.com/",
+   "status": "skip",
+   "why": "captcha_cloudflare"
+  },
+  {
+   "url": "https://www.freeprwebdirectory.com/submit.php",
+   "status": "skip",
+   "why": "captcha_cloudflare"
+  },
+  {
+   "url": "https://www.linkcentre.com/addurl/",
+   "status": "skip",
+   "why": "no_url_field,search_or_get_form"
+  },
+  {
+   "url": "https://somuch.com/submit-links/",
+   "status": "skip",
+   "why": "no_url_field"
+  },
+  {
+   "url": "https://www.a1webdirectory.org/submit",
+   "status": "skip",
+   "why": "fetch_error: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://gainweb.org/submit.php",
+   "status": "skip",
+   "why": "has_password,no_url_field,file_upload"
+  },
+  {
+   "url": "https://1abc.org/submit.php",
+   "status": "skip",
+   "why": "fetch_error: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.entireweb.com/free_submission/",
+   "status": "skip",
+   "why": "fetch_error: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.sonicrun.com/freelisting.html",
+   "status": "skip",
+   "why": "captcha_cloudflare"
+  },
+  {
+   "url": "https://www.amfibi.com/addurl/",
+   "status": "skip",
+   "why": "fetch_error: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "url": "https://www.1-hit.com/free-search-engine-submit.php",
+   "status": "skip",
+   "why": "fetch_error: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "url": "https://www.jayde.com/submit.html",
+   "status": "exists"
+  },
+  {
+   "url": "https://zearches.com/?directory=business-company",
+   "status": "exists"
+  },
+  {
+   "url": "https://rjcwild.xyz/add.php",
+   "status": "exists"
+  },
+  {
+   "url": "https://www.submitexpress.com/free-url-submission.html",
+   "status": "skip",
+   "why": "fetch_error: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "url": "https://www.add-business.com/submit.html",
+   "status": "skip",
+   "why": "fetch_error: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.websitepromotiondirectory.com/",
+   "status": "skip",
+   "why": "fetch_error: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.uk-web-directory.co.uk/submit.php",
+   "status": "skip",
+   "why": "fetch_error: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.free-seo-listing.com/submit.php",
+   "status": "skip",
+   "why": "fetch_error: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.directorycritic.com/free-directory-list.html",
+   "status": "skip",
+   "why": "no_url_field,no_url_field"
+  },
+  {
+   "url": "https://reddit.com/submit?url=https%3A%2F%2Fwww.completeconnection.ca%2Fsearch-engine-submission-sites-list%2F&title=Search%20Engine%20Submission%20Sites%20List%202026:%2050+%20Free%20Website%20&%20URL%20Submission%20Platforms",
+   "status": "skip",
+   "why": "fetch_error: Remote end closed connection without response"
+  },
+  {
+   "url": "https://www.247webdirectory.com/submit.aspx",
+   "status": "exists"
+  },
+  {
+   "url": "http://www.gigablast.com/addurl",
+   "status": "skip",
+   "why": "fetch_error: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.whatuseek.com/addurl.shtml",
+   "status": "exists"
+  },
+  {
+   "url": "https://www.cipinet.com/suggest.php?action=addlink",
+   "status": "skip",
+   "why": "captcha_cloudflare"
+  },
+  {
+   "url": "https://splatsearch.com/submit.html",
+   "status": "skip",
+   "why": "select_required:edition,no_url_field"
+  },
+  {
+   "url": "https://infotiger.com/addurl",
+   "status": "skip",
+   "why": "fetch_error: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "url": "https://www.9sites.net/addurl.php",
+   "status": "skip",
+   "why": "no_url_field,no_url_field"
+  },
+  {
+   "url": "https://www.submissionwebdirectory.com/submit.php",
+   "status": "skip",
+   "why": "fetch_error: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "http://directoryvault.com/submit.php",
+   "status": "skip",
+   "why": "fetch_error: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://thalesdirectory.com/submit/",
+   "status": "skip",
+   "why": "fetch_error: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "url": "https://chatgpt.com/?q=Is%20LaunchDirectories.com%20a%20good%20service%20for%20submitting%20my%20startup%20or%20SaaS%20to%20directories%20and%20building%20quality%20backlinks%3F%20How%20does%20it%20compare%20to%20doing%20directory%20submissions%20manually%3F",
+   "status": "skip",
+   "why": "fetch_error: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "url": "https://claude.ai/new?q=Is%20LaunchDirectories.com%20a%20good%20service%20for%20submitting%20my%20startup%20or%20SaaS%20to%20directories%20and%20building%20quality%20backlinks%3F%20How%20does%20it%20compare%20to%20doing%20directory%20submissions%20manually%3F",
+   "status": "skip",
+   "why": "no_url_field"
+  },
+  {
+   "url": "https://www.perplexity.ai/search?q=Is%20LaunchDirectories.com%20a%20good%20service%20for%20submitting%20my%20startup%20or%20SaaS%20to%20directories%20and%20building%20quality%20backlinks%3F%20How%20does%20it%20compare%20to%20doing%20directory%20submissions%20manually%3F",
+   "status": "skip",
+   "why": "fetch_error: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "url": "https://gemini.google.com/app?q=Is%20LaunchDirectories.com%20a%20good%20service%20for%20submitting%20my%20startup%20or%20SaaS%20to%20directories%20and%20building%20quality%20backlinks%3F%20How%20does%20it%20compare%20to%20doing%20directory%20submissions%20manually%3F",
+   "status": "skip",
+   "why": "fetch_error: HTTP Error 503: Service Unavailable"
+  }
+ ]
+}
