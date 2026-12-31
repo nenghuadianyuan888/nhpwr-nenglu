@@ -22,7 +22,7 @@
   "try_count": 1
  },
  "Zearches": {
-  "last_date": "2027-01-01",
+  "last_date": "2026-12-31",
   "last_result": {
    "ok": false,
    "code": 200,
@@ -30,7 +30,7 @@
    "status": "error"
   },
   "ok_count": 0,
-  "try_count": 1
+  "try_count": 2
  },
  "Jayde (Free listing)": {
   "last_date": "2027-01-01",
@@ -44,13 +44,13 @@
   "try_count": 1
  },
  "viesearch.com": {
-  "last_date": "2027-01-01",
+  "last_date": "2026-12-31",
   "last_result": {
    "ok": false,
    "error": "HTTP 429 {\"success\":false,\"message\":\"An unconfirmed submission already exists for this email address. Please check your inbox for the verification link before submitting more.\"}"
   },
   "ok_count": 0,
-  "try_count": 1
+  "try_count": 2
  },
  "activesearchresults.com": {
   "last_date": "2027-01-01",
@@ -65,7 +65,7 @@
   "try_count": 1
  },
  "247webdirectory.com": {
-  "last_date": "2027-01-01",
+  "last_date": "2026-12-31",
   "last_result": {
    "ok": false,
    "code": 200,
@@ -74,6 +74,6 @@
    "bad": true
   },
   "ok_count": 0,
-  "try_count": 1
+  "try_count": 2
  }
 }
