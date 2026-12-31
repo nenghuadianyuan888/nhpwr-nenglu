@@ -2,14 +2,26 @@ name: https-cert-check
 on:
   schedule:
     - cron: "30 3 * * 1"   # 每周一 11:30 Asia/Shanghai
+    - cron: "0 */6 * * *"  # 每 6 小时补检一次，证书签发后自动开启强制 HTTPS
   workflow_dispatch:
 permissions:
   contents: read
-  pages: read
+  pages: write
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      - name: Enable enforce-HTTPS once certificate is provisioned
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cert=$(curl -s -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/${{ github.repository }}/pages | python3 -c "import sys,json;print((json.load(sys.stdin).get('https_certificate') or {}).get('state',''))")
+          echo "cert state: $cert"
+          if [ "$cert" = "approved" ] || [ "$cert" = "uploaded" ]; then
+            curl -s -X PUT -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+              https://api.github.com/repos/${{ github.repository }}/pages -d '{"https_enforced":true}' | head -c 300
+          fi
       - name: Check HTTPS certificate expiry and site status
         run: |
           set -e
@@ -17,4 +29,4 @@ jobs:
           code=$(curl -s -o /dev/null -w "%{http_code}" https://nenglu.nhpwr.com/)
           echo "HTTP status: $code"
           test "$code" = "200"
-          # GitHub Pages 对自定义域名自动签发并续期 Let's Encrypt 证书；本任务每周校验，证书剩余不足 14 天会失败并触发 GitHub 通知
+          # GitHub Pages 对自定义域名自动签发并续期 Let's Encrypt 证书；本任务巡检，证书剩余不足 14 天会失败并触发 GitHub 通知

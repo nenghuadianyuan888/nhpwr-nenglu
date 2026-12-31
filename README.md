@@ -19,6 +19,6 @@ cd docs && python3 -m http.server 8899
 
 ## 部署
 - 仓库：`https://github.com/nenghuadianyuan888/nhpwr-nenglu`（main 分支 `/docs` 目录，GitHub Pages）
-- 自定义域名：`docs/CNAME` = `nenglu.nhpwr.com`；在西部数码为 `nenglu` 添加 CNAME 记录指向 `nenghuadianyuan888.github.io`
+- 自定义域名：`docs/CNAME` = `nenglu.nhpwr.com`；`nhpwr.com` 的 DNS 托管在 Cloudflare（NS：dara/robert.ns.cloudflare.com），已添加 `nenglu` CNAME → `nenghuadianyuan888.github.io`（仅 DNS、不代理）。西部数码面板的解析因域名 DNS 不在其服务器而不生效
 - 询盘表单：Web3Forms（access_key 写在 `gen.py` contact_form 中），提交后发送到 18766446695@163.com
 - IndexNow key：`2f8c1d4b7a6e4f0c9b3a5d8e7f6a1c2b`（docs 根目录同名 txt；仓库 Actions 变量 INDEXNOW_KEY 可选覆盖）
