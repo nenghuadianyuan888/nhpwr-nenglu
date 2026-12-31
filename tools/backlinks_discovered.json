@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-31T16:43:16",
+ "last_run": "2027-01-01T07:58:33",
  "report": [
   {
    "url": "https://viesearch.com/submit",
@@ -45,18 +45,17 @@
   },
   {
    "url": "https://gainweb.org/submit.php",
-   "status": "skip",
-   "why": "has_password,no_url_field,file_upload"
+   "status": "exists"
   },
   {
    "url": "https://1abc.org/submit.php",
    "status": "skip",
-   "why": "fetch_error: HTTP Error 404: Not Found"
+   "why": "fetch_error: HTTP Error 503: Service Unavailable"
   },
   {
    "url": "https://www.entireweb.com/free_submission/",
    "status": "skip",
-   "why": ""
+   "why": "fetch_error: HTTP Error 403: Forbidden"
   },
   {
    "url": "https://www.sonicrun.com/freelisting.html",
@@ -66,7 +65,7 @@
   {
    "url": "https://www.amfibi.com/addurl/",
    "status": "skip",
-   "why": ""
+   "why": "fetch_error: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "url": "https://www.1-hit.com/free-search-engine-submit.php",
@@ -88,7 +87,7 @@
   {
    "url": "https://www.submitexpress.com/free-url-submission.html",
    "status": "skip",
-   "why": "fetch_error: HTTP Error 404: Not Found"
+   "why": "fetch_error: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "url": "https://www.add-business.com/submit.html",
@@ -118,7 +117,7 @@
   {
    "url": "https://reddit.com/submit?url=https%3A%2F%2Fwww.completeconnection.ca%2Fsearch-engine-submission-sites-list%2F&title=Search%20Engine%20Submission%20Sites%20List%202026:%2050+%20Free%20Website%20&%20URL%20Submission%20Platforms",
    "status": "skip",
-   "why": "fetch_error: HTTP Error 403: Blocked"
+   "why": "fetch_error: HTTP Error 503: Service Unavailable"
   },
   {
    "url": "https://www.247webdirectory.com/submit.aspx",
@@ -146,7 +145,7 @@
   {
    "url": "https://infotiger.com/addurl",
    "status": "skip",
-   "why": "fetch_error: HTTP Error 404: Not Found"
+   "why": "fetch_error: HTTP Error 503: Service Unavailable"
   },
   {
    "url": "https://www.9sites.net/addurl.php",
@@ -156,7 +155,7 @@
   {
    "url": "https://www.submissionwebdirectory.com/submit.php",
    "status": "skip",
-   "why": "captcha_cloudflare"
+   "why": "fetch_error: HTTP Error 403: Forbidden"
   },
   {
    "url": "http://directoryvault.com/submit.php",
@@ -171,22 +170,2996 @@
   {
    "url": "https://chatgpt.com/?q=Is%20LaunchDirectories.com%20a%20good%20service%20for%20submitting%20my%20startup%20or%20SaaS%20to%20directories%20and%20building%20quality%20backlinks%3F%20How%20does%20it%20compare%20to%20doing%20directory%20submissions%20manually%3F",
    "status": "skip",
-   "why": "no_url_field,no_url_field,no_url_field,no_url_field,no_url_field,no_url_field,no_url_field"
+   "why": "fetch_error: HTTP Error 503: Service Unavailable"
   },
   {
    "url": "https://claude.ai/new?q=Is%20LaunchDirectories.com%20a%20good%20service%20for%20submitting%20my%20startup%20or%20SaaS%20to%20directories%20and%20building%20quality%20backlinks%3F%20How%20does%20it%20compare%20to%20doing%20directory%20submissions%20manually%3F",
    "status": "skip",
-   "why": "fetch_error: HTTP Error 403: Forbidden"
+   "why": "no_url_field"
   },
   {
    "url": "https://www.perplexity.ai/search?q=Is%20LaunchDirectories.com%20a%20good%20service%20for%20submitting%20my%20startup%20or%20SaaS%20to%20directories%20and%20building%20quality%20backlinks%3F%20How%20does%20it%20compare%20to%20doing%20directory%20submissions%20manually%3F",
    "status": "skip",
-   "why": "fetch_error: HTTP Error 403: Forbidden"
+   "why": "fetch_error: Remote end closed connection without response"
   },
   {
    "url": "https://gemini.google.com/app?q=Is%20LaunchDirectories.com%20a%20good%20service%20for%20submitting%20my%20startup%20or%20SaaS%20to%20directories%20and%20building%20quality%20backlinks%3F%20How%20does%20it%20compare%20to%20doing%20directory%20submissions%20manually%3F",
    "status": "skip",
-   "why": ""
+   "why": "fetch_error: HTTP Error 503: Service Unavailable"
   }
- ]
+ ],
+ "probed": {
+  "houzz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "avvo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "findlaw.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "zillow.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "seosandwitch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://seosandwitch.com/ahrefs-vs-semrush-vs-ubersuggest/"
+  },
+  "lawyers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "justia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "alternativeto.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "angi.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "loopnet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "g2.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "capterra.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "sourceforge.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "zocdoc.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "vitals.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "thumbtack.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://thumbtack.com/"
+  },
+  "goodfirms.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "realtor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "healthgrades.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "clutch.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "botw.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "dirjournal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "entireweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "tripadvisor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "alive-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "somuch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://somuch.com/submit-links/"
+  },
+  "abc-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.abc-directory.com/submiturl"
+  },
+  "linkcentre.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.linkcentre.com/addurl/"
+  },
+  "jasminedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.jasminedirectory.com/index.php?a=2070753691"
+  },
+  "joeant.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://joeant.com/DIR/add_URL/25000"
+  },
+  "9sites.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://9sites.net/addurl.php"
+  },
+  "highrankdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "submissionwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "sitepromotiondirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.sitepromotiondirectory.com/submit.php"
+  },
+  "a1webdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "directory6.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "skaffe.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "prolinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.prolinkdirectory.com/submit.php"
+  },
+  "global-weblinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.global-weblinks.com/addlink.asp"
+  },
+  "cipinet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.cipinet.com/submit.php"
+  },
+  "worldweb-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "freewebsubmission.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.freewebsubmission.com/"
+  },
+  "onlinewebmarks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "tupalo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "tkseo.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "wellfound.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://wellfound.com/"
+  },
+  "ourdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "directoryworld.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directoryworld.net/"
+  },
+  "linkpedia.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://linkpedia.net/"
+  },
+  "ontoplist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.ontoplist.com/join/"
+  },
+  "avivadirectory.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.avivadirectory.com/submit.php",
+   "home": "https://www.avivadirectory.com/",
+   "type": "token"
+  },
+  "trulia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.trulia.com/"
+  },
+  "directoryempire.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://directoryempire.info/"
+  },
+  "bloggernity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 302: The HTTP server returned a redirect error that would lead to an "
+  },
+  "1websdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "websquash.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://websquash.com/submit.php"
+  },
+  "acedirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://acedirectory.org/submit"
+  },
+  "exactseek.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.exactseek.com/add.html"
+  },
+  "activdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://activdirectory.net/submit"
+  },
+  "submitexpress.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "target-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "bloghints.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "01webdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.01webdirectory.com/submitguide.aspx"
+  },
+  "familyfriendlysites.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "pearltrees.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.pearltrees.com/"
+  },
+  "digg.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "submission4u.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "releasewire.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://www.releasewire.com/"
+  },
+  "blogarama.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "diigo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "plurk.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "slashdot.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://slashdot.org/"
+  },
+  "metafilter.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "bookmax.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "launch.backlinkbot.ai": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://launch.backlinkbot.ai/submit"
+  },
+  "papaly.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://papaly.com/"
+  },
+  "free-weblink.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "raindrop.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://raindrop.io/"
+  },
+  "instapaper.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://instapaper.com/"
+  },
+  "backlinkbot.beehiiv.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "app.backlinkbot.ai": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://app.backlinkbot.ai/login?next=%2Fdashboard"
+  },
+  "completeconnection.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "xautodm.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "hearbuyers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "cal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://cal.com/"
+  },
+  "dropmark.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.dropmark.com/"
+  },
+  "bibsonomy.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.bibsonomy.org/pow-challenge/?return=%2F"
+  },
+  "ahrefs.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ahrefs.com/"
+  },
+  "scoop.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.scoop.it/en/"
+  },
+  "uprankr.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.uprankr.com/"
+  },
+  "amfibi.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "gainweb.org": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://gainweb.org/submit.php",
+   "home": "https://gainweb.org/",
+   "type": "token"
+  },
+  "gigablast.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  "freeprwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.freeprwebdirectory.com/submit.php"
+  },
+  "whatuseek.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.whatuseek.com/addurl.shtml"
+  },
+  "searchadvisor.naver.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://searchadvisor.naver.com/"
+  },
+  "splatsearch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.splatsearch.com/submit/"
+  },
+  "ziyuan.baidu.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ziyuan.baidu.com/?castk=LTE%3D"
+  },
+  "ezistreet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://ezistreet.com/"
+  },
+  "freeadstime.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "infotiger.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "search.seznam.cz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.seznam.cz/?clid=searchHP&cwtkn=di95fi83PDo0NTo7PTQ8NSM4OTohL29lLzcvXnRIOUBZfD9HPDUvIS9_ZGkvNy9vNTxvOmxpbCBob2g9IDk0PTkgND05OCA9OGk6OjxvPm86bDgvcA"
+  },
+  "directoryvault.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://directoryvault.com/listing-options/"
+  },
+  "all-products-services.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://all-products-services.com/"
+  },
+  "seodirectoryonline.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://seodirectoryonline.org/"
+  },
+  "directorystaff.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directorystaff.com/"
+  },
+  "indexnow.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.indexnow.org/"
+  },
+  "ntdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://ntdirectory.com/"
+  },
+  "1-hit.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.1-hit.com/"
+  },
+  "pakadtrader.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "canopusdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://canopusdirectory.com/"
+  },
+  "linkdir4u.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "http://www.linkdir4u.com/submit-link.php"
+  },
+  "sonicrun.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.sonicrun.com/"
+  },
+  "seodeeplinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "weboworld.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "pakranks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.pakranks.com/"
+  },
+  "taurusdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://taurusdirectory.com/"
+  },
+  "wlddirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://wlddirectory.com/"
+  },
+  "stare-at.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 400: Bad Request"
+  },
+  "urltrawler.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "seorange.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "yellowlinker.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://yellowlinker.com/"
+  },
+  "redlinker.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://redlinker.com/"
+  },
+  "ayroo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.ayroo.com/"
+  },
+  "pinklinker.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://pinklinker.com/"
+  },
+  "blahoo.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://blahoo.net/"
+  },
+  "caida.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://caida.eu/submit.php"
+  },
+  "onemilliondirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.onemilliondirectory.com/"
+  },
+  "postfreedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://postfreedirectory.com/"
+  },
+  "the.topentry.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "gtglax.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "greylinker.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://greylinker.com/"
+  },
+  "thalesdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://thalesdirectory.com/"
+  },
+  "directory.edom.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "1abc.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.1abc.org/"
+  },
+  "directory-free.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.directory-free.com/submit/submit.php"
+  },
+  "worldwebwall.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.worldwebwall.com/"
+  },
+  "morefunz.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://morefunz.com/submit-url",
+   "home": "https://morefunz.com/",
+   "type": "token"
+  },
+  "targetsviews.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://targetsviews.com/"
+  },
+  "zopso.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "leadinglinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.leadinglinkdirectory.com/"
+  },
+  "comoestamos.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://comoestamos.com/search/"
+  },
+  "callyourcountry.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://callyourcountry.com/"
+  },
+  "goworkable.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://goworkable.com/"
+  },
+  "link1directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "faviconstyle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://faviconstyle.com/user/login"
+  },
+  "hawkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hawkdirectory.com/"
+  },
+  "hamsterdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "magpiedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://magpiedirectory.com/"
+  },
+  "seoseek.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "fivestarsautopawn.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 521: Unknown"
+  },
+  "dirhello.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://dirhello.com/"
+  },
+  "erskinedesign.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "ellysdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "linkspurt.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.citiesforcitizenship.com/"
+  },
+  "24directory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "gcast.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "anirbans.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "canadawebdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.canadawebdir.com/submit.php"
+  },
+  "propellerdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.propellerdir.com/submit"
+  },
+  "dn2i.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://dn2i.com/"
+  },
+  "ukdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "fivestarscenter.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://fivestarscenter.com/"
+  },
+  "corpdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "webdirectory.co.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "ncdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "blpdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "india.neobacklinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 404: Not Found"
+  },
+  "ahmedabad.backlinkpower.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://ahmedabad.backlinkpower.com.ar/"
+  },
+  "workdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://workdirectory.info/"
+  },
+  "sergiuungureanu.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "http://www.sergiuungureanu.com/submit"
+  },
+  "kawakaa.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://kawakaa.info/"
+  },
+  "mydannyseo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "vbdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://vbdirectory.info/"
+  },
+  "directorycircle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directorycircle.com/"
+  },
+  "000directory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://000directory.com.ar/"
+  },
+  "thewebdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.thewebdirectory.org/choose-review-type"
+  },
+  "5submission.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://5submission.com/"
+  },
+  "fat64.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://fat64.net/add-url.html"
+  },
+  "drtest.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.qfind.net/?_inv"
+  },
+  "fearinc.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "csubilc.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "ourss.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "widedir.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "mywebdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "firstppt.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "txtlinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://txtlinks.com/sug_cat.php?parent_id=0"
+  },
+  "sjclassifieds.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "esearch.xyz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "tfwd.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://gj.zgys.org/"
+  },
+  "quickdirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.quickdirectory.biz/index.php?page=how_to_submit"
+  },
+  "freeweb.org.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "hostingtres.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "findlink.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "hotcooldir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hotcooldir.com/"
+  },
+  "directoryelite.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "vine8.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "ny24hrweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "linknom.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://linknom.com/listing-options/"
+  },
+  "directoriesweb.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "contentclear.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "add-page.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "golddirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://golddirectory.info/"
+  },
+  "celestialdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "unique-listing.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://unique-listing.com/"
+  },
+  "alinkdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "productselectoren.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.productselectoren.com/submit.php"
+  },
+  "midgetsexgalleries.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "bedwan.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "moonsunfavor.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "websitelist.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "web-host-industry.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "businesslisting.org.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://businesslisting.org.uk/"
+  },
+  "ocsum.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "cirdra.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://cirdra.com/"
+  },
+  "pune.freelinkdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "newfreedirectory.com.ar.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "jaipur.futbollinker.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "lucknow.gamelinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "dirsubmission.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://dirsubmission.co.uk/"
+  },
+  "tiptopdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "justdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://justdirectory.org/"
+  },
+  "stansmithshoes.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "webglance.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://webglance.com/submit.php"
+  },
+  "connectseo.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "linkshere.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "biddingdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "linkindex.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://linkindex.biz/"
+  },
+  "directoryws.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directoryws.com/"
+  },
+  "trafficdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://trafficdirectory.org/"
+  },
+  "keytradeinvest.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "addnewlink.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://addnewlink.com.ar/submit.php"
+  },
+  "optimisationdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://optimisationdirectory.info/"
+  },
+  "inyectronicawc.neobacklinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 404: Not Found"
+  },
+  "khersonrent.neobacklinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 404: Not Found"
+  },
+  "gtspauae.neobacklinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 404: Not Found"
+  },
+  "livepopular.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://livepopular.com/"
+  },
+  "executivedirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "authorizeddir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.authorizeddir.com/submit"
+  },
+  "submityourlink.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "goaflam.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "linkswizard.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "starsdirectory.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "holovibes.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "lepsiasplatka.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "fivestarfastlane.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "arcticdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://arcticdirectory.com/"
+  },
+  "links.snbuysell.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "darkdir.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://darkdir.info/"
+  },
+  "82470.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "a2place.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://a2place.com/submit"
+  },
+  "mayorken.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "nuclearland.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "abovealldirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://abovealldirectory.com/"
+  },
+  "onecooldir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "indore.linksef.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "latadirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "projectcollabmanila.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "poliana.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "bizz-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://bizz-directory.com/"
+  },
+  "seoapex.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://seoapex.co.uk/"
+  },
+  "blackgreendirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "abacusseo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://abacusseo.com/"
+  },
+  "namedirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "cafelaunch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "ampledirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "dir.specialistauctions.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "zendirectory.neobacklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "freewebdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "web-host-industry.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "businessindex.xyz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://businessindex.xyz/"
+  },
+  "aviva.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.aviva.co.uk:443/"
+  },
+  "karnataka.seofriendly.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://karnataka.seofriendly.com.ar/"
+  },
+  "seofriendly.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://seofriendly.com.ar/"
+  },
+  "ananar.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ananar.com/"
+  },
+  "directory.travelagent.win": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://directory.travelagent.win/submit.php"
+  },
+  "gimpsy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://gimpsy.com/plan"
+  },
+  "bbb.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "pegasusdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://pegasusdirectory.com/login/?redirect_to=https%3A%2F%2Fpegasusdirectory.com%2Fadd-directory-listing%2F"
+  },
+  "abilogic.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.abilogic.com/add-url/"
+  },
+  "secretsearchenginelabs.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "dealdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "xxx-69.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://xxx-69.net/"
+  },
+  "businessfreedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "royallinkup.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "claude.ai": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://claude.com/app-unavailable-in-region#_"
+  },
+  "healthdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://perfectdomain.com/domain/healthdir.com"
+  },
+  "financedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "yellowpages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "canadadir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "ezilon.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.ezilon.com/404.html"
+  },
+  "australiadir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "traveldir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://traveldir.com/"
+  },
+  "chatgpt.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "perplexity.ai": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "legaldirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "buzz4ai.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "alltheweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "starsdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "directorymaster.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "ukdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ukdirectory.com/"
+  },
+  "usadirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "prdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "indiadir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://indiadir.com/"
+  },
+  "coveragepush.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://coveragepush.com/"
+  },
+  "firstlinkonline.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "local.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.local.com/seo-tools/reviews/ubersuggest"
+  },
+  "thedirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "ocsum.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "khersonrent.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  "simpledirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "vipdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "hostingtres.neobacklinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 404: Not Found"
+  },
+  "prsl.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://prsl.info/"
+  },
+  "marketinghack4u.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://marketinghack4u.com/"
+  },
+  "intercambioseo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://intercambioseo.com/"
+  },
+  "escortlinkdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://escortlinkdirectory.info/"
+  },
+  "linksef.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://linksef.info/"
+  },
+  "elocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://elocal.com/"
+  },
+  "deeperlinks.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://deeperlinks.info/"
+  },
+  "weblister.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://weblister.com.ar/"
+  },
+  "ukinternetdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.ukinternetdirectory.net/submit.php"
+  },
+  "alistdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://alistdirectory.com/listing-options/"
+  },
+  "fire-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://fire-directory.com/"
+  },
+  "localsites.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "gmawebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.gmawebdirectory.com/submit.php"
+  },
+  "canadiandirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.canadiandirectory.org/submit.php"
+  },
+  "splut.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "generalshoppingdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "fashionlistings.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:Remote end closed connection without response"
+  },
+  "allbusinessdirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.allbusinessdirectory.biz/directory.php?page=submission-guidelines"
+  },
+  "gtawebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.gtawebdirectory.com/submit.php"
+  },
+  "ranaf.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:Remote end closed connection without response"
+  },
+  "freeinternetwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "digabusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.digabusiness.com/submit.php"
+  },
+  "britainbusinessdirectory.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.britainbusinessdirectory.com/submit.php",
+   "home": "https://www.britainbusinessdirectory.com/",
+   "type": "simple"
+  },
+  "hotfrog.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.com/"
+  },
+  "marketingwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.marketingwebdirectory.com/submit"
+  },
+  "qualityinternetdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.qualityinternetdirectory.com/submit.php"
+  },
+  "directoryseo.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 409: Conflict"
+  },
+  "usinvestmentdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://usinvestmentdirectory.com/"
+  },
+  "best-financial-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://best-financial-directory.com/"
+  },
+  "theseoking.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "marketinginternetdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.marketinginternetdirectory.com/submit.php"
+  },
+  "findermaster.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "wallclassifieds.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "nonar.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "techdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://techdir.com/"
+  },
+  "hdvconnect.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hdvconnect.com/cgi-sys/suspendedpage.cgi"
+  },
+  "the-web-directory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "http://www.the-web-directory.co.uk/sug_cat.php?parent_id=0"
+  },
+  "advancedseodirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://advancedseodirectory.com/"
+  },
+  "asia-web-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "addlinkzfree.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://addlinkzfree.com/"
+  },
+  "directory.ac": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://directory.ac/"
+  },
+  "search-group.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://search-group.com/submit/"
+  },
+  "viewfreeads.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "anaximanderdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "ldmstudio.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ldmstudio.com/"
+  },
+  "directorybin.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://directorybin.com/listing-options/"
+  },
+  "lifetimelinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "domaining.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.domaining.in/"
+  },
+  "freedirectory-listings.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://freedirectory-listings.org/submit-site/"
+  },
+  "busybits.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://busybits.com/"
+  },
+  "prolink-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "sublimelink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://sublimelink.org/"
+  },
+  "alistsites.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://alistsites.com/listing-options/"
+  },
+  "angelsdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "alivelink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://alivelink.org/"
+  },
+  "robolinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "pr3plus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://pr3plus.com/listing-options/"
+  },
+  "piratedirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://piratedirectory.org/"
+  },
+  "list-listings.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://list-listings.org/"
+  },
+  "textlinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.textlinkdirectory.com/"
+  },
+  "hotdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://hotdirectory.net/submit"
+  },
+  "asklink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://asklink.org/"
+  },
+  "abstractdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://abstractdirectory.net/submit"
+  },
+  "skoobe.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.skoobe.biz/"
+  },
+  "bestbuydir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "poordirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://poordirectory.com/"
+  },
+  "exampledir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://exampledir.com/submit"
+  },
+  "ebay-dir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://ebay-dir.com/submit"
+  },
+  "ask-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://ask-directory.com/"
+  },
+  "efficientdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://efficientdirectory.com/"
+  },
+  "tsection.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://www.tsection.com/"
+  },
+  "relevantdirectories.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "relevantdirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "hotld.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.buyersindex.com/"
+  },
+  "ifidir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "afunnydir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://afunnydir.com/browser-check/index.html?i=71aa1603d81272df&a=*&s=s4&k=0432804f194aa4d66472d027&g=9437b101022cb1f4d84514080cdcea76&x=on&h=afunnydir.com&u=/"
+  },
+  "evolvingcritic.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://evolvingcritic.com/"
+  },
+  "homepageseek.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://homepageseek.com/policies.htm"
+  },
+  "craigslistdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 509: Unknown"
+  },
+  "info-listings.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "athenelinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://athenelinks.com/submit.php"
+  },
+  "bobresources.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://bobresources.com/submit.php"
+  },
+  "upsdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://upsdirectory.com/submit"
+  },
+  "theredtree.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://theredtree.com/submit.php"
+  },
+  "linkdirectorylistings.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://linkdirectorylistings.org/submit-site/"
+  },
+  "bahiacar.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.bahiacar.com/submit_url.php",
+   "home": "https://www.bahiacar.com/",
+   "type": "simple"
+  },
+  "abstractdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "blogheist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://blogheist.com/"
+  },
+  "weddo.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "globaldirectorylisting.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://globaldirectorylisting.com/"
+  },
+  "dir-submitter.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "dracodirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://dracodirectory.com/"
+  },
+  "the-free-directory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://the-free-directory.co.uk/submit/"
+  },
+  "dirwell.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://dirwell.com/"
+  },
+  "dev.to": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://dev.to/submit.html"
+  },
+  "craigslistdir.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:Remote end closed connection without response"
+  },
+  "indiehackers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "godirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://godirectory.org/"
+  },
+  "hitwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.hitwebdirectory.com/submit.php"
+  },
+  "intelseek.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://intelseek.com/"
+  },
+  "turbo0.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://turbo0.com/auth/login?callbackUrl=%2Fsubmit"
+  },
+  "saashub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "whitespark.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://whitespark.ca/"
+  },
+  "findly.tools": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://findly.tools/sign-in?from=%2Fsubmit"
+  },
+  "hackmd.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "goodaitools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://goodaitools.com/login?redirect=%2Fget-started"
+  },
+  "dang.ai": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "hashnode.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hashnode.com/"
+  },
+  "tranco-list.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tranco-list.eu/"
+  },
+  "aiagentsdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aiagentsdirectory.com/submit-agency"
+  },
+  "openhunts.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://openhunts.com/sign-in?redirect=/projects/submit"
+  },
+  "peerpush.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://peerpush.com/submit"
+  },
+  "futuretools.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://futuretools.io/submit-a-tool"
+  },
+  "dofollow.tools": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://dofollow.tools/submit"
+  },
+  "auraplusplus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://auraplusplus.com/sign-in?redirect=/projects/submit"
+  },
+  "mssg.me": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.mssg.me/"
+  },
+  "saasfame.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://saasfame.com/auth/login?callbackUrl=%2Fsubmit"
+  },
+  "heyserp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://heyserp.com/"
+  },
+  "twelve.tools": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://twelve.tools/"
+  },
+  "tooldirs.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://tooldirs.com/submit"
+  },
+  "launchtory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://launchtory.com/projects/new"
+  },
+  "ebusiness-insights.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "deeplaunch.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://deeplaunch.io/submit"
+  },
+  "wholesale-outlet.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "finance.uanix.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "insuranceant.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "smallerbizz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "http://smallerbizz.com/suggest/1/1.php"
+  },
+  "hrbusinessdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "showmysites.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.showmysites.com/accounts/signup/"
+  },
+  "websights.net.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "infoxia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://infoxia.com/submit-press-release/"
+  },
+  "indiepa.ge": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "aitools.inc": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://aitools.inc/"
+  },
+  "ukforbusiness.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://ukforbusiness.co.uk/"
+  },
+  "listinkerala.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://listinkerala.com/page-not-found"
+  },
+  "atozpages.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.atozpages.com.au/add-listing/places/"
+  },
+  "bizhwy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "pitchwall.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pitchwall.co/"
+  },
+  "acewebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://acewebdirectory.com/"
+  },
+  "toporangecountybusinessdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "yellowpages-uae.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://yellowpages-uae.com/"
+  },
+  "business-resource.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://business-resource.biz/"
+  },
+  "senlist.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "bizzdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://www.bizzdirectory.com/"
+  },
+  "notarypublic.directory": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "foundrlist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://foundrlist.com/"
+  },
+  "yobizniz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "lawfirms911.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "sideprojectors.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.sideprojectors.com/"
+  },
+  "worksofwellness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "mastbusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "australianconnectionsdirectory.business": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "melbourne-directory.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.melbourne-directory.com.au/"
+  },
+  "diyodp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.diyodp.com/addsite.html"
+  },
+  "web-design-directory-uk.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "dailytrader.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "ufrog.xyz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "b2blistings.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "business-directory-links.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "cncdirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "dialindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "china-trade-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "classofy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "stockmarketdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.stockmarketdirectory.com/"
+  },
+  "7financedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "financial-guide.tradersdaytrading.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "shopreg.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "shoppingestreet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "shoppingsifu.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "shopfancy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.shopfancy.com/"
+  },
+  "chocogems.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "eshopdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "besteshoppy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "elib.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "stockyourtrolley.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "fivestarsclothing.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "smartbuysell.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "cybershopping.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://cybershopping.ca/"
+  },
+  "directory4jewelry.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directory4jewelry.com/"
+  },
+  "allshopsdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "sbdpro.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.sbdpro.com/blog/us-only"
+  },
+  "shoppingdirectory.ws": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://shoppingdirectory.ws/"
+  },
+  "buy-cheap-online.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "chinafdsh.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "listintodirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "seoaggregate.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "seonucleus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "webdirectoryphil.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://webdirectoryphil.com/"
+  },
+  "seoprdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "tgv15.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "free-seo-web-link-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "linkbidguide.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "ukdirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "allconstructiondirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.allconstructiondirectory.com/"
+  },
+  "toparticles.online": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://toparticles.online/"
+  },
+  "elf08.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://elf08.com/submit"
+  },
+  "ukbridaldirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ukbridaldirectory.co.uk/"
+  },
+  "directory.findelio.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://directory.findelio.com/"
+  },
+  "webroads.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "1worldirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://1worldirectory.com/"
+  },
+  "finisseur.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://finisseur.net/"
+  },
+  "digibritain.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "mundolinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "orangelinker.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://orangelinker.com/"
+  },
+  "biz-dir.co.uk": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.biz-dir.co.uk/submit.php",
+   "home": "https://www.biz-dir.co.uk/",
+   "type": "simple"
+  },
+  "sportindexer.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "directoryofseolinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://www.directoryofseolinks.com/"
+  },
+  "indiacom.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.indiacom.com/"
+  },
+  "1webdirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "adultlinker.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://adultlinker.com/suggest-website/"
+  },
+  "freedirectorysites.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://freedirectorysites-com.l.ink/"
+  },
+  "starlinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "allucdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "http://www.allucdirectory.com/addlink.asp"
+  },
+  "ultimatedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.ultimatedir.com/submit.php"
+  },
+  "deeplinker.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://deeplinker.net/"
+  },
+  "dmoz.in.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://dmoz.in.net/"
+  },
+  "mygreencorner.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://asira77sites.online/"
+  },
+  "awayaway.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.awayaway.com/"
+  },
+  "homeimprovementdir.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://homeimprovementdir.org/"
+  },
+  "emedinews.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://emedinews.com/"
+  },
+  "wgsmedia.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "usatohouse.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://usatohouse.com/"
+  },
+  "music-movies-download.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.music-movies-download.com/"
+  }
+ }
 }

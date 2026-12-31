@@ -22,7 +22,7 @@
   "try_count": 1
  },
  "Zearches": {
-  "last_date": "2026-12-31",
+  "last_date": "2027-01-01",
   "last_result": {
    "ok": false,
    "code": 200,
@@ -30,7 +30,8 @@
    "status": "error"
   },
   "ok_count": 0,
-  "try_count": 2
+  "try_count": 3,
+  "fails": 1
  },
  "Jayde (Free listing)": {
   "last_date": "2027-01-01",
@@ -44,14 +45,14 @@
   "try_count": 1
  },
  "viesearch.com": {
-  "last_date": "2026-12-31",
+  "last_date": "2027-01-01",
   "last_result": {
    "ok": false,
-   "pending": true,
-   "note": "HTTP 429: An unconfirmed submission already exists for this email address. 待邮箱 18766446695@163.com 点击确认链接"
+   "error": "HTTP 429 {\"success\":false,\"message\":\"An unconfirmed submission already exists for this email address. Please check your inbox for the verification link before submitting more.\"}"
   },
   "ok_count": 0,
-  "try_count": 2
+  "try_count": 3,
+  "fails": 1
  },
  "activesearchresults.com": {
   "last_date": "2027-01-01",
@@ -77,5 +78,74 @@
   },
   "ok_count": 1,
   "try_count": 2
+ },
+ "avivadirectory.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "code": 200,
+   "final": "https://www.avivadirectory.com/submit.php",
+   "status": null
+  },
+  "ok_count": 0,
+  "try_count": 2,
+  "fails": 2
+ },
+ "gainweb.org (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "code": 200,
+   "final": "https://gainweb.org/submit.php",
+   "status": null
+  },
+  "ok_count": 0,
+  "try_count": 2,
+  "fails": 2
+ },
+ "morefunz.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "code": 200,
+   "final": "https://morefunz.com/submit-url",
+   "status": null
+  },
+  "ok_count": 0,
+  "try_count": 2,
+  "fails": 2
+ },
+ "britainbusinessdirectory.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.britainbusinessdirectory.com/submit.php"
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "bahiacar.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.bahiacar.com/submit_url.php"
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "biz-dir.co.uk (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.biz-dir.co.uk/submit.php"
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
  }
 }

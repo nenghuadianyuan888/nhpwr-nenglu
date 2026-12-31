@@ -365,7 +365,11 @@ def discover(verbose=True):
     if new:
         targets.extend(new)
         save("backlinks.json", targets)
-    save("backlinks_discovered.json", {"last_run": datetime.datetime.now().isoformat(timespec="seconds"), "report": report})
+    oldrep = load("backlinks_discovered.json", {})
+    if not isinstance(oldrep, dict):
+        oldrep = {}
+    oldrep.update({"last_run": datetime.datetime.now().isoformat(timespec="seconds"), "report": report})
+    save("backlinks_discovered.json", oldrep)
     if verbose:
         for r in report:
             print(r["status"], r.get("url"), r.get("why", ""), flush=True)

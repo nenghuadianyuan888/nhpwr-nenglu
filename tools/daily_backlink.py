@@ -120,6 +120,8 @@ def main():
     for t in targets:
         name = t["name"]
         st = state.get(name, {})
+        if int(st.get("fails", 0)) >= 3 and not st.get("last_result", {}).get("ok"):
+            continue  # 连续失败 3 次，跳过该站
         if st.get("last_result", {}).get("ok") and st.get("last_date"):
             try:
                 last = datetime.datetime.strptime(st["last_date"], "%Y-%m-%d").date()
@@ -133,6 +135,7 @@ def main():
         res = BA.submit_auto(t) if (BA is not None and t.get("type") == "auto") else submit(t)
         st.update({"last_date": today, "last_result": res})
         st["ok_count"] = st.get("ok_count", 0) + (1 if res.get("ok") else 0)
+        st["fails"] = 0 if res.get("ok") else int(st.get("fails", 0)) + 1
         st["try_count"] = st.get("try_count", 0) + 1
         state[name] = st
         done += 1
