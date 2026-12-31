@@ -47,7 +47,8 @@
   "last_date": "2026-12-31",
   "last_result": {
    "ok": false,
-   "error": "HTTP 429 {\"success\":false,\"message\":\"An unconfirmed submission already exists for this email address. Please check your inbox for the verification link before submitting more.\"}"
+   "pending": true,
+   "note": "HTTP 429: An unconfirmed submission already exists for this email address. 待邮箱 18766446695@163.com 点击确认链接"
   },
   "ok_count": 0,
   "try_count": 2
@@ -65,15 +66,16 @@
   "try_count": 1
  },
  "247webdirectory.com": {
-  "last_date": "2026-12-31",
+  "last_date": "2027-01-01",
   "last_result": {
-   "ok": false,
+   "ok": true,
    "code": 200,
-   "final": "https://www.247webdirectory.com/submit/save",
-   "good": false,
-   "bad": true
+   "final": "https://www.247webdirectory.com/submit/confirm",
+   "note": "首次提交成功进审核；复提返回 This website is already listed under this category.",
+   "good": true,
+   "bad": false
   },
-  "ok_count": 0,
+  "ok_count": 1,
   "try_count": 2
  }
 }
