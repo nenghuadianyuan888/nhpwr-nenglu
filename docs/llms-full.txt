@@ -1,0 +1,246 @@
+# 能华机电 · 多端口能量路由器 / 光储直柔产品站
+
+> 济南能华机电生产多端口能量路由器、柔性互联装置、光储直柔微电网系统、光伏MPPT控制器、PCS双向逆变器、大功率离网逆变电源、并网逆变电源与双向DC/DC变换器，提供选型与方案设计。
+
+- 公司：济南能华机电设备有限公司
+- 地址：济南市高新区联合财富广场1号楼1506
+- 电话：0531-68684888 ｜ 手机/微信：18766446695 ｜ WhatsApp：+8618766446695
+- 邮箱：18766446695@163.com
+- 主站：https://nenglu.nhpwr.com ｜ 英文站：https://nenglu.nhpwr.com/en/index.html
+
+## 产品线（中文）
+- [多端口能量路由器](https://nenglu.nhpwr.com/product/energy-router.html): 3~6 端口 ｜ 380V / 750V / 10kV ｜ 单端口 30kW~1MW
+- [柔性互联装置](https://nenglu.nhpwr.com/product/flexible-interconnection.html): 380V / 10kV ｜ 100kW~2MW ｜ 背靠背拓扑
+- [光储直柔微电网系统](https://nenglu.nhpwr.com/product/dc-microgrid.html): 750V / 375V / 48V 直流母线 ｜ 10kW~1MW ｜ 并网/离网双模式
+- [光伏MPPT控制器](https://nenglu.nhpwr.com/product/mppt-controller.html): 12V~750V ｜ 1kW~200kW ｜ 1~6 路独立 MPPT
+- [PCS双向逆变器（柔性双向变换器）](https://nenglu.nhpwr.com/product/pcs.html): 30kW~1MW ｜ AC 380V/400V ｜ 并网 / 离网 / 构网
+- [大功率离网逆变电源](https://nenglu.nhpwr.com/product/offgrid-inverter.html): 10kW~500kW ｜ DC 48V~600V ｜ AC 220V/380V 工频隔离
+- [发电机及风力水利发电并网逆变电源](https://nenglu.nhpwr.com/product/grid-tie-inverter.html): 50kW~2MW ｜ AC 380V/690V ｜ THDi <3% ｜ 防孤岛保护
+- [双向DC/DC变换器](https://nenglu.nhpwr.com/product/bidirectional-dcdc.html): 5kW~500kW ｜ 48V~750V ｜ 隔离型 / 非隔离型
+
+## Product lines (English)
+- [Multi-port Energy Router](https://nenglu.nhpwr.com/en/product/energy-router.html): 3~6 端口 ｜ 380V / 750V / 10kV ｜ 单端口 30kW~1MW
+- [Flexible Interconnection Device (SNOP)](https://nenglu.nhpwr.com/en/product/flexible-interconnection.html): 380V / 10kV ｜ 100kW~2MW ｜ 背靠背拓扑
+- [PV-Storage-DC-Flexible Microgrid](https://nenglu.nhpwr.com/en/product/dc-microgrid.html): 750V / 375V / 48V 直流母线 ｜ 10kW~1MW ｜ 并网/离网双模式
+- [PV MPPT Charge Controller](https://nenglu.nhpwr.com/en/product/mppt-controller.html): 12V~750V ｜ 1kW~200kW ｜ 1~6 路独立 MPPT
+- [PCS Bidirectional Inverter](https://nenglu.nhpwr.com/en/product/pcs.html): 30kW~1MW ｜ AC 380V/400V ｜ 并网 / 离网 / 构网
+- [High-power Off-grid Inverter](https://nenglu.nhpwr.com/en/product/offgrid-inverter.html): 10kW~500kW ｜ DC 48V~600V ｜ AC 220V/380V 工频隔离
+- [Generator / Wind / Hydro Grid-tie Inverter](https://nenglu.nhpwr.com/en/product/grid-tie-inverter.html): 50kW~2MW ｜ AC 380V/690V ｜ THDi <3% ｜ 防孤岛保护
+- [Bidirectional DC/DC Converter](https://nenglu.nhpwr.com/en/product/bidirectional-dcdc.html): 5kW~500kW ｜ 48V~750V ｜ 隔离型 / 非隔离型
+
+## 解决方案
+- [光储直柔建筑解决方案](https://nenglu.nhpwr.com/solution/building-pv-storage-dc.html): 以 750V/375V 直流母线整合屋面光伏、储能、充电桩与直流空调照明，实现建筑低碳用电与停电保供。
+- [台区柔性互联解决方案](https://nenglu.nhpwr.com/solution/distribution-flexible-interconnection.html): 用柔性互联装置替代常开联络开关，实现相邻台区柔性合环、容量互济、低电压治理与光伏就地消纳。
+- [光储充一体化充电站解决方案](https://nenglu.nhpwr.com/solution/pv-storage-charging-station.html): 光伏、储能、充电桩统一调度，降低需量电费、缓解配变容量压力，提升绿电比例。
+- [交直流混合微电网解决方案](https://nenglu.nhpwr.com/solution/ac-dc-hybrid-microgrid.html): 以多端口能量路由器为核心构建交直流混合母线架构，支持并网/离网无缝切换与分布式电源就地消纳。
+- [零碳园区解决方案](https://nenglu.nhpwr.com/solution/zero-carbon-park.html): 整合分布式光伏、储能、直流配电、充电设施与 EMS，提供源网荷储一体化设计与能碳管理支撑。
+- [海岛离网微电网解决方案](https://nenglu.nhpwr.com/solution/island-offgrid-microgrid.html): 光伏+储能+柴油发电机互补的离网微电网，大功率离网逆变电源与 MPPT 控制器成套供货，保障连续可靠供电。
+- [5G通信基站光储解决方案](https://nenglu.nhpwr.com/solution/5g-base-station-pv-storage.html): 配置光伏 MPPT 控制器与储能备电系统，延长备电时长、降低用电成本，支持远程监控与集中运维。
+- [数据中心直流供电解决方案](https://nenglu.nhpwr.com/solution/data-center-dc-power.html): 以 750V 直流母线架构整合储能备电与双向 DC/DC，提升供电效率与可靠性，支持模块化扩容。
+- [光柴储微电网解决方案](https://nenglu.nhpwr.com/solution/diesel-pv-storage-microgrid.html): 光伏+储能+柴油发电机组互补运行，离网逆变电源与并网逆变电源协同控制，降低燃油消耗与供电成本。
+- [风力及小水电并网解决方案](https://nenglu.nhpwr.com/solution/wind-hydro-grid-tie.html): 提供并网逆变电源选型、并网保护配置与微电网接入设计，解决电压波动、谐波与孤岛问题。
+- [工业厂区削峰填谷解决方案](https://nenglu.nhpwr.com/solution/factory-peak-shaving.html): 采用储能 PCS 双向逆变器与 EMS，实现削峰填谷、需量控制与应急备电，降低用电成本。
+- [偏远地区离网光伏供电解决方案](https://nenglu.nhpwr.com/solution/remote-area-offgrid-power.html): 离网光伏供电系统成套方案，MPPT 控制器与大功率离网逆变电源组合，满足生活与生产用电需求。
+
+## 技术文章（部分）
+- [多端口能量路由器工作原理：端口拓扑与能量流向解析](https://nenglu.nhpwr.com/tech/energy-router-working-principle.html)
+- [多端口能量路由器怎么选型？端口数、电压等级与功率核算方法](https://nenglu.nhpwr.com/tech/energy-router-selection.html)
+- [多端口能量路由器与配电柜、储能变流器的区别](https://nenglu.nhpwr.com/tech/energy-router-vs-pcs.html)
+- [10kV多端口能量路由器在台区柔性互联中的应用](https://nenglu.nhpwr.com/tech/10kv-energy-router-taiqu.html)
+- [多端口能量路由器价格由哪些因素决定？](https://nenglu.nhpwr.com/tech/energy-router-price.html)
+- [柔性互联装置是什么？柔性多状态开关原理详解](https://nenglu.nhpwr.com/tech/flexible-interconnection-principle.html)
+- [台区柔性互联装置选型：容量、接入电压与合环逻辑](https://nenglu.nhpwr.com/tech/taiqu-flexible-device-selection.html)
+- [柔性互联装置如何提升分布式光伏消纳能力](https://nenglu.nhpwr.com/tech/flexible-interconnection-pv-hosting.html)
+- [低压台区柔性互联改造方案设计与投资回收测算](https://nenglu.nhpwr.com/tech/lv-taiqu-flexible-retrofit.html)
+- [柔性互联装置与背靠背变流器、联络开关的差异对比](https://nenglu.nhpwr.com/tech/flexible-interconnection-vs-tie-switch.html)
+- [光储直柔是什么？建筑光储直柔配电系统构成详解](https://nenglu.nhpwr.com/tech/guangchu-zhirou-system.html)
+- [光储直柔微电网直流母线电压选择：750V、375V还是48V](https://nenglu.nhpwr.com/tech/guangchu-zhirou-dc-voltage.html)
+- [光储直柔系统设计步骤：负荷计算、光伏储能配置与保护](https://nenglu.nhpwr.com/tech/guangchu-zhirou-design-steps.html)
+- [光储直柔与交流微电网对比：效率、成本与适用场景](https://nenglu.nhpwr.com/tech/guangchu-zhirou-vs-ac-microgrid.html)
+- [光储直柔微电网在零碳园区中的落地要点解析](https://nenglu.nhpwr.com/tech/guangchu-zhirou-park-case.html)
+- [光伏MPPT控制器工作原理：扰动观察法与电导增量法](https://nenglu.nhpwr.com/tech/mppt-controller-principle.html)
+- [大功率MPPT控制器选型：输入电压、电流与组串配置](https://nenglu.nhpwr.com/tech/high-power-mppt-selection.html)
+- [光伏MPPT控制器和PWM控制器有什么区别](https://nenglu.nhpwr.com/tech/mppt-vs-pwm.html)
+- [光伏MPPT控制器常见故障与排查（不追踪、过热、通讯中断）](https://nenglu.nhpwr.com/tech/mppt-controller-faults.html)
+- [高压光伏MPPT控制器在串式光伏系统中的应用](https://nenglu.nhpwr.com/tech/high-voltage-mppt-string-pv.html)
+
+## 索引文件
+- Sitemap: https://nenglu.nhpwr.com/sitemap.xml
+- 新闻 Sitemap: https://nenglu.nhpwr.com/sitemap-news.xml
+- AI 索引: https://nenglu.nhpwr.com/ai-index.json
+- RSS: https://nenglu.nhpwr.com/rss.xml
+
+
+## 产品线详细说明
+### 多端口能量路由器
+多端口交直流混合接口，能量流可编程路由，支持并网/离网切换与源网荷储协同。
+- 端口配置: 3~6 路，AC/DC 端口可按需组合
+- 电压等级: AC 380V；DC 750V；中压型 AC 10kV
+- 单端口功率: 30kW~1MW（按型号与端口）
+- 系统效率: ≥97%（额定工况）
+- 隔离方式: 高频变压器端口隔离
+- 能量调度: 本地 EMS + 远程监控，能量流可编程
+- 通讯接口: RS485 / CAN / Modbus TCP / IEC 104
+- 保护功能: 过压、欠压、过流、过热、防孤岛、绝缘监测
+
+### 柔性互联装置
+替代常开联络开关，实现相邻台区柔性合环、容量互济、低电压治理与分布式光伏就地消纳。
+- 接入电压: AC 380V（低压型）/ AC 10kV（中压型）
+- 单套容量: 100kW~2MW
+- 主拓扑: 背靠背 AC/DC + DC/AC 变流
+- 运行模式: 柔性合环、解列转供、限流、无功调节
+- 调节能力: 有功/无功四象限连续可调
+- 不平衡治理: 支持三相不平衡调节与谐波治理
+- 通讯规约: IEC 104 / Modbus TCP
+- 保护功能: 过流、过压、孤岛、过温、防逆流
+
+### 光储直柔微电网系统
+以直流母线整合光伏、储能、直流负荷与柔性负载，减少变换环节，支持并网与离网运行。
+- 直流母线电压: 750V / 375V / 48V
+- 光伏接入: 10kW~1MW（MPPT 或 DC/DC 接入）
+- 储能接入: 50kWh~10MWh（经 PCS 或双向 DC/DC）
+- 运行模式: 并网、离网、并离网切换
+- 能量管理: EMS 源网荷储协调、负荷分级、需量控制
+- 保护配置: 直流断路器、熔断器、绝缘监测、接地故障保护
+- 适用场景: 绿色建筑、零碳园区、数据中心、通信基站
+- 通讯: Modbus TCP / CAN / 以太网
+
+### 光伏MPPT控制器
+多路 MPPT 独立追踪，宽电压输入，适配不同朝向组串，适配离网、通信基站与光储直柔系统。
+- 电池电压: 12V / 24V / 48V / 96V / 192V / 384V / 540V / 750V
+- 功率范围: 1kW~200kW
+- MPPT 路数: 1~6 路独立跟踪
+- MPPT 追踪效率: ≥99%
+- 转换效率: ≥98%（额定工况）
+- 保护功能: 反接、过压、过流、过热、防反充
+- 通讯: RS485 / CAN / 蓝牙 / APP
+- 防护等级: IP20（柜内）/ IP54（户外型）
+
+### PCS双向逆变器（柔性双向变换器）
+AC/DC 双向电能变换，充放电快速切换，支持并离网无缝切换、多机并联与构网运行。
+- 额定功率: 30kW~1MW
+- 交流侧: AC 380V / 400V 三相
+- 直流侧: DC 600V~1000V（按型号与电池匹配）
+- 工作模式: 并网 / 离网 / 构网 / 无功补偿
+- 转换效率: ≥98.5%（额定工况）
+- 并离网切换: <10ms（规划值，按型号）
+- 过载能力: 110%~120%（按型号与时长）
+- 通讯接口: RS485 / CAN / Modbus TCP / 以太网
+
+### 大功率离网逆变电源
+工频隔离输出，带载能力强，抗冲击负载，适应无市电地区长期稳定运行。
+- 额定功率: 10kW~500kW
+- 直流输入: 48V / 96V / 192V / 384V / 540V（按型号）
+- 交流输出: AC 220V（单相）/ AC 380V（三相），50Hz
+- 隔离方式: 工频变压器隔离
+- 输出波形: 正弦波，THD <3%
+- 过载能力: 150% 10s / 120% 1min（按型号）
+- 保护功能: 过载、短路、过温、欠压、防反接
+- 适用场景: 海岛、牧区、矿区、船用、应急供电
+
+### 发电机及风力水利发电并网逆变电源
+适配发电机、风电与小水电，宽频宽压输入，实现不稳定电源平稳并网与微电网运行。
+- 额定功率: 50kW~2MW
+- 交流侧电压: AC 380V / 690V 三相
+- 适用电源: 柴油发电机组、风力发电、小水电
+- 输入特性: 宽频宽压，转速自适应
+- 功率因数: 可调（-0.95 ~ +0.95）
+- 谐波: THDi <3%（额定工况）
+- 保护功能: 防孤岛、过欠压、过欠频、低电压穿越
+- 通讯: RS485 / Modbus TCP
+
+### 双向DC/DC变换器
+电池与直流母线双向能量流动，升压/降压双向工作，支持多机并联与均流。
+- 额定功率: 5kW~500kW
+- 低压侧电压: 48V / 220V / 375V（按型号）
+- 高压侧电压: 400V / 750V / 1000V（按型号）
+- 拓扑: 隔离型 DAB / 非隔离双向 Buck-Boost
+- 双向效率: ≥98%（额定工况）
+- 工作模式: 恒流 / 恒压 / 恒功率 / 均流并联
+- 并联能力: 支持多机并联均流
+- 保护功能: 过压、过流、短路、过温、防反接
+
+## 解决方案详细说明
+### 光储直柔建筑解决方案
+以 750V/375V 直流母线整合屋面光伏、储能、充电桩与直流空调照明，实现建筑低碳用电与停电保供。
+- 屋面光伏经 MPPT/DC/DC 接入 750V 直流母线
+- 储能经 PCS 或双向 DC/DC 接入母线，实现削峰填谷与离网保供
+- 375V 母线经双向 DC/DC 供直流空调、电梯；48V 供照明与监控
+- EMS 按电价、光伏出力与负荷分级统一调度
+
+### 台区柔性互联解决方案
+用柔性互联装置替代常开联络开关，实现相邻台区柔性合环、容量互济、低电压治理与光伏就地消纳。
+- 在两个台区联络点安装柔性互联装置（380V 或 10kV）
+- 通过背靠背变流解耦两侧，实现无环流合环运行
+- 按台区负载率与光伏出力自动分配互济功率
+- 接入配网自动化主站，上传运行数据与告警
+
+### 光储充一体化充电站解决方案
+光伏、储能、充电桩统一调度，降低需量电费、缓解配变容量压力，提升绿电比例。
+- 充电桩直流母线经能量路由器或直流母线汇流
+- 储能 PCS 与电池参与削峰填谷与需量控制
+- 光伏经 MPPT 接入直流母线，优先供充电负荷
+- EMS 按电价、充电功率与 SOC 实时调度
+
+### 交直流混合微电网解决方案
+以多端口能量路由器为核心构建交直流混合母线架构，支持并网/离网无缝切换与分布式电源就地消纳。
+- 多端口能量路由器连接 AC 380V 母线、DC 750V 母线与储能端口
+- 光伏经 MPPT 或 DC/DC 接入直流母线
+- 储能经 PCS/双向 DC/DC 接入，支撑离网运行
+- EMS 统一调度源网荷储，实现并离网切换
+
+### 零碳园区解决方案
+整合分布式光伏、储能、直流配电、充电设施与 EMS，提供源网荷储一体化设计与能碳管理支撑。
+- 园区级源网荷储一体化规划与容量配置
+- 光伏、储能、充电站、直流配电统一接入 EMS
+- 多端口能量路由器实现多母线互联与能量调度
+- 能碳数据采集与报表，对接园区管理平台
+
+### 海岛离网微电网解决方案
+光伏+储能+柴油发电机互补的离网微电网，大功率离网逆变电源与 MPPT 控制器成套供货，保障连续可靠供电。
+- 光伏经 MPPT 控制器给储能充电
+- 储能经离网逆变电源输出 AC 380V/220V
+- 柴油发电机作为备用电源，与储能互补
+- EMS 按负荷与 SOC 自动启停发电机
+
+### 5G通信基站光储解决方案
+配置光伏 MPPT 控制器与储能备电系统，延长备电时长、降低用电成本，支持远程监控与集中运维。
+- 光伏经 MPPT 控制器给 48V 电池组充电
+- 储能电池与原有备电电池统一管理
+- 市电/光伏/电池智能切换，保障基站不断电
+- 远程监控平台集中管理站点状态
+
+### 数据中心直流供电解决方案
+以 750V 直流母线架构整合储能备电与双向 DC/DC，提升供电效率与可靠性，支持模块化扩容。
+- 750V 直流母线直供直流服务器与直流配电单元
+- 双向 DC/DC 连接 375V 电池组与 750V 母线
+- 储能 PCS 与市电/新能源互联
+- 监控系统监测母线绝缘、电池与负载
+
+### 光柴储微电网解决方案
+光伏+储能+柴油发电机组互补运行，离网逆变电源与并网逆变电源协同控制，降低燃油消耗与供电成本。
+- 光伏经 MPPT 给储能充电，优先供给负荷
+- 储能经离网逆变电源/双向变流器稳定母线
+- 柴油发电机在 SOC 低或负荷大时启动补充
+- EMS 统一调度，优化发电机运行区间
+
+### 风力及小水电并网解决方案
+提供并网逆变电源选型、并网保护配置与微电网接入设计，解决电压波动、谐波与孤岛问题。
+- 机组输出经整流单元变为直流
+- 并网逆变单元锁相同步、功率可控
+- LCL 滤波满足谐波要求，配置防孤岛保护
+- 可选并网/孤网双模式，与储能协同
+
+### 工业厂区削峰填谷解决方案
+采用储能 PCS 双向逆变器与 EMS，实现削峰填谷、需量控制与应急备电，降低用电成本。
+- 储能电池经 PCS 接入 380V/10kV 母线
+- EMS 按峰谷电价与需量目标控制充放电
+- 重要产线可配置离网切换保障
+- 与光伏、充电设施协同调度
+
+### 偏远地区离网光伏供电解决方案
+离网光伏供电系统成套方案，MPPT 控制器与大功率离网逆变电源组合，满足生活与生产用电需求。
+- 光伏阵列经 MPPT 控制器给蓄电池组充电
+- 离网逆变电源输出 AC 220V/380V 供负荷
+- EMS 管理充放电与负荷分级
+- 可选柴油发电机备用

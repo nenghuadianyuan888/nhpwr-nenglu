@@ -1,0 +1,981 @@
+{
+ "site": "https://nenglu.nhpwr.com",
+ "name": "济南能华机电设备有限公司",
+ "description": "济南能华机电生产多端口能量路由器、柔性互联装置、光储直柔微电网系统、光伏MPPT控制器、PCS双向逆变器、大功率离网逆变电源、并网逆变电源与双向DC/DC变换器，提供选型与方案设计。",
+ "updated": "2026-12-31",
+ "pages": [
+  {
+   "url": "https://nenglu.nhpwr.com/index.html",
+   "title": "多端口能量路由器_光储直柔微电网系统_PCS双向逆变器厂家-能华机电",
+   "description": "济南能华机电生产多端口能量路由器、柔性互联装置、光储直柔微电网系统、光伏MPPT控制器、PCS双向逆变器、大功率离网逆变电源、并网逆变电源与双向DC/DC变换器，提供选型与方案设计。",
+   "lang": "zh",
+   "keywords": "多端口能量路由器,光储直柔微电网系统,柔性互联装置,PCS双向逆变器,光伏MPPT控制器,离网逆变电源,双向DC/DC变换器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product.html",
+   "title": "产品展示_多端口能量路由器_光储直柔_柔性互联装置_能华机电",
+   "description": "能华机电产品展示：多端口能量路由器、柔性互联装置、光储直柔微电网系统、光伏MPPT控制器、PCS双向逆变器、大功率离网逆变电源、并网逆变电源、双向DC/DC变换器。",
+   "lang": "zh",
+   "keywords": "多端口能量路由器,柔性互联装置,光储直柔微电网系统,光伏MPPT控制器,PCS双向逆变器,离网逆变电源,并网逆变电源,双向DC/DC变换器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/energy-router.html",
+   "title": "多端口能量路由器_3~6 端口_厂家报价-能华机电",
+   "description": "多端口交直流混合接口，能量流可编程路由，支持并网/离网切换与源网荷储协同。涵盖多端口能量路由器、能量路由器、电能路由器、电力电子变压器等选型要点，提供参数表、配置清单与报价。",
+   "lang": "zh",
+   "keywords": "多端口能量路由器,能量路由器,电能路由器,电力电子变压器,三端口能量路由器,10kV能量路由器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/energy-router/er-three-port.html",
+   "title": "三端口能量路由器_三端口_参数选型-能华机电",
+   "description": "集成 1 路交流与 2 路直流端口，单机完成光伏、储能与负荷三向能量路由。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "三端口能量路由器,多端口能量路由器,多端口能量路由器,能量路由器,电能路由器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/energy-router/er-10kv.html",
+   "title": "10kV多端口能量路由器_10kV 进线_参数选型-能华机电",
+   "description": "10kV 直接接入的中压能量路由器，省去独立箱变，面向台区互济与园区级微电网。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "10kV多端口能量路由器,多端口能量路由器,多端口能量路由器,能量路由器,电能路由器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/flexible-interconnection.html",
+   "title": "柔性互联装置_380V / 10kV_厂家报价-能华机电",
+   "description": "替代常开联络开关，实现相邻台区柔性合环、容量互济、低电压治理与分布式光伏就地消纳。涵盖柔性互联装置、柔性多状态开关、台区柔性互联装置、柔性合环装置等选型要点，提供参数表、配置清单与报价。",
+   "lang": "zh",
+   "keywords": "柔性互联装置,柔性多状态开关,台区柔性互联装置,柔性合环装置,配网柔性互联,低压柔性互联装置"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/flexible-interconnection/fi-taiqu.html",
+   "title": "台区柔性互联装置_380V / 10kV_参数选型-能华机电",
+   "description": "面向配电台区改造，实现相邻台区柔性合环、容量互济与负荷均衡。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "台区柔性互联装置,柔性互联装置,柔性互联装置,柔性多状态开关,台区柔性互联装置"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/flexible-interconnection/fi-lv.html",
+   "title": "低压柔性互联装置_AC 380V_参数选型-能华机电",
+   "description": "台区低压母线互济与低电压治理，模块化背靠背结构，改造量小。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "低压柔性互联装置,柔性互联装置,柔性互联装置,柔性多状态开关,台区柔性互联装置"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/dc-microgrid.html",
+   "title": "光储直柔微电网系统_750V / 375V / 48V 直流母线_厂家报价-能华机电",
+   "description": "以直流母线整合光伏、储能、直流负荷与柔性负载，减少变换环节，支持并网与离网运行。涵盖光储直柔微电网系统、光储直柔、光储直柔系统、直流微电网等选型要点，提供参数表、配置清单与报价。",
+   "lang": "zh",
+   "keywords": "光储直柔微电网系统,光储直柔,光储直柔系统,直流微电网,直流建筑配电系统,光储充直流微电网"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/dc-microgrid/mg-building.html",
+   "title": "建筑光储直柔系统_750V/375V 直流母线_参数选型-能华机电",
+   "description": "面向办公楼、商业与公共建筑的直流配电改造，整合光伏、储能、充电桩与直流空调照明。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "建筑光储直柔系统,光储直柔微电网系统,光储直柔微电网系统,光储直柔,光储直柔系统"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/dc-microgrid/mg-industrial.html",
+   "title": "园区光储直柔微电网_预制舱式_参数选型-能华机电",
+   "description": "面向工业园区与零碳园区，预制舱式交付，光储荷统一接入直流母线，配合 EMS 实现削峰填谷与离网保供。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "园区光储直柔微电网,光储直柔微电网系统,光储直柔微电网系统,光储直柔,光储直柔系统"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/mppt-controller.html",
+   "title": "光伏MPPT控制器_12V~750V_厂家报价-能华机电",
+   "description": "多路 MPPT 独立追踪，宽电压输入，适配不同朝向组串，适配离网、通信基站与光储直柔系统。涵盖光伏MPPT控制器、MPPT控制器、大功率MPPT控制器、高压MPPT控制器等选型要点，提供参数表、配置清单与报价。",
+   "lang": "zh",
+   "keywords": "光伏MPPT控制器,MPPT控制器,大功率MPPT控制器,高压MPPT控制器,太阳能MPPT控制器,光伏充电控制器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/mppt-controller/mppt-high-power.html",
+   "title": "大功率光伏MPPT控制器_30kW~200kW_参数选型-能华机电",
+   "description": "面向大型离网光伏与光储直柔直流母线，大功率多路独立追踪，转换效率≥98%。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "大功率光伏MPPT控制器,光伏MPPT控制器,光伏MPPT控制器,MPPT控制器,大功率MPPT控制器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/mppt-controller/mppt-high-voltage.html",
+   "title": "高压光伏MPPT控制器_750V 电池_参数选型-能华机电",
+   "description": "支持 384V/540V/750V 高压电池组，宽 MPPT 电压范围，适配串式光伏与高压储能。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "高压光伏MPPT控制器,光伏MPPT控制器,光伏MPPT控制器,MPPT控制器,大功率MPPT控制器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/pcs.html",
+   "title": "PCS双向逆变器（柔性双向变换器）_30kW~1MW_厂家报价-能华机电",
+   "description": "AC/DC 双向电能变换，充放电快速切换，支持并离网无缝切换、多机并联与构网运行。涵盖PCS双向逆变器、储能变流器、储能PCS、双向储能逆变器等选型要点，提供参数表、配置清单与报价。",
+   "lang": "zh",
+   "keywords": "PCS双向逆变器,储能变流器,储能PCS,双向储能逆变器,柔性双向变换器,并离网储能变流器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/pcs/pcs-storage.html",
+   "title": "储能PCS双向逆变器_30kW~1MW_参数选型-能华机电",
+   "description": "工商业储能与微电网核心变流设备，充放电无缝切换，支持多机并联。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "储能PCS双向逆变器,PCS双向逆变器（柔性双向变换器）,PCS双向逆变器,储能变流器,储能PCS"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/pcs/pcs-flexible.html",
+   "title": "柔性双向变换器_30kW~500kW_参数选型-能华机电",
+   "description": "AC/DC 柔性双向电能变换，功率连续可调，支持多端口扩展与能量流调度。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "柔性双向变换器,PCS双向逆变器（柔性双向变换器）,PCS双向逆变器,储能变流器,储能PCS"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/offgrid-inverter.html",
+   "title": "大功率离网逆变电源_10kW~500kW_厂家报价-能华机电",
+   "description": "工频隔离输出，带载能力强，抗冲击负载，适应无市电地区长期稳定运行。涵盖大功率离网逆变电源、离网逆变器、三相离网逆变器、工频离网逆变电源等选型要点，提供参数表、配置清单与报价。",
+   "lang": "zh",
+   "keywords": "大功率离网逆变电源,离网逆变器,三相离网逆变器,工频离网逆变电源,离网逆变电源,直流转交流逆变电源"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/offgrid-inverter/offgrid-three-phase.html",
+   "title": "三相大功率离网逆变电源_30kW~500kW_参数选型-能华机电",
+   "description": "三相 380V 工频输出，带载与过载能力强，适配电机、水泵、空调等感性负载启动。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "三相大功率离网逆变电源,大功率离网逆变电源,大功率离网逆变电源,离网逆变器,三相离网逆变器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/offgrid-inverter/offgrid-low-freq.html",
+   "title": "工频离网逆变电源_10kW~200kW_参数选型-能华机电",
+   "description": "工频隔离输出，抗冲击负载能力强、故障率低，适合长期连续运行的无市电场景。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "工频离网逆变电源,大功率离网逆变电源,大功率离网逆变电源,离网逆变器,三相离网逆变器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/grid-tie-inverter.html",
+   "title": "发电机及风力水利发电并网逆变电源_50kW~2MW_厂家报价-能华机电",
+   "description": "适配发电机、风电与小水电，宽频宽压输入，实现不稳定电源平稳并网与微电网运行。涵盖发电机并网逆变电源、并网逆变电源、风力发电并网逆变器、小水电并网逆变器等选型要点，提供参数表、配置清单与报价。",
+   "lang": "zh",
+   "keywords": "发电机并网逆变电源,并网逆变电源,风力发电并网逆变器,小水电并网逆变器,水电并网逆变电源,微电网并网逆变器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/grid-tie-inverter/gt-wind.html",
+   "title": "风力发电并网逆变电源_50kW~2MW_参数选型-能华机电",
+   "description": "适配永磁/励磁风机，宽频宽压输入，功率曲线控制与防孤岛保护。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "风力发电并网逆变电源,发电机及风力水利发电并网逆变电源,发电机并网逆变电源,并网逆变电源,风力发电并网逆变器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/grid-tie-inverter/gt-hydro.html",
+   "title": "小水电并网逆变电源_100kW~2MW_参数选型-能华机电",
+   "description": "适配轴流式、混流式小水电机组，宽频宽压输入，支持并网与孤网双模式。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "小水电并网逆变电源,发电机及风力水利发电并网逆变电源,发电机并网逆变电源,并网逆变电源,风力发电并网逆变器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/bidirectional-dcdc.html",
+   "title": "双向DC/DC变换器_5kW~500kW_厂家报价-能华机电",
+   "description": "电池与直流母线双向能量流动，升压/降压双向工作，支持多机并联与均流。涵盖双向DC/DC变换器、双向DC-DC变换器、储能DC/DC变换器、高压双向DC/DC等选型要点，提供参数表、配置清单与报价。",
+   "lang": "zh",
+   "keywords": "双向DC/DC变换器,双向DC-DC变换器,储能DC/DC变换器,高压双向DC/DC,隔离型双向DC/DC,电池充放电变换器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/bidirectional-dcdc/dcdc-storage.html",
+   "title": "储能双向DC/DC变换器_30kW~300kW_参数选型-能华机电",
+   "description": "电池簇与直流母线间双向能量流动，支持恒流/恒压/恒功率与多簇独立管理。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "储能双向DC/DC变换器,双向DC/DC变换器,双向DC/DC变换器,双向DC-DC变换器,储能DC/DC变换器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/product/bidirectional-dcdc/dcdc-high-voltage.html",
+   "title": "高压双向DC/DC变换器_100kW~500kW_参数选型-能华机电",
+   "description": "适配 750V/1000V 直流母线，宽电压范围升降压，功耗低、效率高。功率、电压与配置可按项目定制，提供参数表与选型建议。",
+   "lang": "zh",
+   "keywords": "高压双向DC/DC变换器,双向DC/DC变换器,双向DC/DC变换器,双向DC-DC变换器,储能DC/DC变换器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution.html",
+   "title": "解决方案_光储直柔_台区柔性互联_光储充一体化_能华机电",
+   "description": "能华机电解决方案：光储直柔建筑、台区柔性互联、光储充一体化充电站、交直流混合微电网、零碳园区、海岛离网、5G基站、数据中心直流供电、光柴储、风电小水电并网、工业削峰填谷、偏远地区离网光伏。",
+   "lang": "zh",
+   "keywords": "光储直柔解决方案,台区柔性互联解决方案,光储充一体化方案,零碳园区解决方案,海岛微电网方案,交直流混合微电网方案"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/building-pv-storage-dc.html",
+   "title": "光储直柔建筑解决方案_方案设计_设备配置-能华机电",
+   "description": "以 750V/375V 直流母线整合屋面光伏、储能、充电桩与直流空调照明，实现建筑低碳用电与停电保供。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "光储直柔建筑解决方案,办公楼、商业综合体、公共建筑,光储直柔微电网系统"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/distribution-flexible-interconnection.html",
+   "title": "台区柔性互联解决方案_方案设计_设备配置-能华机电",
+   "description": "用柔性互联装置替代常开联络开关，实现相邻台区柔性合环、容量互济、低电压治理与光伏就地消纳。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "台区柔性互联解决方案,配电台区、整村光伏、老旧小区,柔性互联装置"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/pv-storage-charging-station.html",
+   "title": "光储充一体化充电站解决方案_方案设计_设备配置-能华机电",
+   "description": "光伏、储能、充电桩统一调度，降低需量电费、缓解配变容量压力，提升绿电比例。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "光储充一体化充电站解决方案,公共快充站、园区充电站、公交场站,PCS双向逆变器（柔性双向变换器）"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/ac-dc-hybrid-microgrid.html",
+   "title": "交直流混合微电网解决方案_方案设计_设备配置-能华机电",
+   "description": "以多端口能量路由器为核心构建交直流混合母线架构，支持并网/离网无缝切换与分布式电源就地消纳。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "交直流混合微电网解决方案,园区、工业厂区、科研试验平台,多端口能量路由器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/zero-carbon-park.html",
+   "title": "零碳园区解决方案_方案设计_设备配置-能华机电",
+   "description": "整合分布式光伏、储能、直流配电、充电设施与 EMS，提供源网荷储一体化设计与能碳管理支撑。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "零碳园区解决方案,工业园区、经济开发区、物流园区,多端口能量路由器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/island-offgrid-microgrid.html",
+   "title": "海岛离网微电网解决方案_方案设计_设备配置-能华机电",
+   "description": "光伏+储能+柴油发电机互补的离网微电网，大功率离网逆变电源与 MPPT 控制器成套供货，保障连续可靠供电。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "海岛离网微电网解决方案,海岛、渔村、海上平台,大功率离网逆变电源"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/5g-base-station-pv-storage.html",
+   "title": "5G通信基站光储解决方案_方案设计_设备配置-能华机电",
+   "description": "配置光伏 MPPT 控制器与储能备电系统，延长备电时长、降低用电成本，支持远程监控与集中运维。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "5G通信基站光储解决方案,通信基站、传输机房、偏远站点,光伏MPPT控制器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/data-center-dc-power.html",
+   "title": "数据中心直流供电解决方案_方案设计_设备配置-能华机电",
+   "description": "以 750V 直流母线架构整合储能备电与双向 DC/DC，提升供电效率与可靠性，支持模块化扩容。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "数据中心直流供电解决方案,数据中心、算力中心、边缘机房,双向DC/DC变换器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/diesel-pv-storage-microgrid.html",
+   "title": "光柴储微电网解决方案_方案设计_设备配置-能华机电",
+   "description": "光伏+储能+柴油发电机组互补运行，离网逆变电源与并网逆变电源协同控制，降低燃油消耗与供电成本。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "光柴储微电网解决方案,边远地区、矿区、牧区、工地,发电机及风力水利发电并网逆变电源"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/wind-hydro-grid-tie.html",
+   "title": "风力及小水电并网解决方案_方案设计_设备配置-能华机电",
+   "description": "提供并网逆变电源选型、并网保护配置与微电网接入设计，解决电压波动、谐波与孤岛问题。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "风力及小水电并网解决方案,分散式风电、小水电站、微水电,发电机及风力水利发电并网逆变电源"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/factory-peak-shaving.html",
+   "title": "工业厂区削峰填谷解决方案_方案设计_设备配置-能华机电",
+   "description": "采用储能 PCS 双向逆变器与 EMS，实现削峰填谷、需量控制与应急备电，降低用电成本。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "工业厂区削峰填谷解决方案,工业厂区、工业园区、高耗能企业,PCS双向逆变器（柔性双向变换器）"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/solution/remote-area-offgrid-power.html",
+   "title": "偏远地区离网光伏供电解决方案_方案设计_设备配置-能华机电",
+   "description": "离网光伏供电系统成套方案，MPPT 控制器与大功率离网逆变电源组合，满足生活与生产用电需求。提供系统架构、设备清单、配置要点与常见问题说明。",
+   "lang": "zh",
+   "keywords": "偏远地区离网光伏供电解决方案,牧区、边远村庄、无市电区域,光伏MPPT控制器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech.html",
+   "title": "技术文章_能量路由器_光储直柔_储能变流器选型指南_能华机电",
+   "description": "能华机电技术文章：多端口能量路由器原理与选型、光储直柔系统设计、储能PCS选型、MPPT控制器原理、离网逆变电源容量计算、双向DC/DC变换器原理等。",
+   "lang": "zh",
+   "keywords": "多端口能量路由器原理,光储直柔系统设计,储能PCS选型,MPPT控制器原理,双向DC/DC变换器原理"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/energy-router-working-principle.html",
+   "title": "多端口能量路由器工作原理：端口拓扑与能量流向解析_能华机电",
+   "description": "多端口能量路由器工作原理：端口拓扑与能量流向解析：多端口交直流混合接口，能量流可编程路由，支持并网/离网切换与源网荷储协同。",
+   "lang": "zh",
+   "keywords": "多端口能量路由器,能量路由器原理,多端口能量路由器拓扑,能量路由装置工作原理"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/energy-router-selection.html",
+   "title": "多端口能量路由器怎么选型？端口数、电压等级与功率核算方法_能华机电",
+   "description": "多端口能量路由器怎么选型？端口数、电压等级与功率核算方法：多端口交直流混合接口，能量流可编程路由，支持并网/离网切换与源网荷储协同。",
+   "lang": "zh",
+   "keywords": "多端口能量路由器选型,多端口能量路由器参数,能量路由器怎么选,10kV能量路由器选型"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/energy-router-vs-pcs.html",
+   "title": "多端口能量路由器与配电柜、储能变流器的区别_能华机电",
+   "description": "多端口能量路由器与配电柜、储能变流器的区别：多端口交直流混合接口，能量流可编程路由，支持并网/离网切换与源网荷储协同。",
+   "lang": "zh",
+   "keywords": "多端口能量路由器,能量路由器与储能变流器区别,电能路由器与配电柜区别"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/10kv-energy-router-taiqu.html",
+   "title": "10kV多端口能量路由器在台区柔性互联中的应用_能华机电",
+   "description": "10kV多端口能量路由器在台区柔性互联中的应用：多端口交直流混合接口，能量流可编程路由，支持并网/离网切换与源网荷储协同。",
+   "lang": "zh",
+   "keywords": "10kV多端口能量路由器,中压能量路由器应用,台区柔性互联方案,台区能量互济"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/energy-router-price.html",
+   "title": "多端口能量路由器价格由哪些因素决定？_能华机电",
+   "description": "多端口能量路由器价格由哪些因素决定？：多端口交直流混合接口，能量流可编程路由，支持并网/离网切换与源网荷储协同。",
+   "lang": "zh",
+   "keywords": "多端口能量路由器价格,能量路由器报价,多端口能量路由器多少钱,能量路由器厂家报价"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/flexible-interconnection-principle.html",
+   "title": "柔性互联装置是什么？柔性多状态开关原理详解_能华机电",
+   "description": "柔性互联装置是什么？柔性多状态开关原理详解：替代常开联络开关，实现相邻台区柔性合环、容量互济、低电压治理与分布式光伏就地消纳。",
+   "lang": "zh",
+   "keywords": "柔性互联装置,柔性多状态开关原理,柔性互联装置工作原理,SNOP原理"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/taiqu-flexible-device-selection.html",
+   "title": "台区柔性互联装置选型：容量、接入电压与合环逻辑_能华机电",
+   "description": "台区柔性互联装置选型：容量、接入电压与合环逻辑：替代常开联络开关，实现相邻台区柔性合环、容量互济、低电压治理与分布式光伏就地消纳。",
+   "lang": "zh",
+   "keywords": "台区柔性互联装置,柔性互联装置选型,台区柔性互联容量配置,柔性互联装置参数"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/flexible-interconnection-pv-hosting.html",
+   "title": "柔性互联装置如何提升分布式光伏消纳能力_能华机电",
+   "description": "柔性互联装置如何提升分布式光伏消纳能力：替代常开联络开关，实现相邻台区柔性合环、容量互济、低电压治理与分布式光伏就地消纳。",
+   "lang": "zh",
+   "keywords": "柔性互联装置,分布式光伏消纳,台区光伏反送治理,台区柔性互联方案"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/lv-taiqu-flexible-retrofit.html",
+   "title": "低压台区柔性互联改造方案设计与投资回收测算_能华机电",
+   "description": "低压台区柔性互联改造方案设计与投资回收测算：替代常开联络开关，实现相邻台区柔性合环、容量互济、低电压治理与分布式光伏就地消纳。",
+   "lang": "zh",
+   "keywords": "低压台区柔性互联,台区柔性互联改造,低压配网柔性互联,台区柔性互联方案设计"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/flexible-interconnection-vs-tie-switch.html",
+   "title": "柔性互联装置与背靠背变流器、联络开关的差异对比_能华机电",
+   "description": "柔性互联装置与背靠背变流器、联络开关的差异对比：替代常开联络开关，实现相邻台区柔性合环、容量互济、低电压治理与分布式光伏就地消纳。",
+   "lang": "zh",
+   "keywords": "柔性互联装置,柔性互联装置与联络开关区别,柔性开关与背靠背变流器对比"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/guangchu-zhirou-system.html",
+   "title": "光储直柔是什么？建筑光储直柔配电系统构成详解_能华机电",
+   "description": "光储直柔是什么？建筑光储直柔配电系统构成详解：以直流母线整合光伏、储能、直流负荷与柔性负载，减少变换环节，支持并网与离网运行。",
+   "lang": "zh",
+   "keywords": "光储直柔,光储直柔系统构成,光储直柔原理,建筑光储直柔配电系统"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/guangchu-zhirou-dc-voltage.html",
+   "title": "光储直柔微电网直流母线电压选择：750V、375V还是48V_能华机电",
+   "description": "光储直柔微电网直流母线电压选择：750V、375V还是48V：以直流母线整合光伏、储能、直流负荷与柔性负载，减少变换环节，支持并网与离网运行。",
+   "lang": "zh",
+   "keywords": "光储直柔微电网系统,直流母线电压选择,750V直流母线,375V直流配电"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/guangchu-zhirou-design-steps.html",
+   "title": "光储直柔系统设计步骤：负荷计算、光伏储能配置与保护_能华机电",
+   "description": "光储直柔系统设计步骤：负荷计算、光伏储能配置与保护：以直流母线整合光伏、储能、直流负荷与柔性负载，减少变换环节，支持并网与离网运行。",
+   "lang": "zh",
+   "keywords": "光储直柔系统设计,光储直柔设计步骤,光储直柔配置计算,光储直柔方案设计"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/guangchu-zhirou-vs-ac-microgrid.html",
+   "title": "光储直柔与交流微电网对比：效率、成本与适用场景_能华机电",
+   "description": "光储直柔与交流微电网对比：效率、成本与适用场景：以直流母线整合光伏、储能、直流负荷与柔性负载，减少变换环节，支持并网与离网运行。",
+   "lang": "zh",
+   "keywords": "光储直柔,光储直柔与交流微电网区别,直流微电网与交流微电网对比"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/guangchu-zhirou-park-case.html",
+   "title": "光储直柔微电网在零碳园区中的落地要点解析_能华机电",
+   "description": "光储直柔微电网在零碳园区中的落地要点解析：以直流母线整合光伏、储能、直流负荷与柔性负载，减少变换环节，支持并网与离网运行。",
+   "lang": "zh",
+   "keywords": "光储直柔微电网,零碳园区光储直柔案例,园区直流微电网案例"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/mppt-controller-principle.html",
+   "title": "光伏MPPT控制器工作原理：扰动观察法与电导增量法_能华机电",
+   "description": "光伏MPPT控制器工作原理：扰动观察法与电导增量法：多路 MPPT 独立追踪，宽电压输入，适配不同朝向组串，适配离网、通信基站与光储直柔系统。",
+   "lang": "zh",
+   "keywords": "光伏MPPT控制器,MPPT工作原理,扰动观察法,电导增量法,最大功率点跟踪"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/high-power-mppt-selection.html",
+   "title": "大功率MPPT控制器选型：输入电压、电流与组串配置_能华机电",
+   "description": "大功率MPPT控制器选型：输入电压、电流与组串配置：多路 MPPT 独立追踪，宽电压输入，适配不同朝向组串，适配离网、通信基站与光储直柔系统。",
+   "lang": "zh",
+   "keywords": "大功率MPPT控制器,大功率MPPT控制器选型,MPPT控制器参数,光伏控制器组串配置"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/mppt-vs-pwm.html",
+   "title": "光伏MPPT控制器和PWM控制器有什么区别_能华机电",
+   "description": "光伏MPPT控制器和PWM控制器有什么区别：多路 MPPT 独立追踪，宽电压输入，适配不同朝向组串，适配离网、通信基站与光储直柔系统。",
+   "lang": "zh",
+   "keywords": "光伏MPPT控制器,MPPT控制器和PWM控制器区别,PWM控制器缺点"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/mppt-controller-faults.html",
+   "title": "光伏MPPT控制器常见故障与排查（不追踪、过热、通讯中断）_能华机电",
+   "description": "光伏MPPT控制器常见故障与排查（不追踪、过热、通讯中断）：多路 MPPT 独立追踪，宽电压输入，适配不同朝向组串，适配离网、通信基站与光储直柔系统。",
+   "lang": "zh",
+   "keywords": "光伏MPPT控制器,MPPT控制器故障,MPPT控制器不充电,MPPT控制器通讯故障"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/high-voltage-mppt-string-pv.html",
+   "title": "高压光伏MPPT控制器在串式光伏系统中的应用_能华机电",
+   "description": "高压光伏MPPT控制器在串式光伏系统中的应用：多路 MPPT 独立追踪，宽电压输入，适配不同朝向组串，适配离网、通信基站与光储直柔系统。",
+   "lang": "zh",
+   "keywords": "高压光伏MPPT控制器,高压MPPT控制器应用,750V MPPT,串式光伏MPPT"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/pcs-working-modes.html",
+   "title": "PCS双向逆变器是什么？储能变流器工作原理与工作模式_能华机电",
+   "description": "PCS双向逆变器是什么？储能变流器工作原理与工作模式：AC/DC 双向电能变换，充放电快速切换，支持并离网无缝切换、多机并联与构网运行。",
+   "lang": "zh",
+   "keywords": "PCS双向逆变器,储能变流器原理,PCS工作模式,双向逆变器原理"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/storage-pcs-selection.html",
+   "title": "储能PCS选型：功率、过载、并离网切换时间与电池匹配_能华机电",
+   "description": "储能PCS选型：功率、过载、并离网切换时间与电池匹配：AC/DC 双向电能变换，充放电快速切换，支持并离网无缝切换、多机并联与构网运行。",
+   "lang": "zh",
+   "keywords": "储能PCS,储能PCS选型,储能变流器参数,PCS与电池匹配"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/grid-forming-vs-grid-following-pcs.html",
+   "title": "构网型PCS与跟网型PCS的区别及选型建议_能华机电",
+   "description": "构网型PCS与跟网型PCS的区别及选型建议：AC/DC 双向电能变换，充放电快速切换，支持并离网无缝切换、多机并联与构网运行。",
+   "lang": "zh",
+   "keywords": "构网型储能变流器,构网型PCS,跟网型PCS,构网型储能变流器选型"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/pcs-efficiency-thdi.html",
+   "title": "PCS双向变换器效率、THDi与功率因数指标解读_能华机电",
+   "description": "PCS双向变换器效率、THDi与功率因数指标解读：AC/DC 双向电能变换，充放电快速切换，支持并离网无缝切换、多机并联与构网运行。",
+   "lang": "zh",
+   "keywords": "PCS双向逆变器,PCS效率,PCS谐波THDi,储能变流器功率因数"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/pv-storage-charging-pcs-router.html",
+   "title": "光储充一体站PCS与能量路由器的协同控制_能华机电",
+   "description": "光储充一体站PCS与能量路由器的协同控制：AC/DC 双向电能变换，充放电快速切换，支持并离网无缝切换、多机并联与构网运行。",
+   "lang": "zh",
+   "keywords": "光储充一体化,光储充一体化方案,PCS与能量路由器协同,光储充控制策略"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/offgrid-inverter-selection.html",
+   "title": "大功率离网逆变电源选型：负载类型、启动电流与容量计算_能华机电",
+   "description": "大功率离网逆变电源选型：负载类型、启动电流与容量计算：工频隔离输出，带载能力强，抗冲击负载，适应无市电地区长期稳定运行。",
+   "lang": "zh",
+   "keywords": "大功率离网逆变电源,离网逆变器选型,大功率离网逆变电源容量计算,离网逆变器参数"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/low-freq-vs-high-freq-offgrid.html",
+   "title": "工频离网逆变器与高频离网逆变器区别_能华机电",
+   "description": "工频离网逆变器与高频离网逆变器区别：工频隔离输出，带载能力强，抗冲击负载，适应无市电地区长期稳定运行。",
+   "lang": "zh",
+   "keywords": "工频离网逆变电源,工频逆变器与高频逆变器区别,工频离网逆变器优缺点"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/offgrid-inverter-faults.html",
+   "title": "离网逆变电源常见问题：过载、发热、输出电压不稳_能华机电",
+   "description": "离网逆变电源常见问题：过载、发热、输出电压不稳：工频隔离输出，带载能力强，抗冲击负载，适应无市电地区长期稳定运行。",
+   "lang": "zh",
+   "keywords": "离网逆变电源,离网逆变器过载,离网逆变器发热,离网逆变器输出电压不稳"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/diesel-pv-storage-microgrid.html",
+   "title": "柴油发电机与离网逆变电源组成光柴储微电网的要点_能华机电",
+   "description": "柴油发电机与离网逆变电源组成光柴储微电网的要点：工频隔离输出，带载能力强，抗冲击负载，适应无市电地区长期稳定运行。",
+   "lang": "zh",
+   "keywords": "光柴储微电网,光柴储微电网方案,柴油发电机与储能配合,光柴储系统设计"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/three-phase-offgrid-island.html",
+   "title": "三相大功率离网逆变电源在海岛与矿区的应用_能华机电",
+   "description": "三相大功率离网逆变电源在海岛与矿区的应用：工频隔离输出，带载能力强，抗冲击负载，适应无市电地区长期稳定运行。",
+   "lang": "zh",
+   "keywords": "三相离网逆变电源,海岛离网供电,矿区离网逆变电源,三相离网逆变电源应用"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/wind-grid-tie-inverter-principle.html",
+   "title": "风力发电并网逆变电源原理与并网要求_能华机电",
+   "description": "风力发电并网逆变电源原理与并网要求：适配发电机、风电与小水电，宽频宽压输入，实现不稳定电源平稳并网与微电网运行。",
+   "lang": "zh",
+   "keywords": "风力发电并网逆变电源,风力发电并网逆变器原理,风电并网要求,风机并网逆变"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/small-hydro-inverter-selection.html",
+   "title": "小水电并网逆变器选型与并网保护配置_能华机电",
+   "description": "小水电并网逆变器选型与并网保护配置：适配发电机、风电与小水电，宽频宽压输入，实现不稳定电源平稳并网与微电网运行。",
+   "lang": "zh",
+   "keywords": "小水电并网逆变器,小水电并网逆变器选型,小水电并网保护,水力发电并网"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/generator-grid-tie-inverter.html",
+   "title": "发电机并网逆变电源：如何把变频输出稳定并入电网_能华机电",
+   "description": "发电机并网逆变电源：如何把变频输出稳定并入电网：适配发电机、风电与小水电，宽频宽压输入，实现不稳定电源平稳并网与微电网运行。",
+   "lang": "zh",
+   "keywords": "发电机并网逆变电源,发电机并网逆变器,发电机组并网,并网逆变电源原理"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/grid-tie-harmonic-filter.html",
+   "title": "风电/小水电并网逆变电源的滤波与谐波治理_能华机电",
+   "description": "风电/小水电并网逆变电源的滤波与谐波治理：适配发电机、风电与小水电，宽频宽压输入，实现不稳定电源平稳并网与微电网运行。",
+   "lang": "zh",
+   "keywords": "并网逆变电源,并网逆变电源谐波,LCL滤波,并网THDi"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/microgrid-inverter-protection.html",
+   "title": "微电网并网逆变电源的防孤岛保护与低电压穿越_能华机电",
+   "description": "微电网并网逆变电源的防孤岛保护与低电压穿越：适配发电机、风电与小水电，宽频宽压输入，实现不稳定电源平稳并网与微电网运行。",
+   "lang": "zh",
+   "keywords": "微电网并网逆变器,防孤岛保护,低电压穿越,并网逆变器保护"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/bidirectional-dcdc-principle.html",
+   "title": "双向DC/DC变换器原理：Buck/Boost双向工作与移相控制_能华机电",
+   "description": "双向DC/DC变换器原理：Buck/Boost双向工作与移相控制：电池与直流母线双向能量流动，升压/降压双向工作，支持多机并联与均流。",
+   "lang": "zh",
+   "keywords": "双向DC/DC变换器,双向DC/DC原理,双向DC-DC拓扑,移相控制双向变换器"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/storage-dcdc-selection.html",
+   "title": "储能双向DC/DC变换器选型：电压比、电流纹波与效率_能华机电",
+   "description": "储能双向DC/DC变换器选型：电压比、电流纹波与效率：电池与直流母线双向能量流动，升压/降压双向工作，支持多机并联与均流。",
+   "lang": "zh",
+   "keywords": "储能双向DC/DC变换器,双向DC/DC选型,储能DC/DC参数,双向DC/DC电压比"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/dcdc-in-dc-microgrid.html",
+   "title": "双向DC/DC变换器在光储直柔直流母线中的作用_能华机电",
+   "description": "双向DC/DC变换器在光储直柔直流母线中的作用：电池与直流母线双向能量流动，升压/降压双向工作，支持多机并联与均流。",
+   "lang": "zh",
+   "keywords": "双向DC/DC变换器,光储直柔DC/DC,双向DC/DC应用,750V直流母线变换"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/isolated-vs-nonisolated-dcdc.html",
+   "title": "隔离型与非隔离型双向DC/DC变换器区别及选型_能华机电",
+   "description": "隔离型与非隔离型双向DC/DC变换器区别及选型：电池与直流母线双向能量流动，升压/降压双向工作，支持多机并联与均流。",
+   "lang": "zh",
+   "keywords": "隔离型双向DC/DC,隔离型双向DC/DC,非隔离双向DC/DC,双向DC/DC区别"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/tech/high-voltage-dcdc-design.html",
+   "title": "高压大功率双向DC/DC变换器设计难点与解决思路_能华机电",
+   "description": "高压大功率双向DC/DC变换器设计难点与解决思路：电池与直流母线双向能量流动，升压/降压双向工作，支持多机并联与均流。",
+   "lang": "zh",
+   "keywords": "高压双向DC/DC变换器,高压双向DC/DC,大功率DC/DC设计,750V双向DC/DC"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/news.html",
+   "title": "新闻中心_公司新闻_技术资讯_能华机电",
+   "description": "能华机电新闻中心：公司新闻、产品发布、技术资讯与行业动态，每日更新。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/news/nenglu-site-launch.html",
+   "title": "能华多端口能量路由器产品站上线：8 大产品线覆盖能量路由与光储直柔全链条_能华机电",
+   "description": "济南能华机电多端口能量路由器产品站正式上线，涵盖多端口能量路由器、柔性互联装置、光储直柔微电网系统等 8 大产品线，同步开放中英文站点。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/news/energy-router-selection-guide.html",
+   "title": "多端口能量路由器怎么选型？端口数、电压等级与功率三步确定_能华机电",
+   "description": "从接入对象、端口电压与功率核算三个维度，给出多端口能量路由器的选型步骤与核对清单。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/news/guangchu-zhirou-dc-bus.html",
+   "title": "光储直柔直流母线为什么分 750V、375V、48V 三档？_能华机电",
+   "description": "解析光储直柔系统三级直流母线电压的选择依据，以及各电压等级对应的设备与负荷。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/news/pcs-grid-forming.html",
+   "title": "构网型 PCS 与跟网型 PCS 有什么区别？储能项目怎么选_能华机电",
+   "description": "对比构网型与跟网型储能变流器的控制原理、适用场景与选型建议。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/news/flexible-interconnection-pv.html",
+   "title": "柔性互联装置如何提升台区分布式光伏消纳能力_能华机电",
+   "description": "从台区光伏反送与电压越限机理出发，说明柔性互联装置的互济原理与配置要点。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/news/offgrid-inverter-capacity.html",
+   "title": "大功率离网逆变电源容量怎么算？负载类型与启动电流是关键_能华机电",
+   "description": "给出离网逆变电源容量计算的实用方法，重点考虑感性负载启动电流与同时系数。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/case.html",
+   "title": "项目案例_光储直柔_台区柔性互联_海岛离网_储能项目_能华机电",
+   "description": "能华机电项目案例：零碳园区光储直柔微电网、台区柔性互联改造、海岛离网微电网、工业厂区储能削峰填谷、小水电并网改造、通信基站光储改造。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/case/case-park-dc-microgrid.html",
+   "title": "某零碳园区光储直柔微电网项目_案例_能华机电",
+   "description": "园区 1MW 光伏 + 2MWh 储能，采用 750V 直流母线架构，多端口能量路由器协调光伏、储能与充电站。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/case/case-taiqu-interconnection.html",
+   "title": "某县城台区柔性互联改造项目_案例_能华机电",
+   "description": "两个相邻台区一重载一轻载，配置 200kW 柔性互联装置实现容量互济与末端低电压治理。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/case/case-island-microgrid.html",
+   "title": "某海岛离网微电网项目_案例_能华机电",
+   "description": "50kW 光伏 + 100kWh 储能 + 100kW 离网逆变电源 + 柴油发电机备用，保障海岛 60kW 负荷连续供电。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/case/case-storage-peak-shaving.html",
+   "title": "某工业厂区储能削峰填谷项目_案例_能华机电",
+   "description": "配置 500kWh 储能与 250kW PCS，按两充两放策略参与峰谷套利与需量控制。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/case/case-hydro-grid-tie.html",
+   "title": "某农村小水电并网改造项目_案例_能华机电",
+   "description": "2×400kW 水轮发电机组经 800kW 并网逆变电源接入配网，解决转速波动导致的频率电压不稳。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/case/case-telecom-pv-storage.html",
+   "title": "某偏远山区通信基站光储改造项目_案例_能华机电",
+   "description": "6kW 光伏 + 20kWh 储能，MPPT 控制器与备电系统改造后，基站停电备电时长提升至 8 小时以上。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/about.html",
+   "title": "关于我们_济南能华机电_多端口能量路由器厂家",
+   "description": "济南能华机电设备有限公司专注多端口能量路由器、柔性互联装置、光储直柔微电网系统与双向变流设备研发生产，位于济南市高新区联合财富广场1号楼1506。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/contact.html",
+   "title": "联系我们_多端口能量路由器厂家_济南能华机电",
+   "description": "联系济南能华机电设备有限公司：电话0531-68684888，手机/微信18766446695，地址济南市高新区联合财富广场1号楼1506，提交询盘24小时内回复。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/faq.html",
+   "title": "常见问题_能量路由器_光储直柔_PCS选型问答_能华机电",
+   "description": "多端口能量路由器、柔性互联装置、光储直柔微电网、MPPT控制器、PCS双向逆变器、离网逆变电源、并网逆变电源与双向DC/DC变换器常见问题解答。",
+   "lang": "zh",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/index.html",
+   "title": "Multi-port Energy Router & PV-Storage-DC Microgrid Manufacturer | Nenghua",
+   "description": "Jinan Nenghua manufactures multi-port energy routers, flexible interconnection devices, PV-storage-DC microgrids, MPPT controllers, PCS inverters, off-grid and grid-tie inverters and bidirectional DC/DC converters.",
+   "lang": "en",
+   "keywords": "multi-port energy router, flexible interconnection device, PV-storage-DC microgrid, PCS bidirectional inverter, MPPT controller, bidirectional DC/DC converter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product.html",
+   "title": "Products - Energy Router, DC Microgrid, PCS Inverter Manufacturer | Nenghua",
+   "description": "Nenghua manufactures multi-port energy routers, flexible interconnection devices, PV-storage-DC microgrids, MPPT controllers, PCS inverters, off-grid inverters and bidirectional DC/DC converters.",
+   "lang": "en",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/energy-router.html",
+   "title": "Multi-port Energy Router Manufacturer - 3~6 端口 ｜ 380V / 750V / 10kV ｜ 单端口 30kW~1MW | Nenghua",
+   "description": "A multi-port energy router integrates grid, PV, battery, EV charger and load ports in one enclosure with galvanic isolation and programmable power flo",
+   "lang": "en",
+   "keywords": "Multi-port Energy Router"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/energy-router/er-three-port.html",
+   "title": "3-port Energy Router - 三端口 ｜ 380V/750V ｜ 100kW~500kW | Nenghua",
+   "description": "1 AC + 2 DC ports, 100kW-500kW per port, integrated PV/ESS/load routing in one unit.",
+   "lang": "en",
+   "keywords": "3-port Energy Router"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/energy-router/er-10kv.html",
+   "title": "10kV Multi-port Energy Router - 10kV 进线 ｜ 2~4 端口 ｜ 1MW~3MW | Nenghua",
+   "description": "10kV grid direct connection, 1MW-3MW, for distribution area interconnection and park microgrids.",
+   "lang": "en",
+   "keywords": "10kV Multi-port Energy Router"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/flexible-interconnection.html",
+   "title": "Flexible Interconnection Device (SNOP) Manufacturer - 380V / 10kV ｜ 100kW~2MW ｜ 背靠背拓扑 | Nenghua",
+   "description": "A flexible interconnection device (SNOP) replaces the normally-open tie switch between distribution areas, enabling loop-closed operation without circ",
+   "lang": "en",
+   "keywords": "Flexible Interconnection Device (SNOP)"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/flexible-interconnection/fi-taiqu.html",
+   "title": "Distribution Area Flexible Interconnection Device - 380V / 10kV ｜ 200kW~1MW ｜ 柜式安装 | Nenghua",
+   "description": "Back-to-back SNOP for 380V/10kV distribution areas, 200kW-1MW, loop-closed operation without circulating current.",
+   "lang": "en",
+   "keywords": "Distribution Area Flexible Interconnection Device"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/flexible-interconnection/fi-lv.html",
+   "title": "LV Flexible Interconnection Device - AC 380V ｜ 100kW~500kW ｜ 模块化 | Nenghua",
+   "description": "380V back-to-back device for LV distribution area interconnection, 100kW-500kW, modular.",
+   "lang": "en",
+   "keywords": "LV Flexible Interconnection Device"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/dc-microgrid.html",
+   "title": "PV-Storage-DC-Flexible Microgrid Manufacturer - 750V / 375V / 48V 直流母线 ｜ 10kW~1MW ｜ 并网/离网双模式 | Nenghua",
+   "description": "A PV-storage-DC-flexible microgrid integrates PV, battery, DC loads and flexible loads on 750V/375V/48V DC buses, cutting conversion stages and suppor",
+   "lang": "en",
+   "keywords": "PV-Storage-DC-Flexible Microgrid"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/dc-microgrid/mg-building.html",
+   "title": "Building PV-Storage-DC-Flexible System - 750V/375V 直流母线 ｜ 100kW~1MW ｜ 并离网 | Nenghua",
+   "description": "DC building retrofit with 750V/375V buses, PV, storage, EV chargers and DC loads.",
+   "lang": "en",
+   "keywords": "Building PV-Storage-DC-Flexible System"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/dc-microgrid/mg-industrial.html",
+   "title": "Industrial Park PV-Storage-DC Microgrid - 预制舱式 ｜ 1MW~5MW ｜ 并网/离网 | Nenghua",
+   "description": "Prefabricated 1MW-5MW DC microgrid for industrial and zero-carbon parks.",
+   "lang": "en",
+   "keywords": "Industrial Park PV-Storage-DC Microgrid"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/mppt-controller.html",
+   "title": "PV MPPT Charge Controller Manufacturer - 12V~750V ｜ 1kW~200kW ｜ 1~6 路独立 MPPT | Nenghua",
+   "description": "PV MPPT controllers from 12V to 750V battery voltage, 1kW-200kW, 1-6 independent MPPT trackers, tracking efficiency >=99%, for off-grid, telecom base ",
+   "lang": "en",
+   "keywords": "PV MPPT Charge Controller"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/mppt-controller/mppt-high-power.html",
+   "title": "High-power PV MPPT Controller - 30kW~200kW ｜ 48V~540V ｜ 多路 MPPT | Nenghua",
+   "description": "30kW-200kW, 48V-540V, 2-6 MPPT channels, efficiency >=98%.",
+   "lang": "en",
+   "keywords": "High-power PV MPPT Controller"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/mppt-controller/mppt-high-voltage.html",
+   "title": "High-voltage PV MPPT Controller - 750V 电池 ｜ 10kW~100kW ｜ 高压输入 | Nenghua",
+   "description": "384V/540V/750V battery voltage, 10kW-100kW, wide MPPT window for string PV.",
+   "lang": "en",
+   "keywords": "High-voltage PV MPPT Controller"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/pcs.html",
+   "title": "PCS Bidirectional Inverter Manufacturer - 30kW~1MW ｜ AC 380V/400V ｜ 并网 / 离网 / 构网 | Nenghua",
+   "description": "PCS bidirectional inverters from 30kW to 1MW, 380V/400V AC, grid-tied/off-grid/forming modes, efficiency >=98.5%, supporting multi-unit parallel opera",
+   "lang": "en",
+   "keywords": "PCS Bidirectional Inverter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/pcs/pcs-storage.html",
+   "title": "Storage PCS Bidirectional Inverter - 30kW~1MW ｜ 380V/400V ｜ 并离网/构网 | Nenghua",
+   "description": "30kW-1MW PCS with grid-tied, off-grid and forming modes for C&I storage and microgrids.",
+   "lang": "en",
+   "keywords": "Storage PCS Bidirectional Inverter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/pcs/pcs-flexible.html",
+   "title": "Flexible Bidirectional Converter - 30kW~500kW ｜ AC/DC 双向 ｜ 功率连续可调 | Nenghua",
+   "description": "AC/DC bidirectional converter with continuous power regulation for multi-port energy routing.",
+   "lang": "en",
+   "keywords": "Flexible Bidirectional Converter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/offgrid-inverter.html",
+   "title": "High-power Off-grid Inverter Manufacturer - 10kW~500kW ｜ DC 48V~600V ｜ AC 220V/380V 工频隔离 | Nenghua",
+   "description": "High-power off-grid inverters from 10kW to 500kW, DC 48V-600V, AC 220V/380V, transformer-isolated output, strong overload capability for island, minin",
+   "lang": "en",
+   "keywords": "High-power Off-grid Inverter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/offgrid-inverter/offgrid-three-phase.html",
+   "title": "Three-phase Off-grid Inverter - 30kW~500kW ｜ AC 380V ｜ 工频隔离 | Nenghua",
+   "description": "30kW-500kW, 380V three-phase, transformer-isolated output with 150% overload.",
+   "lang": "en",
+   "keywords": "Three-phase Off-grid Inverter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/offgrid-inverter/offgrid-low-freq.html",
+   "title": "Low-frequency Off-grid Inverter - 10kW~200kW ｜ 48V~384V ｜ 工业级 | Nenghua",
+   "description": "10kW-200kW transformer-isolated off-grid inverter for continuous operation.",
+   "lang": "en",
+   "keywords": "Low-frequency Off-grid Inverter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/grid-tie-inverter.html",
+   "title": "Generator / Wind / Hydro Grid-tie Inverter Manufacturer - 50kW~2MW ｜ AC 380V/690V ｜ THDi <3% ｜ 防孤岛保护 | Nenghua",
+   "description": "Grid-tie inverter power supplies for diesel generators, wind turbines and small hydro, 50kW-2MW, 380V/690V, wide frequency input, THDi <3%, anti-islan",
+   "lang": "en",
+   "keywords": "Generator / Wind / Hydro Grid-tie Inverter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/grid-tie-inverter/gt-wind.html",
+   "title": "Wind Power Grid-tie Inverter - 50kW~2MW ｜ AC 380V/690V ｜ 风机适配 | Nenghua",
+   "description": "50kW-2MW grid-tie inverter for PMS/ excitation wind turbines, THDi <3%.",
+   "lang": "en",
+   "keywords": "Wind Power Grid-tie Inverter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/grid-tie-inverter/gt-hydro.html",
+   "title": "Small Hydro Grid-tie Inverter - 100kW~2MW ｜ AC 380V/690V ｜ 并网/孤网 | Nenghua",
+   "description": "100kW-2MW grid-tie inverter for small hydro turbines, grid-tied and island modes.",
+   "lang": "en",
+   "keywords": "Small Hydro Grid-tie Inverter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/bidirectional-dcdc.html",
+   "title": "Bidirectional DC/DC Converter Manufacturer - 5kW~500kW ｜ 48V~750V ｜ 隔离型 / 非隔离型 | Nenghua",
+   "description": "Bidirectional DC/DC converters from 5kW to 500kW, 48V-1000V, isolated DAB and non-isolated Buck-Boost topologies, efficiency >=98%, parallel operation",
+   "lang": "en",
+   "keywords": "Bidirectional DC/DC Converter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/bidirectional-dcdc/dcdc-storage.html",
+   "title": "Storage Bidirectional DC/DC Converter - 30kW~300kW ｜ 375V/750V ｜ 隔离型 DAB | Nenghua",
+   "description": "30kW-300kW isolated DAB converter between 375V battery clusters and 750V DC bus.",
+   "lang": "en",
+   "keywords": "Storage Bidirectional DC/DC Converter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/product/bidirectional-dcdc/dcdc-high-voltage.html",
+   "title": "High-voltage Bidirectional DC/DC Converter - 100kW~500kW ｜ 750V/1000V ｜ 宽范围升降压 | Nenghua",
+   "description": "100kW-500kW, 750V/1000V wide-range bidirectional conversion.",
+   "lang": "en",
+   "keywords": "High-voltage Bidirectional DC/DC Converter"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution.html",
+   "title": "Solutions - PV-Storage-DC Microgrid, Flexible Interconnection, Charging Station | Nenghua",
+   "description": "Application solutions for PV-storage-DC buildings, distribution area flexible interconnection, PV-storage-charging stations, islands and zero-carbon parks.",
+   "lang": "en",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/building-pv-storage-dc.html",
+   "title": "PV-Storage-DC-Flexible Building Solution | Nenghua",
+   "description": "DC building solution with 750V/375V buses integrating rooftop PV, storage, EV chargers and DC loads for low-carbon and resilient operation.",
+   "lang": "en",
+   "keywords": "PV-Storage-DC-Flexible Building"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/distribution-flexible-interconnection.html",
+   "title": "Distribution Area Flexible Interconnection Solution | Nenghua",
+   "description": "Replace the normally-open tie switch with SNOP to enable loop-closed operation, capacity sharing, voltage support and PV hosting between distribution ",
+   "lang": "en",
+   "keywords": "Distribution Area Flexible Interconnection"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/pv-storage-charging-station.html",
+   "title": "PV-Storage-Charging Station Solution | Nenghua",
+   "description": "Integrated PV, storage and charging with PCS and energy router to cut demand charges and increase green power usage.",
+   "lang": "en",
+   "keywords": "PV-Storage-Charging Station"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/ac-dc-hybrid-microgrid.html",
+   "title": "AC/DC Hybrid Microgrid Solution | Nenghua",
+   "description": "Multi-port energy router based AC/DC hybrid microgrid for parks and industrial sites with seamless grid/off-grid transfer.",
+   "lang": "en",
+   "keywords": "AC/DC Hybrid Microgrid"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/zero-carbon-park.html",
+   "title": "Zero-carbon Industrial Park Solution | Nenghua",
+   "description": "Source-grid-load-storage integrated design with EMS and energy-carbon data for zero-carbon industrial parks.",
+   "lang": "en",
+   "keywords": "Zero-carbon Industrial Park"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/island-offgrid-microgrid.html",
+   "title": "Island Off-grid Microgrid Solution | Nenghua",
+   "description": "PV + storage + diesel island microgrid with high-power off-grid inverters and MPPT controllers for reliable power.",
+   "lang": "en",
+   "keywords": "Island Off-grid Microgrid"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/5g-base-station-pv-storage.html",
+   "title": "5G Base Station PV-Storage Solution | Nenghua",
+   "description": "PV MPPT and storage backup for 5G base stations to extend backup time and cut energy cost.",
+   "lang": "en",
+   "keywords": "5G Base Station PV-Storage"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/data-center-dc-power.html",
+   "title": "Data Center DC Power Solution | Nenghua",
+   "description": "750V DC bus data center power with bidirectional DC/DC and storage backup for efficiency and modular expansion.",
+   "lang": "en",
+   "keywords": "Data Center DC Power"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/diesel-pv-storage-microgrid.html",
+   "title": "PV-Diesel-Storage Microgrid Solution | Nenghua",
+   "description": "PV + diesel + storage microgrid controls to cut fuel consumption and improve reliability in remote areas.",
+   "lang": "en",
+   "keywords": "PV-Diesel-Storage Microgrid"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/wind-hydro-grid-tie.html",
+   "title": "Wind & Small Hydro Grid Integration Solution | Nenghua",
+   "description": "Grid-tie inverter supplies and protection design for distributed wind and small hydro.",
+   "lang": "en",
+   "keywords": "Wind & Small Hydro Grid Integration"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/factory-peak-shaving.html",
+   "title": "Industrial Peak Shaving Solution | Nenghua",
+   "description": "C&I storage with PCS and EMS for peak shaving, demand charge management and backup power.",
+   "lang": "en",
+   "keywords": "Industrial Peak Shaving"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/solution/remote-area-offgrid-power.html",
+   "title": "Remote Area Off-grid PV Power Solution | Nenghua",
+   "description": "Off-grid PV systems with MPPT controllers and off-grid inverters for remote villages and pastoral areas.",
+   "lang": "en",
+   "keywords": "Remote Area Off-grid PV Power"
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/tech.html",
+   "title": "Technical Articles | Nenghua",
+   "description": "Technical articles and selection guides for energy routers, PV-storage-DC microgrids, PCS and DC/DC converters.",
+   "lang": "en",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/about.html",
+   "title": "About Nenghua | Energy Router & DC Microgrid Manufacturer",
+   "description": "Jinan Nenghua Electromechanical Equipment Co., Ltd. manufactures energy routers, flexible interconnection devices, PV-storage-DC microgrids, PCS, MPPT controllers and DC/DC converters.",
+   "lang": "en",
+   "keywords": ""
+  },
+  {
+   "url": "https://nenglu.nhpwr.com/en/contact.html",
+   "title": "Contact Us | Nenghua Energy Router Manufacturer",
+   "description": "Contact Jinan Nenghua for energy routers, DC microgrids, PCS, MPPT controllers and DC/DC converters. Tel 0531-68684888, WhatsApp +8618766446695.",
+   "lang": "en",
+   "keywords": ""
+  }
+ ]
+}
