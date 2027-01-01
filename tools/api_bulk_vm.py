@@ -187,6 +187,7 @@ def main():
     ap.add_argument('--dpaste-interval', type=float, default=1.15)
     ap.add_argument('--dpaste-on', type=int, default=1)
     ap.add_argument('--max-minutes', type=float, default=120)
+    ap.add_argument('--committer', type=float, default=0, help='每 N 秒自动 commit+push 一次（默认 0=只在结束时提交；运行中自动提交会与追加写文件句柄冲突）')
     args = ap.parse_args()
     STATE['goal'] = args.goal
     STATE['dpaste_interval'] = args.dpaste_interval
@@ -215,7 +216,11 @@ def main():
         log('goal already reached')
         return 0
 
-    threads = [threading.Thread(target=committer, args=(90,), daemon=True)]
+    threads = []
+    if args.committer:
+        t = threading.Thread(target=committer, args=(args.committer,), daemon=True)
+        t.start()
+        threads.append(t)
     for i in range(max(1, args.envs_workers)):
         t = threading.Thread(target=make_envs_worker(q_envs, i), daemon=True)
         t.start()

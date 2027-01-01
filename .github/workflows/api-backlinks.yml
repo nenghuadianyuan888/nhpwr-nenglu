@@ -1,7 +1,8 @@
 name: api-backlinks
 on:
-  # 2027-01-01: vm 直连批量补量（tools/api_bulk_vm.py）期间暂停定时触发，避免两处同时写台账；
-  # 累计到 goal(10000) 后由人工恢复为 "*/30 * * * *"（每 30 分钟一轮，按 FLOOD_WAIT 自动退避，达标空跑）
+  # 2027-01-01 12:48 CST：台账累计 10,867 条（goal 10000）已达标，定时触发暂停（再跑必空跑退出）。
+  # 如需继续扩量：调高 tools/api_publish_state.json 的 goal，取消下面注释（每 30 分钟一轮，按 FLOOD_WAIT 自动退避），
+  # 或直接 gh workflow run api-backlinks.yml -R nenghuadianyuan888/nhpwr-nenglu
   # schedule:
   #   - cron: "*/30 * * * *"
   workflow_dispatch:
