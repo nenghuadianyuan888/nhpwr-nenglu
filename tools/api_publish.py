@@ -347,6 +347,7 @@ def main():
         return 0
 
     quota = parse_quota(args.quota)
+    plats = list(PLATFORMS)  # 固定平台序号，按份额旋转文章池，避免 telegraph/graph 发同一篇文章造成站外重复
     now = time.time()
     started = now
     for platform in quota:
@@ -363,7 +364,10 @@ def main():
         sess = requests.Session()
         sess.headers.update({'User-Agent': UA})
         used_p = used[platform]
-        todo = [k for k in order if k not in used_p]
+        pi = plats.index(platform)
+        off = (pi * len(order)) // len(plats)
+        porder = order[off:] + order[:off]
+        todo = [k for k in porder if k not in used_p]
         log(platform, 'used', len(used_p), 'todo', len(todo), 'quota', q)
         n = errs = 0
         for key in todo:
