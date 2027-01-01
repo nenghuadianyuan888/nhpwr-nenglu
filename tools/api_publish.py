@@ -416,6 +416,8 @@ def main():
                   total += 1
                   n += 1
                   errs = 0
+                  if n % 10 == 0:
+                      save_state(st)
                   log('OK', platform, '%d/%d' % (total, goal), val)
                   time.sleep(cfg.get('sleep', 1.2))
               elif status == 'FLOOD':
