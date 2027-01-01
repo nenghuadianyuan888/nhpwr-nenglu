@@ -30,8 +30,8 @@
    "status": "error"
   },
   "ok_count": 0,
-  "try_count": 3,
-  "fails": 1
+  "try_count": 4,
+  "fails": 2
  },
  "Jayde (Free listing)": {
   "last_date": "2027-01-01",
@@ -51,8 +51,8 @@
    "error": "HTTP 429 {\"success\":false,\"message\":\"An unconfirmed submission already exists for this email address. Please check your inbox for the verification link before submitting more.\"}"
   },
   "ok_count": 0,
-  "try_count": 3,
-  "fails": 1
+  "try_count": 4,
+  "fails": 2
  },
  "activesearchresults.com": {
   "last_date": "2027-01-01",
@@ -88,8 +88,8 @@
    "status": null
   },
   "ok_count": 0,
-  "try_count": 2,
-  "fails": 2
+  "try_count": 3,
+  "fails": 3
  },
  "gainweb.org (auto)": {
   "last_date": "2027-01-01",
@@ -100,8 +100,8 @@
    "status": null
   },
   "ok_count": 0,
-  "try_count": 2,
-  "fails": 2
+  "try_count": 3,
+  "fails": 3
  },
  "morefunz.com (auto)": {
   "last_date": "2027-01-01",
@@ -112,8 +112,8 @@
    "status": null
   },
   "ok_count": 0,
-  "try_count": 2,
-  "fails": 2
+  "try_count": 3,
+  "fails": 3
  },
  "britainbusinessdirectory.com (auto)": {
   "last_date": "2027-01-01",
