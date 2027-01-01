@@ -1,5 +1,5 @@
 {
- "last_run": "2027-01-01T00:01:10",
+ "last_run": "2027-01-01T01:00:13",
  "report": [
   {
    "url": "https://viesearch.com/submit",
@@ -50,7 +50,7 @@
   {
    "url": "https://1abc.org/submit.php",
    "status": "skip",
-   "why": "fetch_error: HTTP Error 404: Not Found"
+   "why": ""
   },
   {
    "url": "https://www.entireweb.com/free_submission/",
@@ -112,7 +112,7 @@
   {
    "url": "https://www.directorycritic.com/free-directory-list.html",
    "status": "skip",
-   "why": "no_url_field,no_url_field"
+   "why": ""
   },
   {
    "url": "https://reddit.com/submit?url=https%3A%2F%2Fwww.completeconnection.ca%2Fsearch-engine-submission-sites-list%2F&title=Search%20Engine%20Submission%20Sites%20List%202026:%2050+%20Free%20Website%20&%20URL%20Submission%20Platforms",
@@ -150,7 +150,7 @@
   {
    "url": "https://www.9sites.net/addurl.php",
    "status": "skip",
-   "why": "no_url_field,no_url_field"
+   "why": ""
   },
   {
    "url": "https://www.submissionwebdirectory.com/submit.php",
