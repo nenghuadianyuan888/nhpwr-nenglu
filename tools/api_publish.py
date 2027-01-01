@@ -35,7 +35,7 @@ PLATFORMS = {
     'dpaste': {'kind': 'dpaste', 'api': 'https://dpaste.com/api/v2/', 'sleep': 2.0},
     'envs': {'kind': 'envs', 'api': 'https://envs.sh', 'sleep': 1.0},
 }
-DEFAULT_QUOTA = 'telegraph=40,graph=40,dpaste=12,envs=12'
+DEFAULT_QUOTA = 'telegraph=40,graph=40,dpaste=30,envs=30'
 
 
 def log(*a):

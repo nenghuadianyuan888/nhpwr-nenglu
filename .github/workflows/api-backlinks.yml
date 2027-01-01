@@ -31,7 +31,7 @@ jobs:
           QUOTA_INPUT: ${{ inputs.quota }}
         run: |
           Q="$QUOTA_INPUT"
-          if [ -z "$Q" ]; then Q="telegraph=40,graph=40,dpaste=12,envs=12"; fi
+          if [ -z "$Q" ]; then Q="telegraph=40,graph=40,dpaste=30,envs=30"; fi
           python3 tools/api_publish.py --quota "$Q" --max-hours 0.2
       - name: Commit state & ledger
         run: |
