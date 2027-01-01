@@ -1,0 +1,47 @@
+name: api-backlinks
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # 每 10 分钟一轮，按平台 FLOOD_WAIT 自动退避，累计到 goal(10000) 后自动空跑
+  workflow_dispatch:
+    inputs:
+      quota:
+        description: "本轮各平台配额，如 telegraph=40,graph=40,dpaste=12,envs=12"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: api-backlinks
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install deps
+        run: pip install -q requests
+      - name: Publish API backlinks
+        env:
+          QUOTA_INPUT: ${{ inputs.quota }}
+        run: |
+          Q="$QUOTA_INPUT"
+          if [ -z "$Q" ]; then Q="telegraph=40,graph=40,dpaste=12,envs=12"; fi
+          python3 tools/api_publish.py --quota "$Q" --max-hours 0.2
+      - name: Commit state & ledger
+        run: |
+          git config user.name nh-bot
+          git config user.email bot@nhpwr.com
+          git add tools/api_publish_state.json tools/api_backlinks.jsonl
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "api backlinks $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5 6; do
+            if git pull --rebase -q origin main && git push -q origin HEAD:main; then echo pushed; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 4
+          done
