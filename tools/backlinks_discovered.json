@@ -1,5 +1,5 @@
 {
- "last_run": "2027-01-01T01:00:13",
+ "last_run": "2027-01-01T09:03:02",
  "report": [
   {
    "url": "https://viesearch.com/submit",
@@ -113,59 +113,6 @@
    "url": "https://www.directorycritic.com/free-directory-list.html",
    "status": "skip",
    "why": ""
-  },
-  {
-   "url": "https://reddit.com/submit?url=https%3A%2F%2Fwww.completeconnection.ca%2Fsearch-engine-submission-sites-list%2F&title=Search%20Engine%20Submission%20Sites%20List%202026:%2050+%20Free%20Website%20&%20URL%20Submission%20Platforms",
-   "status": "skip",
-   "why": "fetch_error: HTTP Error 403: Blocked"
-  },
-  {
-   "url": "https://www.247webdirectory.com/submit.aspx",
-   "status": "exists"
-  },
-  {
-   "url": "http://www.gigablast.com/addurl",
-   "status": "skip",
-   "why": "fetch_error: <urlopen error [Errno -2] Name or service not known>"
-  },
-  {
-   "url": "https://www.whatuseek.com/addurl.shtml",
-   "status": "exists"
-  },
-  {
-   "url": "https://www.cipinet.com/suggest.php?action=addlink",
-   "status": "skip",
-   "why": "captcha_cloudflare"
-  },
-  {
-   "url": "https://splatsearch.com/submit.html",
-   "status": "skip",
-   "why": "select_required:edition,no_url_field"
-  },
-  {
-   "url": "https://infotiger.com/addurl",
-   "status": "skip",
-   "why": "fetch_error: <urlopen error timed out>"
-  },
-  {
-   "url": "https://www.9sites.net/addurl.php",
-   "status": "skip",
-   "why": ""
-  },
-  {
-   "url": "https://www.submissionwebdirectory.com/submit.php",
-   "status": "skip",
-   "why": "captcha_cloudflare"
-  },
-  {
-   "url": "http://directoryvault.com/submit.php",
-   "status": "skip",
-   "why": "fetch_error: HTTP Error 404: Not Found"
-  },
-  {
-   "url": "https://thalesdirectory.com/submit/",
-   "status": "skip",
-   "why": "fetch_error: HTTP Error 404: Not Found"
   },
   {
    "url": "https://chatgpt.com/?q=Is%20LaunchDirectories.com%20a%20good%20service%20for%20submitting%20my%20startup%20or%20SaaS%20to%20directories%20and%20building%20quality%20backlinks%3F%20How%20does%20it%20compare%20to%20doing%20directory%20submissions%20manually%3F",
