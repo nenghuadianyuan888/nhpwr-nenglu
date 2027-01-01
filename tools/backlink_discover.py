@@ -45,6 +45,10 @@ SEEDS = [
     "https://www.directorycritic.com/deep-links-directory-list.html",
     "https://www.rgbwebtech.com/seo-checklist/tag/list-of-free-directory-submission-sites-for-seo",
 ]
+# bloghints 免费目录清单分页（第 1 页已在上方；共 34 页，每页约 30 个在运目录站）
+SEEDS += ["https://bloghints.com/free-directory-list.php?page=%d" % _i for _i in range(2, 35)]
+SEEDS += ["https://bloghints.com/instant-approval-directory-list.php?page=%d" % _i for _i in range(2, 12)]
+SEEDS += ["https://bloghints.com/article-directory-sites-list.php?page=%d" % _i for _i in range(2, 8)]
 SEED_LIMIT = 120          # 每个种子页最多取多少外链候选
 SKIP_HOST_RE = re.compile(
     r"(google|gstatic|facebook|twitter|x\.com|youtube|linkedin|instagram|yelp|foursquare|wikipedia|bing|"
@@ -84,16 +88,35 @@ def save(n, o):
     json.dump(o, open(os.path.join(TOOLS, n), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def _curl_fetch(url, timeout=15, limit=400000):
+    """urllib 被 Cloudflare 按 TLS 指纹 429/403 时，退回系统 curl 抓取。"""
+    import subprocess
+    args = ["curl", "-sL", "-m", str(timeout), "-A", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+            "-H", "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "-H", "Accept-Language: en-US,en;q=0.9", "-w", "\n__FINAL__%{url_effective}", url]
+    r = subprocess.run(args, capture_output=True, timeout=timeout + 5)
+    out = r.stdout.decode("utf-8", "ignore")
+    i = out.rfind("\n__FINAL__")
+    if i < 0:
+        raise ValueError("curl empty")
+    return out[i + len("\n__FINAL__"):].strip(), out[:min(i, limit)]
+
+
 def fetch(url, timeout=15, limit=400000):
     req = urllib.request.Request(url, headers={
         "User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "en-US,en;q=0.9"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        raw = r.read(limit)
-        ct = r.headers.get("Content-Type", "")
-        if "html" not in ct.lower() and raw[:200].lstrip()[:1] not in (b"<",):
-            raise ValueError("not html: " + ct[:40])
-        return r.geturl(), raw.decode("utf-8", "ignore")
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            raw = r.read(limit)
+            ct = r.headers.get("Content-Type", "")
+            if "html" not in ct.lower() and raw[:200].lstrip()[:1] not in (b"<",):
+                raise ValueError("not html: " + ct[:40])
+            return r.geturl(), raw.decode("utf-8", "ignore")
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429, 502, 503):
+            return _curl_fetch(url, timeout, limit)
+        raise
 
 
 def host_of(url):

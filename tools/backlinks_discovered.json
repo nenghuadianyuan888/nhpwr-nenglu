@@ -3160,6 +3160,5321 @@
    "status": "rejected",
    "reason": "no_submit_form",
    "home": "https://www.music-movies-download.com/"
+  },
+  "docs.sucuri.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://docs.sucuri.net/"
+  },
+  "sucuri.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://sucuri.net/"
+  },
+  "support.sucuri.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://sso.sucuri.net/"
+  },
+  "webflow.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://webflow.com/"
+  },
+  "one-sublime-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://one-sublime-directory.com/submit"
+  },
+  "web-beacon.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.web-beacon.com/"
+  },
+  "lawserviceproviders.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.lawserviceproviders.com/submit-a-provider/"
+  },
+  "indiabook.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "http://www.indiabook.com/search/addurl.html"
+  },
+  "direct-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://direct-directory.com/"
+  },
+  "anotepad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://anotepad.com/"
+  },
+  "cawebdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.cawebdir.com/submit"
+  },
+  "opendi.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.opendi.nl/"
+  },
+  "hackster.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.hackster.io/"
+  },
+  "agreatertown.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://agreatertown.com/"
+  },
+  "lachamber.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://lachamber.com/"
+  },
+  "globalproducer.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://globalproducer.com/"
+  },
+  "pressbooks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pressbooks.com/"
+  },
+  "smoothdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_title_field",
+   "submit": "https://smoothdirectory.com/detail/31340/add-timeless-character-with-brick-pavers-in-wesley-chapel-fl.html"
+  },
+  "sulekha.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.sulekha.com/"
+  },
+  "greenydirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://greenydirectory.com/"
+  },
+  "ucoz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ucoz.com/"
+  },
+  "linksider.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://linksider.com/"
+  },
+  "simple-directory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.simple-directory.net/index.php?page=how_to_submit"
+  },
+  "targetlink.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://targetlink.biz/"
+  },
+  "stokesentinel.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.stokesentinel.co.uk/"
+  },
+  "homedirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://homedirectory.biz/"
+  },
+  "alignable.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.alignable.com/"
+  },
+  "monsterlinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://monsterlinkdirectory.com/"
+  },
+  "theonlinearticleplace.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://theonlinearticleplace.com/"
+  },
+  "globaldir.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://globaldir.org/"
+  },
+  "ilocatelocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ilocatelocal.com/"
+  },
+  "directory9.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://directory9.biz/"
+  },
+  "suggest-link.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.suggest-link.net/"
+  },
+  "syndirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://syndirectory.com/"
+  },
+  "europages.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.europages.fr:443/"
+  },
+  "smartseolink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "linkforce.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://linkforce.info/"
+  },
+  "theomnibuzz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://theomnibuzz.com/login"
+  },
+  "ufindus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.ufindus.com/add-url.html"
+  },
+  "heydirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://heydirectory.com/"
+  },
+  "411freedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "gitconnected.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://gitconnected.com/"
+  },
+  "pen.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://pen.io/"
+  },
+  "thriveglobal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://thriveglobal.com/"
+  },
+  "bravenet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bravenet.com/"
+  },
+  "articleusa.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articleusa.com/"
+  },
+  "techbullion.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://techbullion.com/"
+  },
+  "freecodecamp.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.freecodecamp.org/"
+  },
+  "pressreleasepedia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pressreleasepedia.com/"
+  },
+  "misterwhat.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://misterwhat.com/"
+  },
+  "feather.so": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://feather.so/"
+  },
+  "manifo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://manifo.com/"
+  },
+  "globalarticlefinder.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://globalarticlefinder.com/"
+  },
+  "patreon.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://patreon.com/"
+  },
+  "bearblog.dev": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bearblog.dev/"
+  },
+  "cylex.us.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://cylex.us.com/"
+  },
+  "stackoverflow.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://stackoverflow.com/add.php"
+  },
+  "curlie.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://curlie.org/"
+  },
+  "suite101.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://suite101.com/"
+  },
+  "business-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://business-directory.com/"
+  },
+  "merchantcircle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.merchantcircle.com:443/"
+  },
+  "gooddirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://gooddirectory.net/"
+  },
+  "brownbook.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.brownbook.net/"
+  },
+  "articleabode.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articleabode.com/"
+  },
+  "buymeacoffee.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://buymeacoffee.com/"
+  },
+  "nextdoor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://nextdoor.com/"
+  },
+  "nicelocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://zoon.kz/"
+  },
+  "write.as": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://write.as/"
+  },
+  "cybo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://cybo.com/"
+  },
+  "superpages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.superpages.com/"
+  },
+  "ezlocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ezlocal.com/"
+  },
+  "locanto.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://locanto.com/"
+  },
+  "over-blog.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://over-blog.com/"
+  },
+  "showmelocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.showmelocal.com/"
+  },
+  "mapquest.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.mapquest.com/"
+  },
+  "dexknows.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://dexknows.com/"
+  },
+  "blogger.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://blogger.com/"
+  },
+  "storeboard.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.storeboard.com/"
+  },
+  "yalwa.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://yalwa.com/"
+  },
+  "citysearch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://citysearch.com/"
+  },
+  "infobel.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://infobel.com/"
+  },
+  "tuugo.us": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.tuugo.us/"
+  },
+  "citysquares.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://citysquares.com/"
+  },
+  "opendi.us": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.opendi.us/"
+  },
+  "manta.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.manta.com/"
+  },
+  "oodle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://oodle.com/"
+  },
+  "whitepages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.whitepages.com/"
+  },
+  "n49.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://n49.com/"
+  },
+  "trustpilot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.trustpilot.com/"
+  },
+  "yellowbook.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yellowbook.com/"
+  },
+  "articlesnatch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articlesnatch.com/"
+  },
+  "2findlocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://2findlocal.com/"
+  },
+  "salesspider.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://salesspider.com/"
+  },
+  "lacartes.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://lacartes.com/submit.html"
+  },
+  "chamberofcommerce.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.chamberofcommerce.com/"
+  },
+  "iglobal.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://iglobal.co/"
+  },
+  "uscity.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://uscity.net/"
+  },
+  "ibegin.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.ibegin.com/account/blogs/add/"
+  },
+  "fonolive.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://fonolive.com/"
+  },
+  "callupcontact.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://callupcontact.com/"
+  },
+  "yellowbot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yellowbot.com/"
+  },
+  "h1ad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "hub.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hub.biz/"
+  },
+  "golocal247.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://golocal247.com/"
+  },
+  "fyple.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.fyple.com:443/"
+  },
+  "adlandpro.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://adlandpro.com/"
+  },
+  "betalist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://betalist.com/"
+  },
+  "f6s.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.f6s.com/"
+  },
+  "akama.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://akama.com/"
+  },
+  "getapp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.getapp.com/"
+  },
+  "softwareadvice.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.softwareadvice.com/"
+  },
+  "slant.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://slant.co/"
+  },
+  "softwaresuggest.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://softwaresuggest.com/"
+  },
+  "zipleaf.us": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.zipleaf.us/"
+  },
+  "bizbangboom.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bizbangboom.com/"
+  },
+  "stackshare.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://stackshare.io/"
+  },
+  "ziplocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ziplocal.com/"
+  },
+  "find-us-here.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.find-us-here.com/"
+  },
+  "bizmakersamerica.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bizmakersamerica.org/"
+  },
+  "trustradius.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.trustradius.com/"
+  },
+  "geebo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://geebo.com/"
+  },
+  "enrollbusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://enrollbusiness.com/"
+  },
+  "igotbiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://igotbiz.com/"
+  },
+  "crozdesk.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://crozdesk.com/"
+  },
+  "glassdoor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://glassdoor.com/"
+  },
+  "designrush.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://designrush.com/"
+  },
+  "ventureradar.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.ventureradar.com/submitcompany?utm_source=VR&utm_medium=Website&utm_content=Landing"
+  },
+  "techbehemoths.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://techbehemoths.com/"
+  },
+  "gust.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://gust.com/"
+  },
+  "saasworthy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://saasworthy.com/"
+  },
+  "launchingnext.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://launchingnext.com/"
+  },
+  "themanifest.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://themanifest.com/"
+  },
+  "sortlist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.sortlist.com/"
+  },
+  "redfin.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 405: Method Not Allowed"
+  },
+  "webmd.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.webmd.com/"
+  },
+  "homestars.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.homestars.com/"
+  },
+  "thervo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://thervo.com/"
+  },
+  "topdevelopers.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.topdevelopers.co/"
+  },
+  "apsense.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://apsense.com/"
+  },
+  "betapage.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pitchwall.co/"
+  },
+  "ratemds.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ratemds.com/"
+  },
+  "gartner.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.gartner.com:443/"
+  },
+  "10directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://10directory.com/submit.php"
+  },
+  "apartments.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://apartments.com/"
+  },
+  "styleseat.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.styleseat.com/m/"
+  },
+  "owler.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.owler.com/"
+  },
+  "urlcastle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  "martindale.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://martindale.com/"
+  },
+  "freetoprankdirectory.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.freetoprankdirectory.com/submit.php",
+   "home": "https://www.freetoprankdirectory.com/",
+   "type": "simple"
+  },
+  "booksy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://booksy.com/"
+  },
+  "thetusker.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://thetusker.biz/"
+  },
+  "autotrader.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://autotrader.com/"
+  },
+  "expertise.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.expertise.com/"
+  },
+  "11880.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://11880.com/"
+  },
+  "cars.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://cars.com/"
+  },
+  "signup.homeadvisorpros.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://signup.homeadvisorpros.com/"
+  },
+  "bark.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.bark.com/en/gb/"
+  },
+  "redbook.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://redbook.ie/"
+  },
+  "stadtbranchenbuch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.stadtbranchenbuch.com/"
+  },
+  "freeindex.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://freeindex.co.uk/"
+  },
+  "canlinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://canlinks.net/"
+  },
+  "goldenpages.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://goldenpages.ie/"
+  },
+  "bizpages.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://bizpages.org/add.html"
+  },
+  "dirbz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.bzdir.com/"
+  },
+  "manageo.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.manageo.fr/submit.html"
+  },
+  "searchdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://searchdirectory.info/"
+  },
+  "iklangratis.my.id": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.iklangratis.my.id/"
+  },
+  "kansasmissouridirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://kansasmissouridirectory.com/"
+  },
+  "cylex.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.cylex-canada.ca/"
+  },
+  "addonbiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.addonbiz.com/add-your-listing/"
+  },
+  "upcity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://upcity.com/"
+  },
+  "bloglovin.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bloglovin.com/"
+  },
+  "yellosa.co.za": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yellosa.co.za/"
+  },
+  "apexdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.apexdir.com/submit.html"
+  },
+  "business.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.business.com:443/"
+  },
+  "igloo.co.za": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://igloo.co.za/"
+  },
+  "fenixdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://fenixdirectory.info/"
+  },
+  "freedirectorysubmit.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.freedirectorysubmit.com/"
+  },
+  "purelocal.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.purelocal.com.au/checkout/9"
+  },
+  "enetget.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://enetget.com/"
+  },
+  "businessbooky.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.businessbooky.com/login?user=unauthorized"
+  },
+  "nzdirectory.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://nzdirectory.co.nz/submit/"
+  },
+  "canada411.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://canada411.ca/"
+  },
+  "informationcrawler.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.informationcrawler.com/submit.php",
+   "home": "https://www.informationcrawler.com/",
+   "type": "token"
+  },
+  "dirjournal.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://dirjournal.info/"
+  },
+  "usdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://usdirectory.com/"
+  },
+  "tuugo.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tuugo.es/"
+  },
+  "directoryarchives.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directoryarchives.com/"
+  },
+  "featuredcustomers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.featuredcustomers.com/"
+  },
+  "primelinksdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.primelinksdirectory.com/"
+  },
+  "bizify.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.bizify.co.uk/submit.html"
+  },
+  "aboutus.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aboutus.com/search?q=submit%20index.html"
+  },
+  "lokaleauskunft.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://lokaleauskunft.de/"
+  },
+  "website-services.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://website-services.biz/"
+  },
+  "zordis.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://zordis.com/"
+  },
+  "wowcity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://wowcity.com/"
+  },
+  "elenco-aziende.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.elenco-aziende.com/"
+  },
+  "indiabusinessguide.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://indiabusinessguide.in/submit.html"
+  },
+  "localsearch.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.localsearch.ie/"
+  },
+  "datelinks.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "singapore-companies-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://singapore-companies-directory.com/"
+  },
+  "hulldailymail.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hulldailymail.co.uk/"
+  },
+  "businessfinder.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://businessfinder.in/submit-listing/"
+  },
+  "411.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://411.ca/"
+  },
+  "rgbwebtech.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.rgbwebtech.com/"
+  },
+  "pharaohstransportation.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pharaohstransportation.com/"
+  },
+  "gsfinder.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://gsfinder.com/"
+  },
+  "hotfrog.sg": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.sg/"
+  },
+  "smartguy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.smartguy.com/"
+  },
+  "italianweb.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "11890.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://11890.ie/"
+  },
+  "tupalo.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.tupalo.nl/"
+  },
+  "appointdistributors.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.appointdistributors.com/"
+  },
+  "localist.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://localist.co.nz/"
+  },
+  "1businessworld.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://1businessworld.com/"
+  },
+  "moonsunfavor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://moonsunfavor.com/"
+  },
+  "siccode.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://siccode.com/"
+  },
+  "zipleaf.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.zipleaf.co.nz/"
+  },
+  "hotfrog.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.fr/"
+  },
+  "nearbyme.co.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.nearbyme.co.in/submit-listing/"
+  },
+  "place123.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://place123.net/"
+  },
+  "ncrcities.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "dragondirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://dragondirectory.co.uk/"
+  },
+  "knowledgepublisher.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.knowledgepublisher.com/"
+  },
+  "ctidirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ctidirectory.com/"
+  },
+  "business-directory.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.business-directory.fr/"
+  },
+  "frommers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://frommers.com/"
+  },
+  "dandb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://dandb.com/"
+  },
+  "aquarius-dir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://aquarius-dir.com/"
+  },
+  "articlerich.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://articlerich.com/"
+  },
+  "populardirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://populardirectory.org/"
+  },
+  "welcomelinks.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "websites.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://websites.ca/"
+  },
+  "haryanaonline.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://haryanaonline.in/"
+  },
+  "mastersite.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  "aitoolsdirectory.vip": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://aitoolsdirectory.vip/"
+  },
+  "elephantjournal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://elephantjournal.com/"
+  },
+  "blogdir.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://blogdir.info/"
+  },
+  "hotfrog.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.es/"
+  },
+  "linkdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://linkdirectory.com.ar/"
+  },
+  "searchitfast.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://searchitfast.com/"
+  },
+  "118000.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://118000.fr/"
+  },
+  "smore.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://smore.com/"
+  },
+  "site123.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.site123.com/"
+  },
+  "alive2directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "sublimedir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://sublimedir.net/submit.html"
+  },
+  "hotfrog.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.in/"
+  },
+  "telescope.ac": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://telescope.ac/"
+  },
+  "axesor.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.axesor.es/"
+  },
+  "vipweblinks.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://vipweblinks.info/"
+  },
+  "allsoldier.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://allsoldier.com/"
+  },
+  "atrapalo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.atrapalo.com/"
+  },
+  "tomtom.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.tomtom.com/"
+  },
+  "sensis.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.sensis.com.au:443/"
+  },
+  "indiarubberdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://indiarubberdirectory.com/"
+  },
+  "mysheriff.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://mysheriff.ca/"
+  },
+  "inyectronicawc.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://inyectronicawc.com/"
+  },
+  "citylocal.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.citylocal.ie/"
+  },
+  "addirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://addirectory.org/"
+  },
+  "yelu.sg": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.yelu.sg/"
+  },
+  "linksurplus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://linksurplus.com/"
+  },
+  "seekingalpha.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://seekingalpha.com/"
+  },
+  "uploadarticle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://uploadarticle.com/write-for-us/"
+  },
+  "articlecube.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.articlecube.com/"
+  },
+  "pinbud.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pinbud.ca/"
+  },
+  "xomba.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.xomba.com/"
+  },
+  "wikidot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.wikidot.com/"
+  },
+  "voozici.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://voozici.fr/"
+  },
+  "citybyapp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://citybyapp.com/"
+  },
+  "dasoertliche.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://dasoertliche.de/"
+  },
+  "paginasamarillas.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://paginasamarillas.es/"
+  },
+  "articlewipe.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articlewipe.com/"
+  },
+  "deutscheseiten.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.deutscheseiten.de/"
+  },
+  "photographerlistings.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://photographerlistings.org/"
+  },
+  "guiadeanuncios.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://guiadeanuncios.com.br/"
+  },
+  "joomag.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.joomag.com/"
+  },
+  "here.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.here.com:443/"
+  },
+  "yellowpages.webindia123.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yellowpages.webindia123.com/"
+  },
+  "universaldirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://universaldirectory.info/"
+  },
+  "go2article.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://go2article.com/submit.html"
+  },
+  "botw.org.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://botw.org.uk/"
+  },
+  "ananzi.co.za": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://ananzi.co.za/directory/"
+  },
+  "reliancedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://reliancedir.com/"
+  },
+  "datadriveninvestor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://datadriveninvestor.com/"
+  },
+  "ezsearch.co.za": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.ezsearch.co.za/add_url.php?c=1",
+   "home": "https://www.ezsearch.co.za/",
+   "type": "token"
+  },
+  "signup.angi.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://signup.angi.com/"
+  },
+  "webnode.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.webnode.com/"
+  },
+  "read.cash": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://read.cash/"
+  },
+  "lawbracket.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.lawbracket.com/"
+  },
+  "homebiztools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://homebiztools.com/"
+  },
+  "myseodirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://myseodirectory.info/"
+  },
+  "dailyees.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://dailyees.com/"
+  },
+  "ourbis.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ourbis.ca/en/"
+  },
+  "prlog.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.prlog.org/submit-free-press-release.html"
+  },
+  "asklaila.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://asklaila.com/"
+  },
+  "yelloyello.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yelloyello.com/"
+  },
+  "issuu.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://issuu.com/"
+  },
+  "opendi.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.opendi.it/"
+  },
+  "cciwa.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://cciwa.com/"
+  },
+  "superpages.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.superpages.com.au/"
+  },
+  "earthlydirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "saeverything.co.za": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://saeverything.co.za/"
+  },
+  "lasvegasbusinessdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://lasvegasbusinessdirectory.org/"
+  },
+  "bestdirectory4you.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://bestdirectory4you.com/submit.php"
+  },
+  "indiaaclick.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://indiaaclick.com/"
+  },
+  "memphis.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.memphis.com/login.html"
+  },
+  "ailoq.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ailoq.com/"
+  },
+  "cylex-bedrijvengids.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.cylex.nl/"
+  },
+  "uk.uhuw.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://uk.uhuw.com/"
+  },
+  "justadirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.justadirectory.com/"
+  },
+  "yellowmap.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.yellowmap.de/"
+  },
+  "futbollinker.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://futbollinker.com/"
+  },
+  "tvtrip.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tvtrip.com/"
+  },
+  "dbsdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "sooperarticles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://sooperarticles.com/"
+  },
+  "populardirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://populardirectory.biz/"
+  },
+  "websavvy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.websavvy.com/"
+  },
+  "kompass.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://kompass.com/"
+  },
+  "growthhackers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 520: Unknown"
+  },
+  "opendi.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.opendi.in/"
+  },
+  "exportersindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.exportersindia.com/"
+  },
+  "bloggalot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bloggalot.com/"
+  },
+  "link-man.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "twoday.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://twoday.net/"
+  },
+  "ilink.ph": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.ilink.ph/submit.html"
+  },
+  "aweblist.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://aweblist.org/"
+  },
+  "ilinkr.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ilinkr.com/"
+  },
+  "coles-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://coles-directory.com/"
+  },
+  "misterwhat.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://misterwhat.nl/"
+  },
+  "dnb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.dnb.com/"
+  },
+  "hindustanyellowpages.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hindustanyellowpages.in/"
+  },
+  "fillyourarticles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://fillyourarticles.com/"
+  },
+  "standard.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://standard.co.uk/"
+  },
+  "buzzle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://buzzle.com/"
+  },
+  "apeopledirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://apeopledirectory.com/"
+  },
+  "link-boy.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://link-boy.org/"
+  },
+  "cylex.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.cylex-italia.it/"
+  },
+  "dir.cx": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.dir.cx/"
+  },
+  "selfgrowth.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.selfgrowth.com/topics/attention-deficit-disorder-add-and-adhd/browse"
+  },
+  "addsera.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://addsera.in/404"
+  },
+  "vyaparworld.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "karosearch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.karosearch.com/form.aspx"
+  },
+  "canadaone.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.canadaone.com/"
+  },
+  "rateitall.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://rateitall.com/"
+  },
+  "tuugo.ph": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tuugo.ph/"
+  },
+  "maxlinks.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "acedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.acedir.com/"
+  },
+  "ecobluedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://ecobluedirectory.com/"
+  },
+  "maharashtrabusinesspages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "ad-links.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://ad-links.org/"
+  },
+  "biznet-us.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.biznet-us.com/"
+  },
+  "yellow.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yellow.com.au/"
+  },
+  "manchestereveningnews.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.manchestereveningnews.co.uk/"
+  },
+  "tuugo.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.tuugo.nl/"
+  },
+  "pbworks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.pbworks.com/"
+  },
+  "localbiznetwork.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.localbiznetwork.com/china"
+  },
+  "yasni.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://yasni.de/"
+  },
+  "tagshub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://tagshub.com/submit"
+  },
+  "justdial.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://justdial.com/"
+  },
+  "bizin.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bizin.eu/"
+  },
+  "e27.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://e27.co/user/addsite.php/"
+  },
+  "abqfind.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://abqfind.com/"
+  },
+  "go4worldbusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.go4worldbusiness.com/"
+  },
+  "nzpages.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://nzpages.co.nz/"
+  },
+  "brighthub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.brighthub.com/"
+  },
+  "gelbeseiten.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://gelbeseiten.de/"
+  },
+  "elitedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.elitedir.com/"
+  },
+  "prontoimprese.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.prontoimprese.it/add-listing"
+  },
+  "techgig.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://techgig.com/"
+  },
+  "classdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://classdirectory.org/"
+  },
+  "bcz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://bcz.com/post/"
+  },
+  "paklistings.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.paklistings.com/"
+  },
+  "local.yahoo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://local.yahoo.com/"
+  },
+  "fyple.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.fyple.ca:443/"
+  },
+  "lookupcanadian.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://lookupcanadian.com/"
+  },
+  "alivelinks.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://alivelinks.org/"
+  },
+  "metriteweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "sutori.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.sutori.com/en"
+  },
+  "jantareview.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://jantareview.com/"
+  },
+  "nationdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://nationdirectory.info/"
+  },
+  "pearsonnewspress.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pearsonnewspress.com/"
+  },
+  "solarxlist.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://solarxlist.org/submit.html"
+  },
+  "nottinghampost.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.nottinghampost.com/"
+  },
+  "tradingview.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tradingview.com/"
+  },
+  "edgetrans.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://edgetrans.net/"
+  },
+  "bestplumbers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://bestplumbers.com/"
+  },
+  "articlecity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.articlecity.com/"
+  },
+  "bigwigbiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bigwigbiz.com/"
+  },
+  "phenomenalarticles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://phenomenalarticles.com/"
+  },
+  "hotfrog.ph": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.ph/"
+  },
+  "alivedirectory.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.alivedirectory.com/submit.php",
+   "home": "https://www.alivedirectory.com/",
+   "type": "token"
+  },
+  "nicedir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://nicedir.net/"
+  },
+  "mybridge.me": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://mybridge.me/"
+  },
+  "whodoyou.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://whodoyou.com/"
+  },
+  "newsbreak.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://newsbreak.com/"
+  },
+  "gab.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://gab.com/"
+  },
+  "topbest27.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.topbest27.com/free-business-listing-in-gurugram"
+  },
+  "consultants500.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.consultants500.com/"
+  },
+  "goodwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.goodwebdirectory.com/"
+  },
+  "2cu.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://2cu.co.nz/"
+  },
+  "ezinemark.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://ezinemark.com/"
+  },
+  "chiff.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.chiff.com/"
+  },
+  "backpagedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://backpagedir.com/"
+  },
+  "domainnamesseo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://domainnamesseo.com/"
+  },
+  "businessdirectoryphilippines.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://businessdirectoryphilippines.com/"
+  },
+  "easyinfo.co.za": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://easyinfo.co.za/"
+  },
+  "turbify.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.turbify.com/"
+  },
+  "monsterdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://monsterdirectory.com.ar/"
+  },
+  "1directory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "mataroa.blog": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://mataroa.blog/"
+  },
+  "hotfrog.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.ie/"
+  },
+  "simple-link.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://simple-link.de/"
+  },
+  "pharos-search.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://www.pharos-search.com/"
+  },
+  "hatena.ne.jp": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.hatena.ne.jp:443/"
+  },
+  "articleted.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.articleted.com/"
+  },
+  "118information.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://118information.co.uk/"
+  },
+  "placereference.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://placereference.com/"
+  },
+  "linkate.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://linkate.net/"
+  },
+  "epageindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.epageindia.com/index"
+  },
+  "business-startpage.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.business-startpage.com/login/?redirect_to=https%3A%2F%2Fwww.business-startpage.com%2Fcreate-listing%2F"
+  },
+  "gateuk.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.gateuk.com/"
+  },
+  "directory5.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directory5.org/"
+  },
+  "yourarticles.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yourarticles.co.uk/"
+  },
+  "emyspot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.emyspot.com/"
+  },
+  "behance.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://behance.net/"
+  },
+  "ko-fi.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ko-fi.com/"
+  },
+  "irelandyp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://irelandyp.com/"
+  },
+  "wattpad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://wattpad.com/"
+  },
+  "seo-friend.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://seo-friend.com/"
+  },
+  "poweredindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://poweredindia.com/"
+  },
+  "hotfrog.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.nl/"
+  },
+  "trepup.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://app.trepup.com:443/"
+  },
+  "gowwwlist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "interesting-dir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://interesting-dir.com/browser-check/index.html?i=ed10c394d3ba2609&a=4aec46c963f49050,5bfe47c33a69dbd2,b49ba0ef198faa10&s=s11&k=7c49add02a0464c7ed634080&g=ce3c858c6226fb59680fe998296fa4d6&x=on&h=interesting-dir.com&u=/"
+  },
+  "steemit.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://steemit.com/"
+  },
+  "greatarticles.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://greatarticles.co.uk/"
+  },
+  "u-hits.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.u-hits.com/"
+  },
+  "speakerdeck.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://speakerdeck.com/"
+  },
+  "brestlinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://brestlinks.com/submit.php"
+  },
+  "royaldirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://royaldirectory.biz/"
+  },
+  "nashvillebusinesslisting.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://nashvillebusinesslisting.com/"
+  },
+  "articlesfactory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_title_field",
+   "submit": "https://www.articlesfactory.com/submit.html"
+  },
+  "eposcr.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://eposcr.eu/submit.php"
+  },
+  "infoline.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://infoline.com/"
+  },
+  "jouwweb.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.jouwweb.nl/"
+  },
+  "articlesreader.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.articlesreader.com/submit.html"
+  },
+  "sgpbusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://sgpbusiness.com/"
+  },
+  "pinkpages.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pinkpages.com.au/"
+  },
+  "b2brazil.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://b2brazil.com.br/"
+  },
+  "aussieweb.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://aussieweb.com.au/"
+  },
+  "yepplocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://yepplocal.com/"
+  },
+  "surfindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.surfindia.com/"
+  },
+  "beegdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://beegdirectory.com/"
+  },
+  "hotfrog.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.co.uk/"
+  },
+  "azurtrading.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://azurtrading.com/"
+  },
+  "listography.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://listography.com/submit.html"
+  },
+  "edublogs.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://edublogs.org/"
+  },
+  "citymapia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.citymapia.com/"
+  },
+  "americasbest.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.americasbest.com/"
+  },
+  "thecitydirect.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://thecitydirect.com/"
+  },
+  "infobarrel.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://infobarrel.com/"
+  },
+  "bluebook-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "http://bluebook-directory.com/"
+  },
+  "hipages.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hipages.com.au/"
+  },
+  "indianyellowpages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.indianyellowpages.com/feedback.htm"
+  },
+  "doodlekit.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://doodlekit.com/"
+  },
+  "guis.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.guis.com.br/add.html"
+  },
+  "breaie.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://breaie.com/"
+  },
+  "incrawler.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://incrawler.com/cgi-bin/dir/addurl.cgi"
+  },
+  "yola.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.yola.com/"
+  },
+  "andoo.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://andoo.de/"
+  },
+  "findit.co.za": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.findit.co.za/"
+  },
+  "leonardo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "bedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bedirectory.com/"
+  },
+  "articlealley.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articlealley.com/"
+  },
+  "dastelefonbuch.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://dastelefonbuch.de/"
+  },
+  "a1articles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.a1articles.com/"
+  },
+  "pages24.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.pages24.com.br/"
+  },
+  "business.nextdoor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://business.nextdoor.com/en-us/"
+  },
+  "chroniclelive.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.chroniclelive.co.uk/"
+  },
+  "gps-data-team.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.gps-data-team.com/"
+  },
+  "brabys.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.brabys.com/"
+  },
+  "submitbusinessdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://submitbusinessdirectory.info/"
+  },
+  "itch.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://itch.io/"
+  },
+  "contently.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://contently.com/"
+  },
+  "salespider.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://salespider.com/"
+  },
+  "openarticlesubmission.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://openarticlesubmission.com/"
+  },
+  "besttopdir.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://besttopdir.info/"
+  },
+  "pr4-articles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pr4-articles.com/"
+  },
+  "clickblue.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://clickblue.co/"
+  },
+  "uk-local-search.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://uk-local-search.co.uk/"
+  },
+  "cdnpages.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://cdnpages.ca/"
+  },
+  "rowma.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.rowma.com/submit.html"
+  },
+  "cylex-france.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.cylex-locale.fr/"
+  },
+  "vcsdata.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.vcsdata.com/"
+  },
+  "submitlocalbusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://submitlocalbusiness.com/"
+  },
+  "addgoodsites.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://addgoodsites.com/"
+  },
+  "vocal.media": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://vocal.media/"
+  },
+  "health210.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://health210.com/"
+  },
+  "articlesneed.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://articlesneed.com/submit.html"
+  },
+  "gamelinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://gamelinkdirectory.com/"
+  },
+  "goodlinksindia.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://goodlinksindia.in/submit.html"
+  },
+  "lawyerlocate.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://lawyerlocate.ca/"
+  },
+  "opendi.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.opendi.ca/"
+  },
+  "increasedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "typepad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.networksolutions.com/typepad?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111"
+  },
+  "capelink.co.za": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://capelink.co.za/"
+  },
+  "smartdir.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.smartdir.info/"
+  },
+  "uksmallbusinessdirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.uksmallbusinessdirectory.co.uk/"
+  },
+  "agentlocal.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.agentlocal.co.uk/"
+  },
+  "cylex.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://cylex.ie/"
+  },
+  "codementor.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.codementor.io/"
+  },
+  "tkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tkdirectory.com/"
+  },
+  "maplandia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://maplandia.com/"
+  },
+  "justyellowpage.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://justyellowpage.com/"
+  },
+  "startlocal.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://startlocal.com.au/"
+  },
+  "ratemyarea.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ratemyarea.com/"
+  },
+  "onlinedirectories.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://onlinedirectories.ie/"
+  },
+  "goedbegin.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.goedbegin.nl/"
+  },
+  "europages.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.europages.nl:443/"
+  },
+  "biznizdirectory.co.za": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.biznizdirectory.co.za/"
+  },
+  "misterwhat.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://misterwhat.com.br/"
+  },
+  "addyp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://addyp.com/"
+  },
+  "travelblog.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://travelblog.org/"
+  },
+  "bizwiki.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.bizwiki.co.uk/"
+  },
+  "freeseolink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "ecodir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://ecodir.net/"
+  },
+  "maharashtradirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://maharashtradirectory.com/"
+  },
+  "kekanto.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://kekanto.com.br/"
+  },
+  "speedylocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://speedylocal.com/"
+  },
+  "expansiondirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://expansiondirectory.com/"
+  },
+  "qualitylinksdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.qualitylinksdir.com/submit.html"
+  },
+  "redirectplus.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://redirectplus.info/"
+  },
+  "bizinfe.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bizinfe.com/"
+  },
+  "seowebdir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://seowebdir.net/"
+  },
+  "geeksarticle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://geeksarticle.com/"
+  },
+  "sitedir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.sitedir.net/"
+  },
+  "bukisa.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bukisa.com/"
+  },
+  "calameo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://calameo.com/"
+  },
+  "gumroad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://gumroad.com/"
+  },
+  "pressreleasepost.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pressreleasepost.com/"
+  },
+  "in.enrollbusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://in.enrollbusiness.com/"
+  },
+  "msmemart.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://msmemart.com/"
+  },
+  "articledirectoryzone.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articledirectoryzone.com/"
+  },
+  "freeweblink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://freeweblink.org/"
+  },
+  "abr.business.gov.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://abr.business.gov.au/"
+  },
+  "mediafiredirectlink.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://mediafiredirectlink.com/submit"
+  },
+  "a2zdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.a2zdir.com/"
+  },
+  "directorync.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "ibuyem.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://ibuyem.com/"
+  },
+  "penzu.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://penzu.com/"
+  },
+  "directdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://directdirectory.org/submit.html"
+  },
+  "goodmenproject.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://goodmenproject.com/"
+  },
+  "provenexpert.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.provenexpert.com/en-us/"
+  },
+  "tuugo.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tuugo.it/"
+  },
+  "croozi.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.croozi.com/"
+  },
+  "nzsbdirectory.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://nzsbdirectory.co.nz/"
+  },
+  "onlinehimachal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.onlinehimachal.com/add-listing/"
+  },
+  "businessnetwork.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://businessnetwork.co.uk/feedback"
+  },
+  "ibphub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.ibphub.com/"
+  },
+  "sites-plus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.sites-plus.com/submit"
+  },
+  "elocal.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.elocal.ca/"
+  },
+  "dc2net.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://dc2net.com/"
+  },
+  "tuugo.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tuugo.in/"
+  },
+  "gazettelive.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.gazettelive.co.uk/"
+  },
+  "seooptimizationdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://seooptimizationdirectory.com/submit"
+  },
+  "geeksforgeeks.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.geeksforgeeks.org/"
+  },
+  "smartdir.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://smartdir.org/"
+  },
+  "svbtle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://svbtle.com/"
+  },
+  "localwall.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://localwall.net/"
+  },
+  "myhuckleberry.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://myhuckleberry.com/"
+  },
+  "digitalmarketingdeal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://digitalmarketingdeal.com/submit-resume"
+  },
+  "fundoodata.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://fundoodata.com/"
+  },
+  "flipsnack.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.flipsnack.com/"
+  },
+  "italywebdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.italywebdirectory.net/submit.php"
+  },
+  "directorycloud.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directorycloud.info/"
+  },
+  "hotfrog.co.id": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.co.id/"
+  },
+  "qkeen.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://qkeen.com/"
+  },
+  "strikingly.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.strikingly.com/"
+  },
+  "ziplocal.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.ziplocal.ca/"
+  },
+  "businesslist.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://businesslist.nz/"
+  },
+  "olarex.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://olarex.eu/submit.php"
+  },
+  "whitepages.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://whitepages.ca/"
+  },
+  "nextbizthing.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://nextbizthing.com/"
+  },
+  "freelistingindia.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.freelistingindia.in/pricing#plans"
+  },
+  "hotfrog.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.co.nz/"
+  },
+  "coodoeil.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.coodoeil.fr/"
+  },
+  "evernote.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://evernote.com/"
+  },
+  "familydir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "submitmybusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.submitmybusiness.com/user/login"
+  },
+  "netmums.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://netmums.com/"
+  },
+  "popularticles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://popularticles.com/"
+  },
+  "zipleaf.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://zipleaf.com/"
+  },
+  "dlook.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://dlook.com.au/"
+  },
+  "johnnylist.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://johnnylist.org/"
+  },
+  "placestars.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://placestars.com/"
+  },
+  "goaldir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://goaldir.com/"
+  },
+  "optimizedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://optimizedirectory.com/"
+  },
+  "squarespace.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.squarespace.com/"
+  },
+  "directory3.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directory3.org/"
+  },
+  "localdirectory.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://localdirectory.ie/"
+  },
+  "articleside.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://articleside.com/submit.htm"
+  },
+  "bis-project.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://bis-project.eu/submit.php"
+  },
+  "list-your-website.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://list-your-website.com/"
+  },
+  "evancarmichael.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://believe.evancarmichael.com/home/"
+  },
+  "chicagointernetdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "telegra.ph": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://telegra.ph/"
+  },
+  "piratedirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.piratedirectory.co.uk/"
+  },
+  "linkwindfall.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://linkwindfall.info/"
+  },
+  "123achei.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://123achei.com.br/"
+  },
+  "hotfrog.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.de/"
+  },
+  "japanautopages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://japanautopages.com/"
+  },
+  "118712.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.118712.fr/"
+  },
+  "neustarlocaleze.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://neustarlocaleze.biz/"
+  },
+  "huntbiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://huntbiz.com/"
+  },
+  "articlesjust4you.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articlesjust4you.com/"
+  },
+  "ffacat.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://ffacat.com/"
+  },
+  "forglobal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://forglobal.com/"
+  },
+  "keepandshare.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.keepandshare.com/"
+  },
+  "nationaladvertisers.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://nationaladvertisers.ca/"
+  },
+  "directory8.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directory8.org/"
+  },
+  "buckeyeads.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://buckeyeads.com/"
+  },
+  "australianplanet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://australianplanet.com/"
+  },
+  "linknarrative.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://linknarrative.info/"
+  },
+  "bakeca.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.bakeca.it/"
+  },
+  "philippinesdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://philippinesdirectory.net/login"
+  },
+  "jigsy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://jigsy.com/submit.html"
+  },
+  "tradeindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.tradeindia.com/"
+  },
+  "infoserve.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.infoserve.com/"
+  },
+  "fandom.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://fandom.com/"
+  },
+  "yplocal.us": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yplocal.us/"
+  },
+  "aurora-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "linkopedia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://linkopedia.com/"
+  },
+  "submitdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://submitdirectory.org/"
+  },
+  "hotfrog.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.com.au/"
+  },
+  "directory4.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://directory4.org/submit"
+  },
+  "localbusinessguide.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://localbusinessguide.com.au/"
+  },
+  "thearticlesdirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://thearticlesdirectory.co.uk/"
+  },
+  "clicksordirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://clicksordirectory.com/"
+  },
+  "linkboost.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://linkboost.info/"
+  },
+  "timesbusinessdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://timesbusinessdirectory.com/"
+  },
+  "indonesiayp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://indonesiayp.com/"
+  },
+  "bristolpost.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.bristolpost.co.uk/"
+  },
+  "bluesparkledirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "articlesmaker.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articlesmaker.com/"
+  },
+  "eklablog.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://eklablog.com/"
+  },
+  "slideserve.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://slideserve.com/"
+  },
+  "yumpu.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yumpu.com/"
+  },
+  "waze.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://waze.com/"
+  },
+  "articlesforwebsite.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://articlesforwebsite.com/"
+  },
+  "indiaonline.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://indiaonline.in/"
+  },
+  "instructables.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.instructables.com/"
+  },
+  "us.kompass.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://us.kompass.com/"
+  },
+  "researchgate.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.researchgate.net/"
+  },
+  "branchenbuchdeutschland.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.branchenbuchdeutschland.de/submit.html"
+  },
+  "123articleonline.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.123articleonline.com/member-login"
+  },
+  "80245.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "xoron.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://xoron.com/"
+  },
+  "cityinsider.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 301: The HTTP server returned a redirect error that would lead to an "
+  },
+  "victorianchamber.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://victorianchamber.com.au/"
+  },
+  "link-ned.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://link-ned.nl/"
+  },
+  "city-data.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.city-data.com/"
+  },
+  "gujaratdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://gujaratdirectory.com/"
+  },
+  "adbritedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "derbytelegraph.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.derbytelegraph.co.uk/"
+  },
+  "mouthshut.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.mouthshut.com/"
+  },
+  "apontador.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.apontador.com.br/addsite.php"
+  },
+  "customerthink.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://customerthink.com/"
+  },
+  "finditonline.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.finditonline.co.nz/"
+  },
+  "atdw.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.atdw.com.au/"
+  },
+  "liverpoolecho.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.liverpoolecho.co.uk/"
+  },
+  "finda.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://finda.co.nz/"
+  },
+  "articlebiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://articlebiz.com/submitArticle"
+  },
+  "uklinks.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://uklinks.info/"
+  },
+  "bostonbusinesspage.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bostonbusinesspage.com/"
+  },
+  "opiname.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://opiname.es/"
+  },
+  "pagesjaunes.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pagesjaunes.ca/"
+  },
+  "all.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://all.biz/add.html"
+  },
+  "directory10.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "expressbusinessdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.expressbusinessdirectory.com/search-result/"
+  },
+  "rdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://rdirectory.net/"
+  },
+  "submitlink.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://submitlink.com.ar/"
+  },
+  "academia.edu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.academia.edu/"
+  },
+  "littlewebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 301: The HTTP server returned a redirect error that would lead to an "
+  },
+  "harddirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://harddirectory.info/"
+  },
+  "webstarts.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.webstarts.com/"
+  },
+  "cylex-uk.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://cylex-uk.co.uk/"
+  },
+  "salir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.salir.com/"
+  },
+  "indiabizlist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://huntbiz.com/india/"
+  },
+  "dicedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://dicedirectory.com/"
+  },
+  "learnpick.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://learnpick.in/"
+  },
+  "codenewbie.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.codenewbie.org/"
+  },
+  "postach.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://postach.io/"
+  },
+  "sabusinesschamber.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://sabusinesschamber.com.au/"
+  },
+  "agfg.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://agfg.com.au/"
+  },
+  "wayry.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.wayry.com/submit.php"
+  },
+  "gopher.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://gopher.co.nz/submit-website/"
+  },
+  "grimsbytelegraph.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.grimsbytelegraph.co.uk/"
+  },
+  "opendi.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.opendi.es/"
+  },
+  "uberant.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "bizzduniya.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bizzduniya.com/"
+  },
+  "web-source.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://www.web-source.net/website-design/"
+  },
+  "directory.express": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://directory.express/"
+  },
+  "relateddirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "groovy-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://groovy-directory.com/"
+  },
+  "ilocal.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.ilocal.com.br/"
+  },
+  "linkshed.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://linkshed.net/submit.html"
+  },
+  "cylex.co.za": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.cylex.net.za/"
+  },
+  "teletype.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://teletype.in/"
+  },
+  "ubicome.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ubicome.com.br/"
+  },
+  "kennstdueinen.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.kennstdueinen.de/submit.html"
+  },
+  "freelinkdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://freelinkdirectory.info/"
+  },
+  "yellowpages.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yellowpages.in/"
+  },
+  "cargo.site": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://cargo.site/"
+  },
+  "canadianplanet.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://canadianplanet.net/"
+  },
+  "99business.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://99business.com/submit.html"
+  },
+  "hackernoon.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hackernoon.com/"
+  },
+  "opendi.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.opendi.co.uk/"
+  },
+  "redlavadirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "adnify.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://adnify.com/"
+  },
+  "marketlocation.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.marketlocation.com/"
+  },
+  "justlink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "spoke.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://spoke.com/"
+  },
+  "ilinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.ilinkdirectory.com/submit.html"
+  },
+  "sitedirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.sitedirectory.biz/"
+  },
+  "fruity-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://fruity-directory.com/"
+  },
+  "splashdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://splashdirectory.com/"
+  },
+  "europages.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.europages.it:443/"
+  },
+  "bizlist.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bizlist.ie/"
+  },
+  "fastdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "ask-dir.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://ask-dir.org/"
+  },
+  "d-i-r.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://d-i-r.com/submit.php",
+   "home": "https://d-i-r.com/",
+   "type": "token"
+  },
+  "dealerbaba.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.dealerbaba.com/guest-posting"
+  },
+  "encontrasp.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://encontrasp.com.br/"
+  },
+  "patch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://patch.com/"
+  },
+  "getfreelisting.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://getfreelisting.com/"
+  },
+  "allydirectory.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.allydirectory.com/submit.php",
+   "home": "https://www.allydirectory.com/",
+   "type": "token"
+  },
+  "business2community.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.business2community.com/"
+  },
+  "theodysseyonline.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.theodysseyonline.com/"
+  },
+  "ghost.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ghost.org/"
+  },
+  "thefreewebsitedirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://thefreewebsitedirectory.co.uk/"
+  },
+  "wakelet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://wakelet.com/"
+  },
+  "dallas.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.dallas.com/"
+  },
+  "activewebdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.activewebdir.com/submit.html"
+  },
+  "helium.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://helium.com/"
+  },
+  "suchnase.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://suchnase.de/"
+  },
+  "losangeles.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.losangeles.net/login.html"
+  },
+  "searchdomainhere.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "iformative.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.iformative.com/"
+  },
+  "misterwhat.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://misterwhat.co.uk/"
+  },
+  "pressreleasepost.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pressreleasepost.co.uk/"
+  },
+  "goodreads.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://goodreads.com/"
+  },
+  "webarticleservices.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://webarticleservices.com/"
+  },
+  "articlessubmissionservice.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articlessubmissionservice.com/"
+  },
+  "directorysimple.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "businessfreedirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://businessfreedirectory.biz/"
+  },
+  "quicklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://quicklinks.net/submit"
+  },
+  "csslight.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.csslight.com/submitsite"
+  },
+  "gbgindonesia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://new.gbgindonesia.com/"
+  },
+  "lemon-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://lemon-directory.com/"
+  },
+  "harddirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://harddirectory.net/submit.html"
+  },
+  "seowebdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "prolinkdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.prolinkdir.com/"
+  },
+  "jimyellowpages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://jimyellowpages.com/submit/index.html"
+  },
+  "bizcommunity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.bizcommunity.com/SubmitNews.aspx"
+  },
+  "businessnsw.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://businessnsw.com/"
+  },
+  "folkd.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://folkd.com/"
+  },
+  "acompio.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://acompio.com/"
+  },
+  "toptendir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://toptendir.net/"
+  },
+  "hotfrog.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.com.br/"
+  },
+  "bharathlisting.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bharathlisting.com/"
+  },
+  "indiafinder.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.indiafinder.in/"
+  },
+  "punnaka.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://punnaka.com/"
+  },
+  "zobopages.com.ph": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 401: Unauthorized"
+  },
+  "tupalo.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tupalo.net/"
+  },
+  "tealfeed.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://home.tealfeed.com/"
+  },
+  "blog.fc2.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://blog.fc2.com/"
+  },
+  "directory-pages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.directory-pages.com/"
+  },
+  "smallbizpages.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.smallbizpages.ca/"
+  },
+  "fyple.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.fyple.co.uk:443/"
+  },
+  "seodirectoryworld.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.seodirectoryworld.com/"
+  },
+  "40billion.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.40billion.com/submit.html"
+  },
+  "wordofmouth.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.wordofmouth.com.au/"
+  },
+  "rakcha.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "http://www.rakcha.com/suggest-link.php"
+  },
+  "localsearch.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 405: Method Not Allowed"
+  },
+  "whitepages.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://whitepages.co.nz/"
+  },
+  "ecitybiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ecitybiz.com/"
+  },
+  "businesslistingplus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://businesslistingplus.com/"
+  },
+  "fresnobusinesses.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://fresnobusinesses.com/"
+  },
+  "directorydirect.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://directorydirect.net/"
+  },
+  "hotfrog.co.za": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.co.za/"
+  },
+  "boredpanda.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.boredpanda.com:443/"
+  },
+  "trueen.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://trueen.com/"
+  },
+  "livejournal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error no host given>"
+  },
+  "directoryfaves.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directoryfaves.com/"
+  },
+  "familydaysout.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.familydaysout.com/"
+  },
+  "list.ly": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://list.ly/"
+  },
+  "it2.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://it2.biz/"
+  },
+  "webguiding.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://webguiding.net/"
+  },
+  "plymouthherald.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.plymouthherald.co.uk/"
+  },
+  "minds.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://minds.com/"
+  },
+  "businesschamberqld.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://businesschamberqld.com.au/"
+  },
+  "dublin24.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://dublin24.ie/"
+  },
+  "zipleaf.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.zipleaf.ca/"
+  },
+  "hotfrog.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.it/"
+  },
+  "mathi.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://mathi.info/submit.php"
+  },
+  "articleestates.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articleestates.com/"
+  },
+  "articleslash.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articleslash.net/"
+  },
+  "netinsert.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://netinsert.com/"
+  },
+  "directory10.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://directory10.org/"
+  },
+  "kinja.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://kinja.com/"
+  },
+  "azoos.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://azoos.com/addurl.php"
+  },
+  "localfrog.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://localfrog.in/"
+  },
+  "citymaildirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://citymaildirectory.info/"
+  },
+  "bunity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.bunity.com/"
+  },
+  "profilecanada.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://profilecanada.com/"
+  },
+  "freeonlinesubmitdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://freeonlinesubmitdirectory.com/"
+  },
+  "justpaste.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://justpaste.it/"
+  },
+  "tradesights.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tradesights.com/"
+  },
+  "sicc.com.sg": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://sicc.com.sg/"
+  },
+  "foundlocally.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://foundlocally.com/"
+  },
+  "substack.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://substack.com/"
+  },
+  "submitafreearticle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://submitafreearticle.com/"
+  },
+  "sholay.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://sholay.in/"
+  },
+  "elearningindustry.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://elearningindustry.com/"
+  },
+  "clickindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.clickindia.com/"
+  },
+  "communitywalk.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://communitywalk.com/"
+  },
+  "azure-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "directorytogoto.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://directorytogoto.com/"
+  },
+  "linksdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://linksdirectory.info/"
+  },
+  "zeemaps.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.zeemaps.com/"
+  },
+  "zenodo.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://zenodo.org/.within.website/?redir=%2F"
+  },
+  "hotfrog.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hotfrog.ca/"
+  },
+  "bestoftheweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://bestoftheweb.com/"
+  },
+  "link-bag.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://link-bag.com/"
+  },
+  "britaine.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://britaine.co.uk/"
+  },
+  "avidlocals.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://avidlocals.com/"
+  },
+  "websitedir.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://websitedir.info/"
+  },
+  "allestra.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://allestra.com/"
+  },
+  "mhurley.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://mhurley.org/"
+  },
+  "webbaniya.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "home": "https://webbaniya.com/",
+   "submit": "https://webbaniya.com/",
+   "type": "token"
+  },
+  "indyapages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://indyapages.com/"
+  },
+  "wvis.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.wvis.co.uk/"
+  },
+  "articlerockstars.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://articlerockstars.com/"
+  },
+  "yocal.ph": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yocal.ph/"
+  },
+  "jimdo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.jimdo.com/"
+  },
+  "brownedgedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "isnare.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.isnare.com/"
+  },
+  "dzone.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://dzone.com/"
+  },
+  "businessconnect.directory": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://businessconnect.directory/"
+  },
+  "local.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.local.fr/"
+  },
+  "sitepronews.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.sitepronews.com/"
+  },
+  "slideshare.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://slideshare.net/"
+  },
+  "serviceseeking.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.serviceseeking.com.au/"
+  },
+  "justanotherdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.justanotherdirectory.com/"
+  },
+  "ezarticlesdb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ezarticlesdb.com/"
+  },
+  "pr3-articles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://pr3-articles.com/"
+  },
+  "webphilippines.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://webphilippines.net/"
+  },
+  "atoz.co.za": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://atoz.co.za/"
+  },
+  "imseo.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "pagesjaunes.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://pagesjaunes.fr/"
+  },
+  "newwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "indiaontrade.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://indiaontrade.com/submit.html"
+  },
+  "ideamarketers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ideamarketers.com/"
+  },
+  "weebly.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://weebly.com/"
+  },
+  "blackandbluedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:The read operation timed out"
+  },
+  "xing.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.xing.com/"
+  },
+  "yelu.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://yelu.in/"
+  },
+  "odp.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.odp.org/"
+  },
+  "scribd.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://scribd.com/"
+  },
+  "hamiltoninfo.co.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.hamiltoninfo.co.nz/"
+  },
+  "approvedbusiness.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.approvedbusiness.co.uk/"
+  },
+  "listaempresas.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://listaempresas.com.br/"
+  },
+  "sanantonio.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.sanantonio.com/login.html"
+  },
+  "articlescad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 521: Unknown"
+  },
+  "unionofdirectories.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://unionofdirectories.com/"
+  },
+  "worldhot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://worldhot.com/"
+  },
+  "bostoncatalog.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://bostoncatalog.com/"
+  },
+  "daily.dev": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://daily.dev/"
+  },
+  "allo-commercants.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.allo-commercants.fr/add.php"
+  },
+  "indiamart.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://indiamart.com/"
+  },
+  "chamber.nyc": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://chamber.nyc/"
+  },
+  "unternehmensauskunft.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://unternehmensauskunft.com/"
+  },
+  "orapages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://orapages.com/"
+  },
+  "leicestermercury.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.leicestermercury.co.uk/"
+  },
+  "thebestof.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.thebestof.co.uk/"
+  },
+  "grotal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://grotal.com/"
+  },
+  "deviantart.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://deviantart.com/"
+  },
+  "scrubtheweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://scrubtheweb.com/"
+  },
+  "isedb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://isedb.com/"
+  },
+  "quora.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://quora.com/"
+  },
+  "cleangreendirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://cleangreendirectory.com/"
+  },
+  "hive.blog": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hive.blog/"
   }
  }
 }

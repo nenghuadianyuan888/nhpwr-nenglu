@@ -147,5 +147,89 @@
   "ok_count": 1,
   "try_count": 1,
   "fails": 0
+ },
+ "freetoprankdirectory.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.freetoprankdirectory.com/submit.php",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "informationcrawler.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.informationcrawler.com/submit.php",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "ezsearch.co.za (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "code": 200,
+   "final": "https://www.ezsearch.co.za/add_url.php",
+   "status": null
+  },
+  "ok_count": 0,
+  "try_count": 1,
+  "fails": 1
+ },
+ "alivedirectory.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.alivedirectory.com/submit.php",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "d-i-r.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://d-i-r.com/submit.php",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "allydirectory.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.allydirectory.com/submit.php",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "webbaniya.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.webbaniya.com/enquery-mailer.php",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
  }
 }
