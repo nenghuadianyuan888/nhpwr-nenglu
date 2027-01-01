@@ -1,7 +1,9 @@
 name: api-backlinks
 on:
-  schedule:
-    - cron: "*/10 * * * *"   # 每 10 分钟一轮，按平台 FLOOD_WAIT 自动退避，累计到 goal(10000) 后自动空跑
+  # 2027-01-01: vm 直连批量补量（tools/api_bulk_vm.py）期间暂停定时触发，避免两处同时写台账；
+  # 累计到 goal(10000) 后由人工恢复为 "*/30 * * * *"（每 30 分钟一轮，按 FLOOD_WAIT 自动退避，达标空跑）
+  # schedule:
+  #   - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       quota:
