@@ -379,13 +379,22 @@ def probe(domain):
 
 
 def seed_candidates(seeds):
-    out = []
-    seen = set()
-    for s in seeds:
+    """并行抓取种子列表页（每页最多 SEED_LIMIT 个外链域名），顺序结果保持稳定去重。"""
+    def _one(s):
         try:
             _, html = fetch(s, timeout=20)
+            return s, html
         except Exception as e:
             print("seed fail:", s, str(e)[:80])
+            return s, None
+    results = []
+    if seeds:
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            results = list(ex.map(_one, seeds))
+    out = []
+    seen = set()
+    for s, html in results:
+        if not html:
             continue
         lp = LinkParser()
         try:

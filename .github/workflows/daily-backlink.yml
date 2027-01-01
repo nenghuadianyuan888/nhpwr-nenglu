@@ -14,6 +14,7 @@ jobs:
         with: { python-version: "3.11" }
       - name: Discover new free directories (broad probe)
         continue-on-error: true
+        timeout-minutes: 8
         run: python3 tools/backlink_discover.py --limit 12 --workers 10
       - name: Submit to free directories & IndexNow push
         env:
