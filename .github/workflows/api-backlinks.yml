@@ -16,7 +16,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,8 +31,8 @@ jobs:
           QUOTA_INPUT: ${{ inputs.quota }}
         run: |
           Q="$QUOTA_INPUT"
-          if [ -z "$Q" ]; then Q="telegraph=40,graph=40,dpaste=30,envs=30"; fi
-          python3 tools/api_publish.py --quota "$Q" --max-hours 0.2
+          if [ -z "$Q" ]; then Q="telegraph=40,graph=40,dpaste=40,envs=40"; fi
+          timeout 1560 python3 tools/api_publish.py --quota "$Q" --rounds 8 --round-sleep 20 --max-hours 0.38
       - name: Commit state & ledger
         run: |
           git config user.name nh-bot

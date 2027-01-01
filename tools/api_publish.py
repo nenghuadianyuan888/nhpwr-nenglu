@@ -329,6 +329,8 @@ def main():
     ap.add_argument('--dry', action='store_true')
     ap.add_argument('--status', action='store_true')
     ap.add_argument('--max-hours', type=float, default=0, help='单次运行时间上限（小时），到时提前收尾')
+    ap.add_argument('--rounds', type=int, default=1, help='同一进程内连续跑几轮（每轮按 quota 发一轮）')
+    ap.add_argument('--round-sleep', type=float, default=20)
     args = ap.parse_args()
 
     st = load_state()
@@ -348,89 +350,104 @@ def main():
 
     quota = parse_quota(args.quota)
     plats = list(PLATFORMS)  # 固定平台序号，按份额旋转文章池，避免 telegraph/graph 发同一篇文章造成站外重复
-    now = time.time()
-    started = now
-    for platform in quota:
-        if total >= goal:
-            break
-        q = quota[platform]
-        if q <= 0:
-            continue
-        fu = float((st.get('flood') or {}).get(platform) or 0)
-        if fu > time.time():
-            log('skip', platform, 'flood_wait_until', time.strftime('%H:%M:%S', time.localtime(fu)))
-            continue
-        cfg = PLATFORMS[platform]
-        sess = requests.Session()
-        sess.headers.update({'User-Agent': UA})
-        used_p = used[platform]
-        pi = plats.index(platform)
-        off = (pi * len(order)) // len(plats)
-        porder = order[off:] + order[:off]
-        todo = [k for k in porder if k not in used_p]
-        log(platform, 'used', len(used_p), 'todo', len(todo), 'quota', q)
-        n = errs = 0
-        for key in todo:
-            if n >= q or total >= goal:
-                break
-            if args.max_hours and time.time() - started > args.max_hours * 3600:
-                log('time budget reached, stop')
-                break
-            fkey = '%s|%s' % (platform, key)
-            if int((st.get('fails') or {}).get(fkey, 0)) >= 3:
-                continue
-            try:
-                doc = parse_article(key)
-            except Exception as e:
-                log('parse fail', key, str(e)[:80])
-                st.setdefault('fails', {})[fkey] = 3
-                continue
-            if args.dry:
-                nodes = build_nodes(doc, DOMAIN + key)
-                print(json.dumps({'p': platform, 'k': key, 'title': doc['title'][:60], 'nodes': len(nodes), 'chars': len(json.dumps(nodes, ensure_ascii=False))}, ensure_ascii=False))
-                n += 1
-                continue
-            art_url = DOMAIN + key
-            try:
-                if cfg['kind'] == 'telegraph':
-                    status, val = pub_telegraph(sess, st, platform, doc['title'], build_nodes(doc, art_url))
-                elif cfg['kind'] == 'dpaste':
-                    status, val = pub_dpaste(sess, doc['title'], build_text(doc, art_url))
-                else:
-                    status, val = pub_envs(sess, doc['title'], build_text(doc, art_url))
-            except Flood as e:
-                st.setdefault('flood', {})[platform] = time.time() + e.sec
-                log('FLOOD(createAccount)', platform, e.sec, 's -> skip platform')
-                save_state(st)
-                break
-            except Exception as e:
-                status, val = 'ERR', '%s: %s' % (type(e).__name__, str(e)[:100])
-            if status == 'OK':
-                rec = {'p': platform, 'k': key, 'u': val, 'd': time.strftime('%Y-%m-%d')}
-                append_ledger(rec)
-                used_p.add(key)
-                counts[platform] += 1
-                total += 1
-                n += 1
-                errs = 0
-                log('OK', platform, '%d/%d' % (total, goal), val)
-                time.sleep(cfg.get('sleep', 1.2))
-            elif status == 'FLOOD':
-                sec = int(val) if str(val).isdigit() else 1800
-                st.setdefault('flood', {})[platform] = time.time() + sec
-                log('FLOOD_WAIT', platform, sec, 's -> back off')
-                save_state(st)
-                break
-            else:
-                st.setdefault('fails', {})[fkey] = int(st.get('fails', {}).get(fkey, 0)) + 1
-                errs += 1
-                log('ERR', platform, key, str(val)[:100])
-                if errs >= 6:
-                    log('too many errors on', platform, '-> stop this run')
-                    break
-                time.sleep(2.5)
-        save_state(st)
-        log('== platform summary', platform, 'published', n, 'total', total, '/', goal)
+    started = time.time()
+    for rnd in range(1, max(1, args.rounds) + 1):
+      round_pub = 0
+      for platform in quota:
+          if total >= goal:
+              break
+          q = quota[platform]
+          if q <= 0:
+              continue
+          fu = float((st.get('flood') or {}).get(platform) or 0)
+          if fu > time.time():
+              log('skip', platform, 'flood_wait_until', time.strftime('%H:%M:%S', time.localtime(fu)))
+              continue
+          cfg = PLATFORMS[platform]
+          sess = requests.Session()
+          sess.headers.update({'User-Agent': UA})
+          used_p = used[platform]
+          pi = plats.index(platform)
+          off = (pi * len(order)) // len(plats)
+          porder = order[off:] + order[:off]
+          todo = [k for k in porder if k not in used_p]
+          log(platform, 'used', len(used_p), 'todo', len(todo), 'quota', q)
+          n = errs = 0
+          for key in todo:
+              if n >= q or total >= goal:
+                  break
+              if args.max_hours and time.time() - started > args.max_hours * 3600:
+                  log('time budget reached, stop')
+                  break
+              fkey = '%s|%s' % (platform, key)
+              if int((st.get('fails') or {}).get(fkey, 0)) >= 3:
+                  continue
+              try:
+                  doc = parse_article(key)
+              except Exception as e:
+                  log('parse fail', key, str(e)[:80])
+                  st.setdefault('fails', {})[fkey] = 3
+                  continue
+              if args.dry:
+                  nodes = build_nodes(doc, DOMAIN + key)
+                  print(json.dumps({'p': platform, 'k': key, 'title': doc['title'][:60], 'nodes': len(nodes), 'chars': len(json.dumps(nodes, ensure_ascii=False))}, ensure_ascii=False))
+                  n += 1
+                  continue
+              art_url = DOMAIN + key
+              try:
+                  if cfg['kind'] == 'telegraph':
+                      status, val = pub_telegraph(sess, st, platform, doc['title'], build_nodes(doc, art_url))
+                  elif cfg['kind'] == 'dpaste':
+                      status, val = pub_dpaste(sess, doc['title'], build_text(doc, art_url))
+                  else:
+                      status, val = pub_envs(sess, doc['title'], build_text(doc, art_url))
+              except Flood as e:
+                  st.setdefault('flood', {})[platform] = time.time() + e.sec
+                  log('FLOOD(createAccount)', platform, e.sec, 's -> skip platform')
+                  save_state(st)
+                  break
+              except Exception as e:
+                  status, val = 'ERR', '%s: %s' % (type(e).__name__, str(e)[:100])
+              if status == 'OK':
+                  rec = {'p': platform, 'k': key, 'u': val, 'd': time.strftime('%Y-%m-%d')}
+                  append_ledger(rec)
+                  used_p.add(key)
+                  counts[platform] += 1
+                  total += 1
+                  n += 1
+                  errs = 0
+                  log('OK', platform, '%d/%d' % (total, goal), val)
+                  time.sleep(cfg.get('sleep', 1.2))
+              elif status == 'FLOOD':
+                  sec = int(val) if str(val).isdigit() else 1800
+                  st.setdefault('flood', {})[platform] = time.time() + sec
+                  log('FLOOD_WAIT', platform, sec, 's -> back off')
+                  save_state(st)
+                  break
+              else:
+                  st.setdefault('fails', {})[fkey] = int(st.get('fails', {}).get(fkey, 0)) + 1
+                  errs += 1
+                  log('ERR', platform, key, str(val)[:100])
+                  if errs >= 6:
+                      log('too many errors on', platform, '-> stop this run')
+                      break
+                  time.sleep(2.5)
+          save_state(st)
+          round_pub += n
+          log('== platform summary', platform, 'published', n, 'total', total, '/', goal)
+      save_state(st)
+      log('== round %d/%d published %d total %d/%d counts %s' % (rnd, args.rounds, round_pub, total, goal, dict(counts)))
+      if total >= goal:
+          break
+      if args.max_hours and time.time() - started > args.max_hours * 3600:
+          log('time budget reached, stop')
+          break
+      if round_pub == 0 and rnd >= 2:
+          log('nothing published this round (all flooded?), stop')
+          break
+      if rnd < args.rounds:
+          time.sleep(args.round_sleep)
+
     save_state(st)
     log('DONE total=%d/%d counts=%s' % (total, goal, dict(counts)))
     return 0
