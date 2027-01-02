@@ -46,14 +46,18 @@ def git_commit_push(msg):
                 if r.returncode != 0:
                     log('commit err', (r.stderr or r.stdout)[:120])
                     return
-            for _ in range(6):
-                r = run(['git', 'pull', '--rebase', '-q', 'origin', 'main'])
-                if r.returncode == 0:
-                    if run(['git', 'push', '-q', 'origin', 'HEAD:main']).returncode == 0:
-                        log('pushed:', msg)
-                        return
-                else:
-                    run(['git', 'rebase', '--abort'])
+            # 用 merge 而不是 rebase：发布线程在持续追加写 api_backlinks.jsonl，rebase 会因脏工作区直接失败；
+            # 远端提交只动 s<N>.jsonl，与台账文件不重叠，merge 可直接通过（--autostash 也兜底）。
+            for _ in range(8):
+                run(['git', 'fetch', '-q', 'origin', 'main'])
+                m = run(['git', '-c', 'rebase.autoStash=true', 'merge', '-q', '--no-edit', 'origin/main'])
+                if m.returncode != 0:
+                    run(['git', 'merge', '--abort'])
+                    time.sleep(2)
+                    continue
+                if run(['git', 'push', '-q', 'origin', 'HEAD:main']).returncode == 0:
+                    log('pushed:', msg)
+                    return
                 time.sleep(3)
             log('push failed:', msg)
         except Exception as e:
