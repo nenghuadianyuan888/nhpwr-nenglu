@@ -67,7 +67,7 @@ def main():
     order = A.ordered_keys(pool, st.get('seed') or 20270101)
     n = len(order)
     plats = ['telegraph', 'graph']
-    out_path = os.path.join(HERE, 'api_backlinks_s%d.jsonl' % args.shard)
+    out_path = os.path.join(HERE, 'api_backlinks_s%d_%s.jsonl' % (args.shard, os.environ.get('GITHUB_RUN_ID', 'local')))
     filed = sum(1 for _ in open(out_path, encoding='utf-8')) if os.path.exists(out_path) else 0
     log('pool=%d shard_file_rows=%d' % (n, filed))
 
@@ -79,8 +79,7 @@ def main():
         off = (pi * n) // len(plats)
         porder = order[off:] + order[:off]
         todo = [k for k in porder if k not in used[platform]]
-        # 稳定分片归属（按 key 的 md5 取模）：同一篇永远归同一 shard，重复跑/轮转跑都不会跨 shard 撞车
-        mine = [k for k in todo if int(hashlib.md5(k.encode('utf-8')).hexdigest(), 16) % args.shards == args.shard][: args.quota]
+        mine = todo[args.shard::args.shards][: args.quota]
         log(platform, 'todo', len(todo), 'mine', len(mine))
         if not mine:
             continue
@@ -160,7 +159,7 @@ def main():
         time.sleep(1.5)
     if args.dpaste_quota > 0 and 'dpaste' in [x.strip() for x in args.platforms.split(',')]:
         todo = [k for k in order if k not in used['dpaste']]
-        mine = [k for k in todo if int(hashlib.md5(k.encode('utf-8')).hexdigest(), 16) % args.shards == args.shard][: args.dpaste_quota]
+        mine = todo[args.shard::args.shards][: args.dpaste_quota]
         log('dpaste todo', len(todo), 'mine', len(mine))
         if mine:
             sess = requests.Session()

@@ -38,10 +38,10 @@ jobs:
         run: |
           git config user.name nh-bot
           git config user.email bot@nhpwr.com
-          F="tools/api_backlinks_s${{ inputs.shard }}.jsonl"
+          F="tools/api_backlinks_s${{ inputs.shard }}_${{ github.run_id }}.jsonl"
           git add "$F" 2>/dev/null || { echo "no shard file"; exit 0; }
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -q -m "api shards: s${{ inputs.shard }} $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git commit -q -m "api shards: s${{ inputs.shard }} run ${{ github.run_id }} $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
           for i in 1 2 3 4 5 6 7 8; do
             if git pull --rebase -q origin main && git push -q origin HEAD:main; then echo "pushed"; break; fi
             git rebase --abort 2>/dev/null || true
