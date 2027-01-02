@@ -201,7 +201,7 @@ def main():
     order = A.ordered_keys(pool, st.get('seed') or 20270101)
     n = len(order)
     # 文章切片错开：envs 取前 70%，dpaste 从中间往后，避免同一篇文章被两平台重复发
-    envs_order = order[: int(n * 0.7)]
+    envs_order = order
     dpaste_order = order[int(n * 0.5):] + order[: int(n * 0.2)]
     q_envs = queue.Queue()
     for k in envs_order:

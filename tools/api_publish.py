@@ -59,12 +59,17 @@ def save_state(st):
     os.replace(tmp, STATE_PATH)
 
 
+def ledger_files():
+    """所有外链台账文件：主台账 + 分片/批量台账（api_backlinks*.jsonl）"""
+    return sorted(glob.glob(os.path.join(ROOT, 'tools', 'api_backlinks*.jsonl')))
+
+
 def load_ledger():
     used = defaultdict(set)
     counts = defaultdict(int)
     total = 0
-    if os.path.exists(LEDGER_PATH):
-        for line in open(LEDGER_PATH, encoding='utf-8'):
+    for path in ledger_files():
+        for line in open(path, encoding='utf-8'):
             line = line.strip()
             if not line:
                 continue
