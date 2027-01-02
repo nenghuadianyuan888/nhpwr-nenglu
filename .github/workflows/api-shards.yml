@@ -18,9 +18,7 @@ on:
         default: "500"
 permissions:
   contents: write
-concurrency:
-  group: api-shards-${{ inputs.shard }}
-  cancel-in-progress: false
+# 不使用 concurrency 分组：分片之间需要真正并行（此前按 inputs.shard 分组疑似未生效导致排队串行）
 jobs:
   publish:
     runs-on: ubuntu-latest
