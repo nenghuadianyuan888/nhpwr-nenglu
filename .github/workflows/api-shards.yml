@@ -32,7 +32,7 @@ jobs:
         run: pip install -q requests
       - name: Publish shard (telegraph/graph)
         run: |
-          timeout 2400 python3 tools/api_shard_publish.py --shard ${{ inputs.shard }} --shards ${{ inputs.shards }} --quota ${{ inputs.quota }} --goal 50000
+          timeout 2700 python3 tools/api_shard_publish.py --shard ${{ inputs.shard }} --shards ${{ inputs.shards }} --quota ${{ inputs.quota }} --goal 50000 --platforms telegraph,graph,dpaste --dpaste-quota 100
       - name: Commit shard ledger
         if: always()
         run: |
