@@ -40,7 +40,9 @@ def git_commit_push(msg):
 
     with COMMIT_LOCK:
         try:
-            run(['git', 'add', 'tools/api_backlinks.jsonl'])
+            if not os.path.exists(os.path.join(HERE, 'api_backlinks_paste.jsonl')):
+                open(os.path.join(HERE, 'api_backlinks_paste.jsonl'), 'a', encoding='utf-8').close()
+            run(['git', 'add', 'tools/api_backlinks.jsonl', 'tools/api_backlinks_paste.jsonl'])
             if run(['git', 'diff', '--cached', '--quiet']).returncode != 0:
                 r = run(['git', '-c', 'user.name=nh-bot', '-c', 'user.email=bot@nhpwr.com', 'commit', '-q', '-m', msg])
                 if r.returncode != 0:
@@ -124,10 +126,13 @@ def worker(q):
 def committer(interval):
     while not STOP.is_set():
         STOP.wait(interval)
-        with LOCK:
-            n = S['added'] - S['committed']
-        if n > 0:
-            git_commit_push('api backlinks quax +%d %s' % (n, time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime())))
+        r = subprocess.run(['git', 'status', '--porcelain', '--', 'tools/api_backlinks.jsonl', 'tools/api_backlinks_paste.jsonl'],
+                           cwd=ROOT, capture_output=True, text=True)
+        dirty = [x for x in r.stdout.splitlines() if x.strip()]
+        if dirty:
+            with LOCK:
+                n = S['added'] - S['committed']
+            git_commit_push('api backlinks +%d %s' % (max(n, 0), time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime())))
             with LOCK:
                 S['committed'] = S['added']
 
